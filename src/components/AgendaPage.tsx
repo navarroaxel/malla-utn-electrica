@@ -3,9 +3,12 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useAgenda } from "@/components/useAgenda";
+import { useProgress } from "@/components/useProgress";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import type { Plan, Subject } from "@/data/schema";
 import { localize } from "@/i18n";
+import { buildGraph } from "@/lib/graph";
+import { buildProgressView, displayStatus } from "@/lib/progress/view";
 import { useDocumentTitle, useI18n } from "@/i18n/provider";
 import {
   SHIFTS,
@@ -15,6 +18,7 @@ import {
   colorFor,
   conflictingSubjects,
   entryKey,
+  listedSubjectIds,
   occupancy,
   overlapsWith,
   placeEntry,
@@ -51,16 +55,47 @@ export function AgendaPage({ plan }: { plan: Plan }) {
   useDocumentTitle(`${t.title} · ${dict.app.title}`);
   const [agenda, setAgenda] = useAgenda(plan);
   const [query, setQuery] = useState("");
+  const [showPassed, setShowPassed] = useState(false);
+  const [progressState] = useProgress(plan);
+  const progress = useMemo(
+    () => buildProgressView(buildGraph(plan), progressState),
+    [plan, progressState],
+  );
 
   const entries = useMemo(() => plan.schedule?.entries ?? [], [plan]);
   const subjects = useMemo(
     () => [...plan.subjects].sort((a, b) => a.number - b.number),
     [plan],
   );
-  const visible = useMemo(
-    () => searchSubjects(subjects, query, locale),
-    [subjects, query, locale],
+  const listed = useMemo(
+    () =>
+      new Set(
+        listedSubjectIds(
+          subjects.map((s) => s.id),
+          progressState,
+          showPassed,
+          agenda,
+        ),
+      ),
+    [subjects, progressState, showPassed, agenda],
   );
+  // Only subjects with a timetable can be planned.
+  const scheduledIds = useMemo(
+    () => new Set(entries.map((e) => e.subjectId)),
+    [entries],
+  );
+  const visible = useMemo(
+    () =>
+      searchSubjects(
+        subjects.filter((s) => scheduledIds.has(s.id) && listed.has(s.id)),
+        query,
+        locale,
+      ),
+    [subjects, scheduledIds, listed, query, locale],
+  );
+  const hiddenPassed = subjects.filter(
+    (s) => scheduledIds.has(s.id) && !listed.has(s.id),
+  ).length;
   const name = (s: Subject) => localize(s.name, locale);
   const byId = useMemo(
     () => new Map(subjects.map((s) => [s.id, s])),
@@ -282,6 +317,20 @@ export function AgendaPage({ plan }: { plan: Plan }) {
                   aria-label={dict.search.title}
                   className="w-full max-w-sm border border-[var(--ink)] px-3 py-1.5 text-sm focus-visible:outline-2 focus-visible:outline-[var(--energy)]"
                 />
+                <label className="flex items-center gap-2 text-sm">
+                  <input
+                    type="checkbox"
+                    checked={showPassed}
+                    onChange={(e) => setShowPassed(e.target.checked)}
+                    className="size-4 accent-[var(--ink)]"
+                  />
+                  {t.showPassed}
+                  {!showPassed && hiddenPassed > 0 && (
+                    <span className="text-[var(--ink-soft)]">
+                      ({t.hiddenPassed(hiddenPassed)})
+                    </span>
+                  )}
+                </label>
                 <span
                   className="text-sm text-[var(--ink-soft)]"
                   aria-live="polite"
@@ -323,9 +372,29 @@ export function AgendaPage({ plan }: { plan: Plan }) {
                           </Link>
                         </h3>
                       </div>
+                      {displayStatus(progress, subject.id) === "blocked" && (
+                        <p className="mt-1 text-xs text-[var(--ink-soft)]">
+                          <strong>{dict.progress.state.blocked}</strong>
+                          {" · "}
+                          {dict.progress.missing}:{" "}
+                          {(progress.blocked.get(subject.id) ?? [])
+                            .map((m) => {
+                              const needed = byId.get(m.id);
+                              return needed
+                                ? dict.progress.missingItem(
+                                    name(needed),
+                                    m.requirement,
+                                  )
+                                : m.id;
+                            })
+                            .join(", ")}
+                          . {t.blockedNote}
+                        </p>
+                      )}
                       <ul className="mt-2 flex flex-col gap-1">
                         {options.map((entry) => {
                           const isPicked = picked === entry.division;
+                          const detailId = `agenda-option-${subject.id}-${entry.division}`;
                           const overlaps = overlapsWith(entry, entries, agenda)
                             .map((id) => byId.get(id))
                             .filter((s): s is Subject => s !== undefined)
@@ -336,6 +405,7 @@ export function AgendaPage({ plan }: { plan: Plan }) {
                               <button
                                 type="button"
                                 aria-pressed={isPicked}
+                                aria-describedby={detailId}
                                 aria-label={t.pick(
                                   name(subject),
                                   entry.division,
@@ -359,31 +429,39 @@ export function AgendaPage({ plan }: { plan: Plan }) {
                                   {t.divisionLabel(entry.division)}
                                 </span>
                                 {" · "}
-                                {entry.shifts
-                                  .map((s) => dict.schedule.shifts[s])
-                                  .join(" / ")}
-                                {entry.modality &&
-                                  ` · ${dict.schedule.modality[entry.modality]}`}
-                                <span className="block text-xs opacity-90">
-                                  {entry.slots
-                                    .map((slot) => {
-                                      const runs = slotRuns(entry, slot, times);
-                                      const text = runs
-                                        .map((r) =>
-                                          r.from && r.to
-                                            ? dict.schedule.time(r.from, r.to)
-                                            : dict.schedule.modules(r.modules),
-                                        )
-                                        .join(", ");
-                                      return `${dict.schedule.days[slot.day]} ${text || formatModules(slot.modules)}`;
-                                    })
-                                    .join(" · ")}
-                                </span>
-                                {overlaps && !isPicked && (
-                                  <span className="block text-xs text-[#b00020]">
-                                    {t.overlaps(overlaps)}
+                                <span id={detailId}>
+                                  {entry.shifts
+                                    .map((s) => dict.schedule.shifts[s])
+                                    .join(" / ")}
+                                  {entry.modality &&
+                                    ` · ${dict.schedule.modality[entry.modality]}`}
+                                  <span className="block text-xs opacity-90">
+                                    {entry.slots
+                                      .map((slot) => {
+                                        const runs = slotRuns(
+                                          entry,
+                                          slot,
+                                          times,
+                                        );
+                                        const text = runs
+                                          .map((r) =>
+                                            r.from && r.to
+                                              ? dict.schedule.time(r.from, r.to)
+                                              : dict.schedule.modules(
+                                                  r.modules,
+                                                ),
+                                          )
+                                          .join(", ");
+                                        return `${dict.schedule.days[slot.day]} ${text || formatModules(slot.modules)}`;
+                                      })
+                                      .join(" · ")}
                                   </span>
-                                )}
+                                  {overlaps && !isPicked && (
+                                    <span className="block text-xs text-[#b00020]">
+                                      {t.overlaps(overlaps)}
+                                    </span>
+                                  )}
+                                </span>
                               </button>
                             </li>
                           );

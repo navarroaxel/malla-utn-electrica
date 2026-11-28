@@ -1,4 +1,5 @@
 import type { ScheduleEntry, Weekday } from "@/data/schema";
+import type { ProgressState } from "@/lib/progress/progress";
 
 export type Shift = ScheduleEntry["shifts"][number];
 
@@ -192,4 +193,19 @@ export const AGENDA_COLORS = [
 export function colorFor(orderedIds: readonly string[], id: string): string {
   const i = orderedIds.indexOf(id);
   return AGENDA_COLORS[(i < 0 ? 0 : i) % AGENDA_COLORS.length];
+}
+
+/**
+ * Ids of the subjects to list. Passed subjects are hidden unless `showPassed`, but one the
+ * student already put in the agenda always stays so it can be changed or removed.
+ */
+export function listedSubjectIds(
+  orderedIds: readonly string[],
+  progress: ProgressState,
+  showPassed: boolean,
+  agenda: Agenda,
+): string[] {
+  return orderedIds.filter(
+    (id) => showPassed || progress[id] !== "passed" || agenda[id] !== undefined,
+  );
 }

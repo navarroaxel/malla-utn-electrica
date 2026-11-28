@@ -73,3 +73,68 @@ test("filters the subjects with the search box", async ({ page }) => {
   await search.fill("zzzz");
   await expect(page.getByText("No hay materias que coincidan.")).toBeVisible();
 });
+
+test("hides passed subjects, marks blocked ones and still lets you pick them", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    localStorage.setItem(
+      "malla.progress.plan-2023",
+      JSON.stringify({ "electrotecnia-1": "passed" }),
+    );
+  });
+  await page.goto("/agenda/");
+  await page.waitForLoadState("networkidle");
+  const heading = (n: RegExp) =>
+    page.getByRole("heading", { level: 3, name: n });
+  await expect(heading(/Electrotecnia I$/)).toHaveCount(0);
+  await expect(page.getByText("(1 aprobada oculta)")).toBeVisible();
+
+  await page.getByLabel("Mostrar también las aprobadas").check();
+  await expect(heading(/Electrotecnia I$/)).toBeVisible();
+
+  // Máquinas Eléctricas I needs more than Electrotecnia I: it is blocked but pickable.
+  const card = page.getByRole("listitem").filter({
+    has: heading(/Máquinas Eléctricas I$/),
+  });
+  await expect(card.getByText("Bloqueada")).toBeVisible();
+  await card.getByRole("button").first().click();
+  await expect(page.getByText("1 materia en tu agenda")).toBeVisible();
+});
+
+test("division buttons describe their schedule to assistive tech", async ({
+  page,
+}) => {
+  await page.goto("/agenda/");
+  await page.waitForLoadState("networkidle");
+  const button = page.getByRole("button", {
+    name: "Elegir la comisión Q1092 de Fundamentos de Informática",
+  });
+  await expect(button).toHaveAccessibleDescription(/Noche.*Lunes/);
+});
+
+test("picks made in another tab show up and are not overwritten", async ({
+  context,
+  page,
+}) => {
+  await page.goto("/agenda/");
+  await page.waitForLoadState("networkidle");
+  await page
+    .getByRole("button", {
+      name: "Elegir la comisión Q1091 de Integración Eléctrica I",
+    })
+    .click();
+  await expect(page.getByText("1 materia en tu agenda")).toBeVisible();
+
+  const other = await context.newPage();
+  await other.goto("/agenda/");
+  await other.waitForLoadState("networkidle");
+  await other
+    .getByRole("button", {
+      name: "Elegir la comisión Q1091 de Fundamentos de Informática",
+    })
+    .click();
+  await expect(other.getByText("2 materias en tu agenda")).toBeVisible();
+
+  await expect(page.getByText("2 materias en tu agenda")).toBeVisible();
+});

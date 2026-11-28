@@ -14,21 +14,29 @@ const listeners = new Set<() => void>();
 /** Keeps the choice in memory when localStorage is unavailable (private windows…). */
 const memory = new Map<string, string>();
 
-function subscribe(callback: () => void) {
-  listeners.add(callback);
-  window.addEventListener("storage", callback);
-  return () => {
-    listeners.delete(callback);
-    window.removeEventListener("storage", callback);
-  };
-}
-
 /** The student's picked divisions, persisted in localStorage and shared across tabs. */
 export function useAgenda(plan: Plan): [Agenda, (next: Agenda) => void] {
   const key = `malla.agenda.${plan.id}`;
   const valid = useMemo(
     () => validChoices(plan.schedule?.entries ?? []),
     [plan],
+  );
+  // Another tab changed (or cleared) the stored value: drop the in-memory copy so the new
+  // value is read, instead of overwriting it with this tab's stale one on the next edit.
+  const subscribe = useCallback(
+    (callback: () => void) => {
+      const onStorage = (event: StorageEvent) => {
+        if (event.key === null || event.key === key) memory.delete(key);
+        callback();
+      };
+      listeners.add(callback);
+      window.addEventListener("storage", onStorage);
+      return () => {
+        listeners.delete(callback);
+        window.removeEventListener("storage", onStorage);
+      };
+    },
+    [key],
   );
   const raw = useSyncExternalStore(
     subscribe,

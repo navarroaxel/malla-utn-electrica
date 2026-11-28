@@ -6,6 +6,7 @@ import {
   chosenEntries,
   conflictingCells,
   conflictingSubjects,
+  listedSubjectIds,
   occupancy,
   overlapsWith,
   parseAgenda,
@@ -127,11 +128,32 @@ describe("real schedule", () => {
     }
   });
 
-  it("slices the plan down to the scheduled subjects", () => {
+  it("slices the plan keeping every subject (for the graph and the progress)", () => {
     const slice = sliceForAgenda(plan);
-    const scheduled = new Set(plan.schedule?.entries.map((e) => e.subjectId));
-    expect(new Set(slice.subjects.map((s) => s.id))).toEqual(scheduled);
+    expect(slice.subjects.map((s) => s.id)).toEqual(
+      plan.subjects.map((s) => s.id),
+    );
     expect(slice.subjects.every((s) => s.syllabus === undefined)).toBe(true);
     expect(slice.schedule).toEqual(plan.schedule);
+  });
+});
+
+describe("listedSubjectIds", () => {
+  const ids = ["a", "b", "c"];
+
+  it("hides passed subjects by default but not taken ones", () => {
+    expect(
+      listedSubjectIds(ids, { a: "passed", b: "taken" }, false, {}),
+    ).toEqual(["b", "c"]);
+  });
+
+  it("shows everything on request", () => {
+    expect(listedSubjectIds(ids, { a: "passed" }, true, {})).toEqual(ids);
+  });
+
+  it("keeps a passed subject that is already in the agenda", () => {
+    expect(listedSubjectIds(ids, { a: "passed" }, false, { a: "A1" })).toEqual(
+      ids,
+    );
   });
 });

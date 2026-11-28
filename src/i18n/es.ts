@@ -165,6 +165,10 @@ export const es = {
     back: "Volver a la malla",
     intro:
       "Elegí una comisión por materia y mirá cómo queda tu semana. Los choques de horario se marcan solos.",
+    showPassed: "Mostrar también las aprobadas",
+    hiddenPassed: (n: number) =>
+      n === 1 ? "1 aprobada oculta" : `${n} aprobadas ocultas`,
+    blockedNote: "Te faltan correlativas, pero podés elegirla igual.",
     subjects: "Materias",
     grid: "Grilla semanal de la agenda",
     day: "Día",

@@ -166,6 +166,10 @@ export const en: Dictionary = {
     back: "Back to the curriculum",
     intro:
       "Pick a division per subject and see how your week looks. Time clashes are flagged automatically.",
+    showPassed: "Also show passed subjects",
+    hiddenPassed: (n: number) =>
+      n === 1 ? "1 passed subject hidden" : `${n} passed subjects hidden`,
+    blockedNote: "You are missing prerequisites, but you can still pick it.",
     subjects: "Subjects",
     grid: "Weekly planner grid",
     day: "Day",
