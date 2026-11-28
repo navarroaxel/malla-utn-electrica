@@ -115,6 +115,29 @@ describe("slotRuns", () => {
     );
   });
 
+  it("has the evening timetable of four electives, flagged as unverified", () => {
+    const expected: Record<string, [string, string, string]> = {
+      instrumentacion: ["wednesday", "20:45", "23:00"],
+      "energias-renovables-1": ["monday", "20:45", "23:00"],
+      "proteccion-y-control-de-sistemas-electricos": [
+        "monday",
+        "18:15",
+        "20:30",
+      ],
+      "redes-electricas-inteligentes": ["wednesday", "20:45", "23:00"],
+    };
+    for (const [id, [day, from, to]] of Object.entries(expected)) {
+      const [entry] = scheduleFor(plan, id);
+      expect(entry.division, id).toBe("Q5051");
+      expect(entry.shifts, id).toEqual(["evening"]);
+      expect(entry.note?.es, id).toMatch(/sin verificar/);
+      expect(runs(id, "Q5051", day)[0], id).toMatchObject({ from, to });
+    }
+    // The other two electives have no timetable in the tracker.
+    expect(scheduleFor(plan, "ingenieria-y-desarrollo")).toEqual([]);
+    expect(scheduleFor(plan, "gestion-de-la-tecnologia")).toEqual([]);
+  });
+
   it("uses the shift of the entry", () => {
     expect(runs("termodinamica", "Q3051", "saturday")).toEqual([
       { modules: "0–2", from: "13:30", to: "15:45" },

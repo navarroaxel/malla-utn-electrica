@@ -619,6 +619,78 @@
       ],
       "sheetCode": "950539",
       "sheetName": "ELECTRÓNICA II"
+    },
+    {
+      "subjectId": "instrumentacion",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": null,
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [3, 4, 5]
+        }
+      ],
+      "sheetCode": "950563",
+      "sheetName": "Instrumentación",
+      "note": {
+        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
+        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
+      }
+    },
+    {
+      "subjectId": "energias-renovables-1",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": null,
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [3, 4, 5]
+        }
+      ],
+      "sheetCode": "950581",
+      "sheetName": "Energías Renovables I",
+      "note": {
+        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
+        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
+      }
+    },
+    {
+      "subjectId": "proteccion-y-control-de-sistemas-electricos",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": null,
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [0, 1, 2]
+        }
+      ],
+      "sheetCode": "950568",
+      "sheetName": "Protección y Control de Sistemas Eléctricos",
+      "note": {
+        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
+        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
+      }
+    },
+    {
+      "subjectId": "redes-electricas-inteligentes",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": null,
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [3, 4, 5]
+        }
+      ],
+      "sheetCode": "950584",
+      "sheetName": "Redes Inteligentes",
+      "note": {
+        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
+        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
+      }
     }
   ]
 }
