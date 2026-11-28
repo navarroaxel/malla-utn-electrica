@@ -160,6 +160,40 @@ export const en: Dictionary = {
       saturday: "Saturday",
     },
   },
+  agenda: {
+    title: "Class planner",
+    link: "Planner",
+    back: "Back to the curriculum",
+    intro:
+      "Pick a division per subject and see how your week looks. Time clashes are flagged automatically.",
+    subjects: "Subjects",
+    grid: "Weekly planner grid",
+    day: "Day",
+    module: (n: number) => `Module ${n}`,
+    pick: (name: string, division: string) =>
+      `Pick division ${division} of ${name}`,
+    divisionLabel: (division: string) => `Division ${division}`,
+    chosen: "Picked",
+    remove: "Remove",
+    clear: "Clear planner",
+    clearConfirm: "Clear your whole planner?",
+    summary: (n: number) =>
+      n === 0
+        ? "You have not picked any subject yet."
+        : n === 1
+          ? "1 subject in your planner"
+          : `${n} subjects in your planner`,
+    conflictCell: (names: string) => `Time clash: ${names}`,
+    conflictsTitle: "There are time clashes",
+    conflictsText: (names: string) => `These overlap: ${names}.`,
+    overlaps: (names: string) => `Overlaps with ${names}`,
+    noOverlap: "No clashes",
+    unplacedTitle: "Days that cannot be placed on the grid",
+    unplacedText: (name: string, days: string) =>
+      `${name}: ${days}. The timetable sheet does not say the shift of each day.`,
+    persisted: "Your planner is saved in this browser.",
+    empty: "No timetable has been loaded yet.",
+  },
   panel: {
     title: "Subject details",
     close: "Close details",

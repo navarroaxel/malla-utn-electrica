@@ -159,6 +159,40 @@ export const es = {
       saturday: "Sábado",
     },
   },
+  agenda: {
+    title: "Agenda de cursada",
+    link: "Agenda",
+    back: "Volver a la malla",
+    intro:
+      "Elegí una comisión por materia y mirá cómo queda tu semana. Los choques de horario se marcan solos.",
+    subjects: "Materias",
+    grid: "Grilla semanal de la agenda",
+    day: "Día",
+    module: (n: number) => `Módulo ${n}`,
+    pick: (name: string, division: string) =>
+      `Elegir la comisión ${division} de ${name}`,
+    divisionLabel: (division: string) => `Comisión ${division}`,
+    chosen: "Elegida",
+    remove: "Sacar",
+    clear: "Vaciar agenda",
+    clearConfirm: "¿Vaciar toda tu agenda?",
+    summary: (n: number) =>
+      n === 0
+        ? "Todavía no elegiste ninguna materia."
+        : n === 1
+          ? "1 materia en tu agenda"
+          : `${n} materias en tu agenda`,
+    conflictCell: (names: string) => `Choque de horario: ${names}`,
+    conflictsTitle: "Hay choques de horario",
+    conflictsText: (names: string) => `Se superponen: ${names}.`,
+    overlaps: (names: string) => `Se superpone con ${names}`,
+    noOverlap: "Sin choques",
+    unplacedTitle: "Días que no se pueden ubicar en la grilla",
+    unplacedText: (name: string, days: string) =>
+      `${name}: ${days}. La hoja de horarios no indica el turno de cada día.`,
+    persisted: "Tu agenda queda guardada en este navegador.",
+    empty: "Todavía no hay horarios cargados.",
+  },
   panel: {
     title: "Detalle de la materia",
     close: "Cerrar detalle",

@@ -7,6 +7,7 @@ import {
   useState,
   useSyncExternalStore,
 } from "react";
+import Link from "next/link";
 import { CurriculumCanvas } from "@/components/graph/CurriculumCanvas";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { SubjectPanel } from "@/components/panel/SubjectPanel";
@@ -28,6 +29,7 @@ import {
 } from "@/lib/graph";
 import type { Layout } from "@/lib/layout/geometry";
 import { shortCode, type Lens } from "@/lib/profile";
+import { AGENDA_PATH } from "@/lib/site";
 import { setStatus, type Status } from "@/lib/progress/progress";
 import { buildProgressView, countAvailable } from "@/lib/progress/view";
 
@@ -219,6 +221,9 @@ export function CurriculumApp({ plan, layout }: Props) {
             />
             {dict.toolbar.progress}
           </label>
+          <Link href={AGENDA_PATH} className={toolbarButton}>
+            {dict.agenda.link}
+          </Link>
           <div className="ml-auto">
             <LanguageSwitcher />
           </div>

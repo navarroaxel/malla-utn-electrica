@@ -114,7 +114,7 @@ test.describe("metadata", () => {
 
   test("sitemap and robots point at every page", async ({ request }) => {
     const sitemap = await (await request.get("/sitemap.xml")).text();
-    expect(sitemap.match(/<loc>/g)).toHaveLength(43); // home + one page per subject
+    expect(sitemap.match(/<loc>/g)).toHaveLength(44); // home + agenda + one page per subject
     expect(sitemap).toContain("/materias/proyecto-final/");
     const robots = await (await request.get("/robots.txt")).text();
     expect(robots).toMatch(/Allow: \//);
