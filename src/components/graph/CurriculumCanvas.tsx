@@ -16,6 +16,7 @@ import type { Plan } from "@/data/schema";
 import { localize } from "@/i18n";
 import { useI18n } from "@/i18n/provider";
 import { focusSets, type Graph } from "@/lib/graph";
+import { romanLevel } from "@/lib/levels";
 import { LEVEL_GLYPH, type Lens } from "@/lib/profile";
 import { displayStatus, type ProgressView } from "@/lib/progress/view";
 import type { Edge } from "@/lib/graph";
@@ -36,7 +37,6 @@ import {
   type SubjectFlowNode,
 } from "./SubjectNode";
 
-const ROMAN = ["I", "II", "III", "IV", "V", "VI"];
 const LEVEL_LABEL_Y = -44;
 
 const nodeTypes = { subject: SubjectNode, levelLabel: LevelLabel };
@@ -53,6 +53,9 @@ interface Props {
   lens: Lens | null;
   /** "Mi progreso" view, null when the feature is off. */
   progress: ProgressView | null;
+  /** Level selected for marking it as a whole, and the way to select one (progress on only). */
+  selectedLevel: number | null;
+  onSelectLevel: (level: number) => void;
 }
 
 function prefersReducedMotion(): boolean {
@@ -68,6 +71,8 @@ function Canvas({
   onSelect,
   lens,
   progress,
+  selectedLevel,
+  onSelectLevel,
 }: Props) {
   const { locale, dict } = useI18n();
   const flow = useReactFlow();
@@ -202,7 +207,15 @@ function Canvas({
       draggable: false,
       selectable: false,
       focusable: false,
-      data: { label: dict.canvas.level(ROMAN[level - 1] ?? String(level)) },
+      data: {
+        label: dict.canvas.level(romanLevel(level)),
+        selected: selectedLevel === level,
+        // Marking a level only makes sense with "Mi progreso" on.
+        ...(progress && {
+          selectLabel: dict.progress.levelSelect(romanLevel(level)),
+          onSelect: () => onSelectLevel(level),
+        }),
+      },
     }));
     return [...labels, ...subjectNodes];
   }, [
@@ -216,6 +229,8 @@ function Canvas({
     onSelect,
     onNavigate,
     ensureVisible,
+    selectedLevel,
+    onSelectLevel,
   ]);
 
   const flowEdges = useMemo<PrereqFlowEdge[]>(() => {

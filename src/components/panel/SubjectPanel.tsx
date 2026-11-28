@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import type { Plan, Subject } from "@/data/schema";
+import { useState } from "react";
+import { romanLevel } from "@/lib/levels";
 import { useI18n } from "@/i18n/provider";
 import type { Graph } from "@/lib/graph";
-import type { Status } from "@/lib/progress/progress";
+import type { ProgressState, Status } from "@/lib/progress/progress";
 import type { ProgressView } from "@/lib/progress/view";
 import { subjectPath } from "@/lib/site";
 import { SubjectDetail, type DetailNavigation } from "./SubjectDetail";
@@ -13,6 +15,13 @@ interface Props {
   plan: Plan;
   graph: Graph;
   subject: Subject | null;
+  /** Level selected to mark it as a whole; wins over nothing selected, never over a subject. */
+  level: number | null;
+  onSetLevelStatus: (
+    level: number,
+    status: Status,
+    includeEarlier: boolean,
+  ) => void;
   onSelect: (id: string) => void;
   onClose: () => void;
   lensId: string | null;
@@ -30,6 +39,8 @@ export function SubjectPanel({
   plan,
   graph,
   subject,
+  level,
+  onSetLevelStatus,
   onSelect,
   onClose,
   lensId,
@@ -62,7 +73,7 @@ export function SubjectPanel({
     <aside
       aria-label={dict.panel.title}
       aria-live="polite"
-      className={`${subject ? "" : "hidden md:block"} fixed inset-x-0 bottom-0 z-10 max-h-[55vh] overflow-y-auto border-t border-[var(--ink)] bg-white p-4 md:static md:max-h-none md:w-96 md:shrink-0 md:border-t-0 md:border-l`}
+      className={`${subject || level ? "" : "hidden md:block"} fixed inset-x-0 bottom-0 z-10 max-h-[55vh] overflow-y-auto border-t border-[var(--ink)] bg-white p-4 md:static md:max-h-none md:w-96 md:shrink-0 md:border-t-0 md:border-l`}
     >
       {subject ? (
         <>
@@ -82,9 +93,83 @@ export function SubjectPanel({
             </Link>
           </p>
         </>
+      ) : level !== null && progress ? (
+        <LevelDetail
+          plan={plan}
+          level={level}
+          state={progress.state}
+          onSetStatus={(status, includeEarlier) =>
+            onSetLevelStatus(level, status, includeEarlier)
+          }
+          onClose={onClose}
+        />
       ) : (
         <p className="text-[var(--ink-soft)]">{dict.panel.empty}</p>
       )}
     </aside>
+  );
+}
+
+function LevelDetail({
+  plan,
+  level,
+  state,
+  onSetStatus,
+  onClose,
+}: {
+  plan: Plan;
+  level: number;
+  state: ProgressState;
+  onSetStatus: (status: Status, includeEarlier: boolean) => void;
+  onClose: () => void;
+}) {
+  const { dict } = useI18n();
+  // Off by default: "not taken" on level II should not silently wipe level I.
+  const [earlier, setEarlier] = useState(false);
+  const ids = plan.subjects.filter((s) => s.level === level).map((s) => s.id);
+  const passed = ids.filter((id) => state[id] === "passed").length;
+  const taken = ids.filter((id) => state[id] === "taken").length;
+  return (
+    <section aria-labelledby="level-heading">
+      <div className="flex items-start justify-between gap-2">
+        <h2 id="level-heading" className="text-lg font-semibold">
+          {dict.list.caption(romanLevel(level))}
+        </h2>
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label={dict.progress.levelClose}
+          className="px-2 text-xl leading-none focus-visible:outline-2 focus-visible:outline-[var(--energy)]"
+        >
+          ×
+        </button>
+      </div>
+      <p className="mt-1 text-sm text-[var(--ink-soft)]">
+        {dict.progress.levelTitle}.{" "}
+        {dict.progress.levelSummary(passed, taken, ids.length)}
+      </p>
+      <p className="mt-4 text-sm font-medium">{dict.progress.levelMark}</p>
+      <div className="mt-2 flex flex-wrap gap-2">
+        {(["passed", "taken", "none"] as const).map((status) => (
+          <button
+            key={status}
+            type="button"
+            onClick={() => onSetStatus(status, earlier)}
+            className="border border-[var(--ink)] bg-white px-3 py-1 text-sm hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-[var(--energy)]"
+          >
+            {dict.progress.status[status]}
+          </button>
+        ))}
+      </div>
+      <label className="mt-3 flex items-center gap-2 text-sm">
+        <input
+          type="checkbox"
+          checked={earlier}
+          onChange={(e) => setEarlier(e.target.checked)}
+          className="size-4 accent-[var(--ink)]"
+        />
+        {dict.progress.levelEarlier}
+      </label>
+    </section>
   );
 }

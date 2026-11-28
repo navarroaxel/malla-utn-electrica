@@ -27,6 +27,13 @@ export const en: Dictionary = {
     summaryRegion: "My progress summary",
     summary: (passed: number, taken: number, available: number) =>
       `${passed} passed · ${taken} taken · ${available} available now`,
+    levelTitle: "Mark a whole level",
+    levelSummary: (passed: number, taken: number, total: number) =>
+      `${passed} passed · ${taken} taken · ${total} subjects`,
+    levelMark: "Mark every subject as",
+    levelEarlier: "Earlier levels too",
+    levelSelect: (level: string) => `Mark level ${level} as a whole`,
+    levelClose: "Close level",
     statusLabel: "Status of this subject",
     status: { none: "Not taken", taken: "Course taken", passed: "Passed" },
     state: {

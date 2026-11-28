@@ -192,6 +192,75 @@ test.describe("my progress", () => {
     ).toContainText("1 aprobadas · 1 cursadas");
   });
 
+  test("clicking a level marks it as a whole from the side panel", async ({
+    page,
+  }) => {
+    await open(page, "/");
+    // The level labels are plain text until "Mi progreso" is on.
+    await expect(
+      page.getByRole("button", { name: "Marcar el nivel II completo" }),
+    ).toHaveCount(0);
+    await enable(page);
+
+    await page
+      .getByRole("button", { name: "Marcar el nivel II completo" })
+      .click();
+    const panel = page.getByRole("complementary", {
+      name: "Detalle de la materia",
+    });
+    await expect(
+      panel.getByRole("heading", { name: "Nivel II" }),
+    ).toBeVisible();
+    await expect(page).toHaveURL(/lvl=2/);
+
+    // Level II alone: level I stays as it was.
+    await panel.getByRole("button", { name: "Aprobada" }).click();
+    await expect(page.locator("#subject-electrotecnia-1")).toHaveAttribute(
+      "aria-label",
+      /Aprobada/,
+    );
+    await expect(page.locator("#subject-fisica-1")).not.toHaveAttribute(
+      "aria-label",
+      /Aprobada/,
+    );
+    await expect(page.locator("#subject-electrotecnia-2")).not.toHaveAttribute(
+      "aria-label",
+      /Aprobada/,
+    );
+
+    // Adding the earlier levels reaches level I too.
+    await panel.getByLabel("También los niveles anteriores").check();
+    await panel.getByRole("button", { name: "Cursada" }).click();
+    await expect(page.locator("#subject-fisica-1")).toHaveAttribute(
+      "aria-label",
+      /Cursada/,
+    );
+
+    // Picking a subject replaces the level in the panel; Escape closes it.
+    await page.locator("#subject-fisica-1").click();
+    await expect(page).not.toHaveURL(/lvl=/);
+    await page
+      .getByRole("button", { name: "Marcar el nivel I completo" })
+      .click();
+    await page.keyboard.press("Escape");
+    await expect(page).not.toHaveURL(/lvl=/);
+  });
+
+  test("the list view also marks a level", async ({ page }) => {
+    await open(page, "/?view=list");
+    await enable(page);
+    await page
+      .getByRole("button", { name: "Marcar el nivel I completo" })
+      .click();
+    await page
+      .getByRole("complementary", { name: "Detalle de la materia" })
+      .getByRole("button", { name: "Aprobada" })
+      .click();
+    await expect(
+      page.getByRole("region", { name: "Resumen de mi progreso" }),
+    ).toContainText(/[1-9]\d* aprobadas/);
+  });
+
   test("a blocked subject lists what is missing in the detail", async ({
     page,
   }) => {

@@ -25,6 +25,13 @@ export const es = {
     summaryRegion: "Resumen de mi progreso",
     summary: (passed: number, taken: number, available: number) =>
       `${passed} aprobadas · ${taken} cursadas · ${available} disponibles ahora`,
+    levelTitle: "Marcar un nivel completo",
+    levelSummary: (passed: number, taken: number, total: number) =>
+      `${passed} aprobadas · ${taken} cursadas · ${total} materias`,
+    levelMark: "Marcar todas las materias como",
+    levelEarlier: "También los niveles anteriores",
+    levelSelect: (level: string) => `Marcar el nivel ${level} completo`,
+    levelClose: "Cerrar nivel",
     statusLabel: "Estado de esta materia",
     status: { none: "Sin cursar", taken: "Cursada", passed: "Aprobada" },
     state: {
