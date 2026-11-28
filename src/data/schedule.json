@@ -453,7 +453,7 @@
     {
       "subjectId": "maquinas-electricas-2",
       "division": "Q4051",
-      "shifts": ["evening", "morning"],
+      "shifts": ["evening"],
       "modality": "annual",
       "slots": [
         {
@@ -461,12 +461,16 @@
           "modules": [3, 4]
         },
         {
-          "day": "saturday",
+          "day": "friday",
           "modules": [1, 2, 3, 4]
         }
       ],
       "sheetCode": "950533",
-      "sheetName": "MAQUINAS ELECTRICAS II"
+      "sheetName": "MAQUINAS ELECTRICAS II",
+      "note": {
+        "es": "Días y turnos informados por el equipo del proyecto, no salen de la hoja de 2022: ya no se cursa los sábados (hasta 2024 sí) y ahora se cursa el viernes a la noche.",
+        "en": "Days and shifts reported by the project team, not taken from the 2022 sheet: Saturday classes were dropped (they existed until 2024) and the course now meets on Friday evening."
+      }
     },
     {
       "subjectId": "instalaciones-electricas-y-luminotecnia",

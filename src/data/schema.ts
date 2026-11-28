@@ -102,6 +102,7 @@ export const ScheduleEntry = z.object({
   ),
   sheetCode: z.string().nullable(), // code printed on the source sheet
   sheetName: z.string(), // name as printed on the source sheet
+  note: Localized.optional(), // when the entry differs from the sheet, and why
 });
 export type ScheduleEntry = z.infer<typeof ScheduleEntry>;
 

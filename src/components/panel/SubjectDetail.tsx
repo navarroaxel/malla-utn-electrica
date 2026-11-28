@@ -376,6 +376,11 @@ export function SubjectDetail({
                       </li>
                     ))}
                   </ul>
+                  {entry.note && (
+                    <p className="mt-1 text-xs text-[var(--ink-soft)]">
+                      {localize(entry.note, locale)}
+                    </p>
+                  )}
                 </li>
               ))}
             </ul>
