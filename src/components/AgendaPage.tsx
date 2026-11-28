@@ -21,6 +21,7 @@ import {
   toggleDivision,
   type Shift,
 } from "@/lib/agenda";
+import { searchSubjects } from "@/lib/search";
 import {
   SCHEDULE_TARGET_YEAR,
   formatModules,
@@ -49,12 +50,16 @@ export function AgendaPage({ plan }: { plan: Plan }) {
   const t = dict.agenda;
   useDocumentTitle(`${t.title} · ${dict.app.title}`);
   const [agenda, setAgenda] = useAgenda(plan);
-  const [confirmClear, setConfirmClear] = useState(false);
+  const [query, setQuery] = useState("");
 
   const entries = useMemo(() => plan.schedule?.entries ?? [], [plan]);
   const subjects = useMemo(
     () => [...plan.subjects].sort((a, b) => a.number - b.number),
     [plan],
+  );
+  const visible = useMemo(
+    () => searchSubjects(subjects, query, locale),
+    [subjects, query, locale],
   );
   const name = (s: Subject) => localize(s.name, locale);
   const byId = useMemo(
@@ -225,30 +230,15 @@ export function AgendaPage({ plan }: { plan: Plan }) {
               aria-live="polite"
             >
               <span className="text-sm">{t.summary(chosenIds.length)}</span>
-              {chosenIds.length > 0 &&
-                (confirmClear ? (
-                  <>
-                    <span className="text-sm">{t.clearConfirm}</span>
-                    <button
-                      type="button"
-                      className={buttonClass}
-                      onClick={() => {
-                        setAgenda({});
-                        setConfirmClear(false);
-                      }}
-                    >
-                      {t.clear}
-                    </button>
-                  </>
-                ) : (
-                  <button
-                    type="button"
-                    className={buttonClass}
-                    onClick={() => setConfirmClear(true)}
-                  >
-                    {t.clear}
-                  </button>
-                ))}
+              {chosenIds.length > 0 && (
+                <button
+                  type="button"
+                  className={buttonClass}
+                  onClick={() => setAgenda({})}
+                >
+                  {t.clear}
+                </button>
+              )}
               <span className="text-xs text-[var(--ink-soft)]">
                 {t.persisted}
               </span>
@@ -283,8 +273,27 @@ export function AgendaPage({ plan }: { plan: Plan }) {
               <h2 id="agenda-subjects" className="text-lg font-semibold">
                 {t.subjects}
               </h2>
+              <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1">
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder={dict.search.placeholder}
+                  aria-label={dict.search.title}
+                  className="w-full max-w-sm border border-[var(--ink)] px-3 py-1.5 text-sm focus-visible:outline-2 focus-visible:outline-[var(--energy)]"
+                />
+                <span
+                  className="text-sm text-[var(--ink-soft)]"
+                  aria-live="polite"
+                >
+                  {query.trim() !== "" && dict.search.results(visible.length)}
+                </span>
+              </div>
+              {visible.length === 0 && (
+                <p className="mt-3 text-sm">{dict.search.none}</p>
+              )}
               <ul className="mt-3 grid gap-4 md:grid-cols-2">
-                {subjects.map((subject) => {
+                {visible.map((subject) => {
                   const options = scheduleFor(plan, subject.id);
                   const picked = agenda[subject.id];
                   return (

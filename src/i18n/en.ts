@@ -176,7 +176,6 @@ export const en: Dictionary = {
     chosen: "Picked",
     remove: "Remove",
     clear: "Clear planner",
-    clearConfirm: "Clear your whole planner?",
     summary: (n: number) =>
       n === 0
         ? "You have not picked any subject yet."

@@ -175,7 +175,6 @@ export const es = {
     chosen: "Elegida",
     remove: "Sacar",
     clear: "Vaciar agenda",
-    clearConfirm: "¿Vaciar toda tu agenda?",
     summary: (n: number) =>
       n === 0
         ? "Todavía no elegiste ninguna materia."
