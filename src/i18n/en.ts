@@ -27,6 +27,13 @@ export const en: Dictionary = {
     summaryRegion: "My progress summary",
     summary: (passed: number, taken: number, available: number) =>
       `${passed} passed · ${taken} taken · ${available} available now`,
+    levelTitle: "Mark a whole level",
+    levelSummary: (passed: number, taken: number, total: number) =>
+      `${passed} passed · ${taken} taken · ${total} subjects`,
+    levelMark: "Mark every subject as",
+    levelEarlier: "Earlier levels too",
+    levelSelect: (level: string) => `Mark level ${level} as a whole`,
+    levelClose: "Close level",
     statusLabel: "Status of this subject",
     status: { none: "Not taken", taken: "Course taken", passed: "Passed" },
     state: {
@@ -159,6 +166,43 @@ export const en: Dictionary = {
       friday: "Friday",
       saturday: "Saturday",
     },
+  },
+  agenda: {
+    title: "Class planner",
+    link: "Planner",
+    back: "Back to the curriculum",
+    intro:
+      "Pick a division per subject and see how your week looks. Time clashes are flagged automatically.",
+    showPassed: "Also show passed subjects",
+    hiddenPassed: (n: number) =>
+      n === 1 ? "1 passed subject hidden" : `${n} passed subjects hidden`,
+    blockedNote: "You are missing prerequisites, but you can still pick it.",
+    subjects: "Subjects",
+    grid: "Weekly planner grid",
+    day: "Day",
+    module: (n: number) => `Module ${n}`,
+    pick: (name: string, division: string) =>
+      `Pick division ${division} of ${name}`,
+    divisionLabel: (division: string) => `Division ${division}`,
+    chosen: "Picked",
+    remove: "Remove",
+    clear: "Clear planner",
+    summary: (n: number) =>
+      n === 0
+        ? "You have not picked any subject yet."
+        : n === 1
+          ? "1 subject in your planner"
+          : `${n} subjects in your planner`,
+    conflictCell: (names: string) => `Time clash: ${names}`,
+    conflictsTitle: "There are time clashes",
+    conflictsText: (names: string) => `These overlap: ${names}.`,
+    overlaps: (names: string) => `Overlaps with ${names}`,
+    noOverlap: "No clashes",
+    unplacedTitle: "Days that cannot be placed on the grid",
+    unplacedText: (name: string, days: string) =>
+      `${name}: ${days}. The timetable sheet does not say the shift of each day.`,
+    persisted: "Your planner is saved in this browser.",
+    empty: "No timetable has been loaded yet.",
   },
   panel: {
     title: "Subject details",

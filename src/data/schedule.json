@@ -453,7 +453,7 @@
     {
       "subjectId": "maquinas-electricas-2",
       "division": "Q4051",
-      "shifts": ["evening", "morning"],
+      "shifts": ["evening"],
       "modality": "annual",
       "slots": [
         {
@@ -461,12 +461,16 @@
           "modules": [3, 4]
         },
         {
-          "day": "saturday",
+          "day": "friday",
           "modules": [1, 2, 3, 4]
         }
       ],
       "sheetCode": "950533",
-      "sheetName": "MAQUINAS ELECTRICAS II"
+      "sheetName": "MAQUINAS ELECTRICAS II",
+      "note": {
+        "es": "Días y turnos informados por el equipo del proyecto, no salen de la hoja de 2022: ya no se cursa los sábados (hasta 2024 sí) y ahora se cursa el viernes a la noche.",
+        "en": "Days and shifts reported by the project team, not taken from the 2022 sheet: Saturday classes were dropped (they existed until 2024) and the course now meets on Friday evening."
+      }
     },
     {
       "subjectId": "instalaciones-electricas-y-luminotecnia",
@@ -615,6 +619,78 @@
       ],
       "sheetCode": "950539",
       "sheetName": "ELECTRÓNICA II"
+    },
+    {
+      "subjectId": "instrumentacion",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": null,
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [3, 4, 5]
+        }
+      ],
+      "sheetCode": "950563",
+      "sheetName": "Instrumentación",
+      "note": {
+        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
+        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
+      }
+    },
+    {
+      "subjectId": "energias-renovables-1",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": null,
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [3, 4, 5]
+        }
+      ],
+      "sheetCode": "950581",
+      "sheetName": "Energías Renovables I",
+      "note": {
+        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
+        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
+      }
+    },
+    {
+      "subjectId": "proteccion-y-control-de-sistemas-electricos",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": null,
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [0, 1, 2]
+        }
+      ],
+      "sheetCode": "950568",
+      "sheetName": "Protección y Control de Sistemas Eléctricos",
+      "note": {
+        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
+        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
+      }
+    },
+    {
+      "subjectId": "redes-electricas-inteligentes",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": null,
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [3, 4, 5]
+        }
+      ],
+      "sheetCode": "950584",
+      "sheetName": "Redes Inteligentes",
+      "note": {
+        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
+        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
+      }
     }
   ]
 }

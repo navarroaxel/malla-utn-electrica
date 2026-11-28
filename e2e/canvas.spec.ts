@@ -6,7 +6,7 @@ test("renders every subject of the plan as a focusable button", async ({
   page,
 }) => {
   await page.goto("/");
-  await expect(page.locator("button[id^='subject-']")).toHaveCount(42);
+  await expect(page.locator("button[id^='subject-']")).toHaveCount(47);
 });
 
 test("clicking a subject opens its detail and energizes its conductors", async ({
@@ -63,9 +63,9 @@ test("shows more conductors when all prerequisites are requested", async ({
 }) => {
   await page.goto("/");
   const edges = page.locator(".prereq-edge");
-  await expect(edges).toHaveCount(148);
+  await expect(edges).toHaveCount(166);
   await page.getByLabel("Mostrar todas las correlativas").check();
-  await expect(edges).toHaveCount(153);
+  await expect(edges).toHaveCount(173);
 });
 
 test("the detail panel shows the graduate profile section as a draft", async ({

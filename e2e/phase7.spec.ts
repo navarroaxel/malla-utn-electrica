@@ -128,7 +128,7 @@ test.describe("list view", () => {
   }) => {
     await open(page, "/?view=list");
     await expect(page.getByRole("table")).toHaveCount(5);
-    await expect(page.locator("button[id^='list-subject-']")).toHaveCount(42);
+    await expect(page.locator("button[id^='list-subject-']")).toHaveCount(47);
     await expect(page.getByRole("caption").first()).toContainText("Nivel I");
     await page.locator("#list-subject-fisica-2").click();
     await expect(
@@ -144,7 +144,7 @@ test.describe("list view", () => {
     await open(page, "/");
     await expect(page.getByRole("table").first()).toBeVisible();
     await page.getByRole("button", { name: "Malla" }).click();
-    await expect(page.locator("button[id^='subject-']")).toHaveCount(42);
+    await expect(page.locator("button[id^='subject-']")).toHaveCount(47);
     await expect(page).toHaveURL(/view=graph/);
   });
 
@@ -190,6 +190,75 @@ test.describe("my progress", () => {
     await expect(
       page.getByRole("region", { name: "Resumen de mi progreso" }),
     ).toContainText("1 aprobadas · 1 cursadas");
+  });
+
+  test("clicking a level marks it as a whole from the side panel", async ({
+    page,
+  }) => {
+    await open(page, "/");
+    // The level labels are plain text until "Mi progreso" is on.
+    await expect(
+      page.getByRole("button", { name: "Marcar el nivel II completo" }),
+    ).toHaveCount(0);
+    await enable(page);
+
+    await page
+      .getByRole("button", { name: "Marcar el nivel II completo" })
+      .click();
+    const panel = page.getByRole("complementary", {
+      name: "Detalle de la materia",
+    });
+    await expect(
+      panel.getByRole("heading", { name: "Nivel II" }),
+    ).toBeVisible();
+    await expect(page).toHaveURL(/lvl=2/);
+
+    // Level II alone: level I stays as it was.
+    await panel.getByRole("button", { name: "Aprobada" }).click();
+    await expect(page.locator("#subject-electrotecnia-1")).toHaveAttribute(
+      "aria-label",
+      /Aprobada/,
+    );
+    await expect(page.locator("#subject-fisica-1")).not.toHaveAttribute(
+      "aria-label",
+      /Aprobada/,
+    );
+    await expect(page.locator("#subject-electrotecnia-2")).not.toHaveAttribute(
+      "aria-label",
+      /Aprobada/,
+    );
+
+    // Adding the earlier levels reaches level I too.
+    await panel.getByLabel("También los niveles anteriores").check();
+    await panel.getByRole("button", { name: "Cursada" }).click();
+    await expect(page.locator("#subject-fisica-1")).toHaveAttribute(
+      "aria-label",
+      /Cursada/,
+    );
+
+    // Picking a subject replaces the level in the panel; Escape closes it.
+    await page.locator("#subject-fisica-1").click();
+    await expect(page).not.toHaveURL(/lvl=/);
+    await page
+      .getByRole("button", { name: "Marcar el nivel I completo" })
+      .click();
+    await page.keyboard.press("Escape");
+    await expect(page).not.toHaveURL(/lvl=/);
+  });
+
+  test("the list view also marks a level", async ({ page }) => {
+    await open(page, "/?view=list");
+    await enable(page);
+    await page
+      .getByRole("button", { name: "Marcar el nivel I completo" })
+      .click();
+    await page
+      .getByRole("complementary", { name: "Detalle de la materia" })
+      .getByRole("button", { name: "Aprobada" })
+      .click();
+    await expect(
+      page.getByRole("region", { name: "Resumen de mi progreso" }),
+    ).toContainText(/[1-9]\d* aprobadas/);
   });
 
   test("a blocked subject lists what is missing in the detail", async ({
@@ -294,7 +363,7 @@ test.describe("embed mode", () => {
     await open(page, "/?embed=1");
     await expect(page.getByRole("heading", { level: 1 })).toHaveCount(0);
     await expect(page.getByRole("button", { name: /Buscar/ })).toHaveCount(0);
-    await expect(page.locator("button[id^='subject-']")).toHaveCount(42);
+    await expect(page.locator("button[id^='subject-']")).toHaveCount(47);
     await page.locator("#subject-fisica-2").click();
     await expect(
       page.getByRole("heading", { level: 2, name: "Física II" }),

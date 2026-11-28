@@ -172,14 +172,33 @@ function SubjectNodeView({ data }: NodeProps<SubjectFlowNode>) {
 
 export const SubjectNode = memo(SubjectNodeView);
 
-export type LevelLabelNode = Node<{ label: string }, "levelLabel">;
+export type LevelLabelNode = Node<
+  {
+    label: string;
+    /** Accessible name of the button; only set when the level can be selected. */
+    selectLabel?: string;
+    selected: boolean;
+    onSelect?: () => void;
+  },
+  "levelLabel"
+>;
+
+const LEVEL_LABEL =
+  "w-[210px] border-b-2 border-[var(--ink)] pb-1 font-mono text-xs tracking-widest text-[var(--ink-soft)] uppercase";
 
 export const LevelLabel = memo(function LevelLabelView({
   data,
 }: NodeProps<LevelLabelNode>) {
+  if (!data.onSelect) return <div className={LEVEL_LABEL}>{data.label}</div>;
   return (
-    <div className="w-[210px] border-b-2 border-[var(--ink)] pb-1 font-mono text-xs tracking-widest text-[var(--ink-soft)] uppercase">
+    <button
+      type="button"
+      aria-pressed={data.selected}
+      aria-label={data.selectLabel}
+      onClick={data.onSelect}
+      className={`${LEVEL_LABEL} block cursor-pointer text-left hover:text-[var(--ink)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--energy)] ${data.selected ? "border-[var(--energy)] text-[var(--ink)]" : ""}`}
+    >
       {data.label}
-    </div>
+    </button>
   );
 });

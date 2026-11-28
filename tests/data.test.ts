@@ -5,7 +5,7 @@ import competencies from "@/data/competencies.json";
 import reservedActivities from "@/data/reserved-activities.json";
 
 describe("loadPlan2023", () => {
-  it("loads the 41 subjects of Ord. 1874 across five levels, plus the draft elective", () => {
+  it("loads the 41 subjects of Ord. 1874 across five levels, plus the six draft electives", () => {
     const plan = loadPlan2023();
     const core = plan.subjects.filter((s) => !s.isElective);
     expect(core.map((s) => s.number)).toEqual(
@@ -17,7 +17,7 @@ describe("loadPlan2023", () => {
     expect(perLevel).toEqual([8, 9, 9, 9, 6]);
     expect(
       plan.subjects.filter((s) => s.isElective).map((s) => s.number),
-    ).toEqual([42]);
+    ).toEqual([42, 43, 44, 45, 46, 47]);
   });
 
   it("marks every seeded profile as draft", () => {
@@ -153,13 +153,40 @@ describe("Plan 2023 prerequisites", () => {
   const idOf = (n: number) => plan.subjects.find((s) => s.number === n)!.id;
 
   it("matches the ordinance table", () => {
-    for (const subject of plan.subjects) {
+    for (const subject of plan.subjects.filter((s) => !s.isElective)) {
       const [taken, passed] = ORDINANCE_1874[subject.number] ?? [[], []];
       expect(subject.prerequisites, `subject ${subject.number}`).toEqual({
         taken: taken.map(idOf),
         passed: passed.map(idOf),
       });
     }
+  });
+
+  it("keeps the electives as unverified drafts that only require known subjects", () => {
+    const electives = plan.subjects.filter((s) => s.isElective);
+    expect(electives).toHaveLength(6);
+    const ids = new Set(plan.subjects.map((s) => s.id));
+    for (const e of electives) {
+      expect(e.profile.status, e.id).toBe("draft");
+      expect(e.level, e.id).toBe(5);
+      expect(e.hoursPerWeek, e.id).toBeNull();
+      // "passed" already implies "taken": the table never repeats a subject in both.
+      const { taken, passed } = e.prerequisites;
+      expect(
+        taken.filter((id) => passed.includes(id)),
+        e.id,
+      ).toEqual([]);
+      for (const id of [...taken, ...passed])
+        expect(ids.has(id), id).toBe(true);
+    }
+    // The five that come from the shared tracker say so.
+    expect(
+      electives
+        .filter((e) =>
+          e.sources.some((x) => x.includes("SFTiqgaTnEZGc2SG47nKZt")),
+        )
+        .map((e) => e.number),
+    ).toEqual([42, 43, 44, 45, 46, 47]);
   });
 
   it("records the special conditions", () => {
@@ -412,8 +439,9 @@ describe("Plan 2023 data from Ord. C.S. 1873", () => {
     expect(bySubject(1).profile.reservedActivities).toEqual([]);
   });
 
-  it("carries the syllabus of every subject", () => {
-    for (const s of plan.subjects) {
+  it("carries the syllabus of every subject that has a program", () => {
+    // Electives without a program (the tracker's) have none yet.
+    for (const s of plan.subjects.filter((s) => !s.isElective || s.syllabus)) {
       expect(
         s.syllabus?.objectives.length,
         `objectives of ${s.number}`,

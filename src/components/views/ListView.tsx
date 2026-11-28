@@ -3,11 +3,10 @@
 import type { Plan, Subject } from "@/data/schema";
 import { localize } from "@/i18n";
 import { useI18n } from "@/i18n/provider";
+import { romanLevel } from "@/lib/levels";
 import { LEVEL_GLYPH, type Lens } from "@/lib/profile";
 import { statusOf, type Status } from "@/lib/progress/progress";
 import { displayStatus, type ProgressView } from "@/lib/progress/view";
-
-const ROMAN = ["I", "II", "III", "IV", "V", "VI"];
 
 interface Props {
   plan: Plan;
@@ -15,6 +14,9 @@ interface Props {
   onSelect: (id: string) => void;
   lens: Lens | null;
   progress: ProgressView | null;
+  /** Level selected for marking it as a whole (progress on only). */
+  selectedLevel?: number | null;
+  onSelectLevel?: (level: number) => void;
   onSetStatus: (id: string, status: Status) => void;
 }
 
@@ -25,6 +27,8 @@ export function ListView({
   onSelect,
   lens,
   progress,
+  selectedLevel = null,
+  onSelectLevel,
   onSetStatus,
 }: Props) {
   const { locale, dict } = useI18n();
@@ -57,7 +61,19 @@ export function ListView({
           className="mb-8 w-full table-fixed border-collapse text-sm"
         >
           <caption className="border-b-2 border-[var(--ink)] pb-1 text-left font-mono text-xs tracking-widest uppercase">
-            {dict.list.caption(ROMAN[level - 1] ?? String(level))}
+            {progress && onSelectLevel ? (
+              <button
+                type="button"
+                aria-pressed={selectedLevel === level}
+                aria-label={dict.progress.levelSelect(romanLevel(level))}
+                onClick={() => onSelectLevel(level)}
+                className={`cursor-pointer tracking-widest uppercase underline decoration-dotted underline-offset-4 hover:decoration-solid focus-visible:outline-2 focus-visible:outline-[var(--energy)] ${selectedLevel === level ? "text-[var(--energy)]" : ""}`}
+              >
+                {dict.list.caption(romanLevel(level))}
+              </button>
+            ) : (
+              dict.list.caption(romanLevel(level))
+            )}
           </caption>
           <colgroup>
             <col className="w-12" />

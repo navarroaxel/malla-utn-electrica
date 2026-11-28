@@ -4,6 +4,7 @@ import {
   decodeProgress,
   encodeProgress,
   parseProgress,
+  setLevelStatus,
   serializeProgress,
   setStatus,
   statusOf,
@@ -83,5 +84,39 @@ describe("progress code", () => {
   it("tolerates surrounding whitespace", () => {
     const code = encodeProgress({ s5: "taken" }, ids);
     expect(decodeProgress(`  ${code}\n`, ids)).toEqual({ s5: "taken" });
+  });
+});
+
+describe("setLevelStatus", () => {
+  const subjects = [
+    { id: "a", level: 1 },
+    { id: "b", level: 1 },
+    { id: "c", level: 2 },
+  ];
+
+  it("sets every subject of the level and leaves the others alone", () => {
+    expect(setLevelStatus({ c: "taken" }, subjects, 1, "passed")).toEqual({
+      a: "passed",
+      b: "passed",
+      c: "taken",
+    });
+  });
+
+  it("can include every earlier level", () => {
+    expect(setLevelStatus({}, subjects, 2, "passed", true)).toEqual({
+      a: "passed",
+      b: "passed",
+      c: "passed",
+    });
+    expect(setLevelStatus({}, subjects, 1, "passed", true)).toEqual({
+      a: "passed",
+      b: "passed",
+    });
+  });
+
+  it("clears the level with 'none'", () => {
+    expect(
+      setLevelStatus({ a: "passed", c: "passed" }, subjects, 1, "none"),
+    ).toEqual({ c: "passed" });
   });
 });

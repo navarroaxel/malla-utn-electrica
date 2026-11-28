@@ -25,6 +25,13 @@ export const es = {
     summaryRegion: "Resumen de mi progreso",
     summary: (passed: number, taken: number, available: number) =>
       `${passed} aprobadas · ${taken} cursadas · ${available} disponibles ahora`,
+    levelTitle: "Marcar un nivel completo",
+    levelSummary: (passed: number, taken: number, total: number) =>
+      `${passed} aprobadas · ${taken} cursadas · ${total} materias`,
+    levelMark: "Marcar todas las materias como",
+    levelEarlier: "También los niveles anteriores",
+    levelSelect: (level: string) => `Marcar el nivel ${level} completo`,
+    levelClose: "Cerrar nivel",
     statusLabel: "Estado de esta materia",
     status: { none: "Sin cursar", taken: "Cursada", passed: "Aprobada" },
     state: {
@@ -158,6 +165,43 @@ export const es = {
       friday: "Viernes",
       saturday: "Sábado",
     },
+  },
+  agenda: {
+    title: "Agenda de cursada",
+    link: "Agenda",
+    back: "Volver a la malla",
+    intro:
+      "Elegí una comisión por materia y mirá cómo queda tu semana. Los choques de horario se marcan solos.",
+    showPassed: "Mostrar también las aprobadas",
+    hiddenPassed: (n: number) =>
+      n === 1 ? "1 aprobada oculta" : `${n} aprobadas ocultas`,
+    blockedNote: "Te faltan correlativas, pero podés elegirla igual.",
+    subjects: "Materias",
+    grid: "Grilla semanal de la agenda",
+    day: "Día",
+    module: (n: number) => `Módulo ${n}`,
+    pick: (name: string, division: string) =>
+      `Elegir la comisión ${division} de ${name}`,
+    divisionLabel: (division: string) => `Comisión ${division}`,
+    chosen: "Elegida",
+    remove: "Sacar",
+    clear: "Vaciar agenda",
+    summary: (n: number) =>
+      n === 0
+        ? "Todavía no elegiste ninguna materia."
+        : n === 1
+          ? "1 materia en tu agenda"
+          : `${n} materias en tu agenda`,
+    conflictCell: (names: string) => `Choque de horario: ${names}`,
+    conflictsTitle: "Hay choques de horario",
+    conflictsText: (names: string) => `Se superponen: ${names}.`,
+    overlaps: (names: string) => `Se superpone con ${names}`,
+    noOverlap: "Sin choques",
+    unplacedTitle: "Días que no se pueden ubicar en la grilla",
+    unplacedText: (name: string, days: string) =>
+      `${name}: ${days}. La hoja de horarios no indica el turno de cada día.`,
+    persisted: "Tu agenda queda guardada en este navegador.",
+    empty: "Todavía no hay horarios cargados.",
   },
   panel: {
     title: "Detalle de la materia",

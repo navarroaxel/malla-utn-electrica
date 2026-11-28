@@ -14,6 +14,8 @@ export function subjectPath(id: string): string {
   return `/materias/${id}/`;
 }
 
+export const AGENDA_PATH = "/agenda/";
+
 /** Absolute URL of a path inside the site. */
 export function absoluteUrl(path: string): string {
   return new URL(path.replace(/^\//, ""), SITE_URL).toString();

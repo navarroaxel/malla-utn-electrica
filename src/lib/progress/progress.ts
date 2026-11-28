@@ -33,6 +33,22 @@ export function toSets(state: ProgressState): {
   return { taken, passed };
 }
 
+/**
+ * Sets the same status on every subject of a level (and of the earlier ones when
+ * `includeEarlier`, for "I am in third year"); other levels are left untouched.
+ */
+export function setLevelStatus(
+  state: ProgressState,
+  subjects: readonly { id: string; level: number }[],
+  level: number,
+  status: Status,
+  includeEarlier = false,
+): ProgressState {
+  return subjects
+    .filter((s) => (includeEarlier ? s.level <= level : s.level === level))
+    .reduce((acc, s) => setStatus(acc, s.id, status), state);
+}
+
 export function countStatuses(state: ProgressState): {
   taken: number;
   passed: number;

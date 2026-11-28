@@ -49,7 +49,7 @@ describe("reference schedule", () => {
       "Q4051",
       [
         { day: "wednesday", modules: [3, 4] },
-        { day: "saturday", modules: [1, 2, 3, 4] },
+        { day: "friday", modules: [1, 2, 3, 4] },
       ],
     ],
     [
@@ -103,6 +103,41 @@ describe("slotRuns", () => {
     ]);
   });
 
+  it("shows Máquinas Eléctricas II on Wednesday and Friday evenings, with its provenance", () => {
+    expect(runs("maquinas-electricas-2", "Q4051", "wednesday")).toEqual([
+      { modules: "3–4", from: "20:45", to: "22:15" },
+    ]);
+    expect(runs("maquinas-electricas-2", "Q4051", "friday")).toEqual([
+      { modules: "1–4", from: "19:00", to: "22:15" },
+    ]);
+    expect(scheduleFor(plan, "maquinas-electricas-2")[0].note?.es).toMatch(
+      /sábados/,
+    );
+  });
+
+  it("has the evening timetable of four electives, flagged as unverified", () => {
+    const expected: Record<string, [string, string, string]> = {
+      instrumentacion: ["wednesday", "20:45", "23:00"],
+      "energias-renovables-1": ["monday", "20:45", "23:00"],
+      "proteccion-y-control-de-sistemas-electricos": [
+        "monday",
+        "18:15",
+        "20:30",
+      ],
+      "redes-electricas-inteligentes": ["wednesday", "20:45", "23:00"],
+    };
+    for (const [id, [day, from, to]] of Object.entries(expected)) {
+      const [entry] = scheduleFor(plan, id);
+      expect(entry.division, id).toBe("Q5051");
+      expect(entry.shifts, id).toEqual(["evening"]);
+      expect(entry.note?.es, id).toMatch(/sin verificar/);
+      expect(runs(id, "Q5051", day)[0], id).toMatchObject({ from, to });
+    }
+    // The other two electives have no timetable in the tracker.
+    expect(scheduleFor(plan, "ingenieria-y-desarrollo")).toEqual([]);
+    expect(scheduleFor(plan, "gestion-de-la-tecnologia")).toEqual([]);
+  });
+
   it("uses the shift of the entry", () => {
     expect(runs("termodinamica", "Q3051", "saturday")).toEqual([
       { modules: "0–2", from: "13:30", to: "15:45" },
@@ -113,8 +148,12 @@ describe("slotRuns", () => {
   });
 
   it("does not guess when the sheet is ambiguous", () => {
-    // Two shifts (evening + morning) and no way to tell which day is which.
-    expect(runs("maquinas-electricas-2", "Q4051", "wednesday")).toEqual([
+    // Two shifts and no way to tell which day is which.
+    const twoShifts = {
+      shifts: ["evening", "morning"] as ("evening" | "morning")[],
+    };
+    const slot = { day: "wednesday" as const, modules: [3, 4] };
+    expect(slotRuns(twoShifts, slot, plan.schedule?.moduleTimes)).toEqual([
       { modules: "3–4" },
     ]);
     // Evening shift with Saturday classes.

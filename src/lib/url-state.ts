@@ -1,6 +1,8 @@
 export interface UrlState {
   /** Selected subject id (`s`). */
   subject: string | null;
+  /** Level selected to mark it as a whole in "Mi progreso" (`lvl`). */
+  level: number | null;
   /** Competency shown through the lens (`lens`). */
   lens: string | null;
   /** Forced view (`view`); null = automatic by screen width. */
@@ -16,7 +18,9 @@ export interface UrlState {
 export function parseUrlState(search: string): UrlState {
   const params = new URLSearchParams(search);
   const view = params.get("view");
+  const level = Number(params.get("lvl"));
   return {
+    level: Number.isInteger(level) && level >= 1 ? level : null,
     subject: params.get("s") || null,
     lens: params.get("lens") || null,
     view: view === "graph" || view === "list" ? view : null,
@@ -28,6 +32,7 @@ export function parseUrlState(search: string): UrlState {
 
 const KEYS: Record<keyof UrlState, string> = {
   subject: "s",
+  level: "lvl",
   lens: "lens",
   view: "view",
   embed: "embed",

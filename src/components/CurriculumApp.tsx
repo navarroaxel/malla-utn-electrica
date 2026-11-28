@@ -7,6 +7,7 @@ import {
   useState,
   useSyncExternalStore,
 } from "react";
+import Link from "next/link";
 import { CurriculumCanvas } from "@/components/graph/CurriculumCanvas";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { SubjectPanel } from "@/components/panel/SubjectPanel";
@@ -28,7 +29,12 @@ import {
 } from "@/lib/graph";
 import type { Layout } from "@/lib/layout/geometry";
 import { shortCode, type Lens } from "@/lib/profile";
-import { setStatus, type Status } from "@/lib/progress/progress";
+import { AGENDA_PATH } from "@/lib/site";
+import {
+  setLevelStatus,
+  setStatus,
+  type Status,
+} from "@/lib/progress/progress";
 import { buildProgressView, countAvailable } from "@/lib/progress/view";
 
 interface Props {
@@ -110,8 +116,25 @@ export function CurriculumApp({ plan, layout }: Props) {
     };
   }, [plan, lensId, locale]);
   const subject = plan.subjects.find((s) => s.id === selectedId) ?? null;
+  // A level can only be marked with "Mi progreso" on, and never together with a subject.
+  const selectedLevel =
+    progress && !subject && plan.subjects.some((s) => s.level === url.level)
+      ? url.level
+      : null;
 
-  const select = (id: string | null) => updateUrl({ subject: id });
+  const select = (id: string | null) => updateUrl({ subject: id, level: null });
+  const selectLevel = (level: number) =>
+    updateUrl({ level: selectedLevel === level ? null : level, subject: null });
+  const setLevel = (level: number, status: Status, includeEarlier: boolean) =>
+    setProgressState(
+      setLevelStatus(
+        progressState,
+        plan.subjects,
+        level,
+        status,
+        includeEarlier,
+      ),
+    );
   const setLens = (id: string | null) => updateUrl({ lens: id });
   const setSubjectStatus = (id: string, status: Status) =>
     setProgressState(setStatus(progressState, id, status));
@@ -131,7 +154,7 @@ export function CurriculumApp({ plan, layout }: Props) {
         event.preventDefault();
         setSearchOpen(true);
       } else if (event.key === "Escape" && !searchOpen) {
-        updateUrl({ subject: null });
+        updateUrl({ subject: null, level: null });
       }
     };
     window.addEventListener("keydown", onKey);
@@ -219,6 +242,9 @@ export function CurriculumApp({ plan, layout }: Props) {
             />
             {dict.toolbar.progress}
           </label>
+          <Link href={AGENDA_PATH} className={toolbarButton}>
+            {dict.agenda.link}
+          </Link>
           <div className="ml-auto">
             <LanguageSwitcher />
           </div>
@@ -271,6 +297,8 @@ export function CurriculumApp({ plan, layout }: Props) {
               onSelect={select}
               lens={lens}
               progress={progress}
+              selectedLevel={selectedLevel}
+              onSelectLevel={selectLevel}
             />
           ) : (
             <ListView
@@ -279,6 +307,8 @@ export function CurriculumApp({ plan, layout }: Props) {
               onSelect={select}
               lens={lens}
               progress={progress}
+              selectedLevel={selectedLevel}
+              onSelectLevel={selectLevel}
               onSetStatus={setSubjectStatus}
             />
           )}
@@ -286,6 +316,8 @@ export function CurriculumApp({ plan, layout }: Props) {
             plan={plan}
             graph={graph}
             subject={subject}
+            level={selectedLevel}
+            onSetLevelStatus={setLevel}
             onSelect={select}
             onClose={() => select(null)}
             lensId={lensId}
