@@ -2686,7 +2686,11 @@
       "isIntegrative": false,
       "isElective": true,
       "prerequisites": {
-        "taken": [],
+        "taken": [
+          "maquinas-electricas-1",
+          "maquinas-electricas-2",
+          "instalaciones-electricas-y-luminotecnia"
+        ],
         "passed": []
       },
       "syllabus": {
@@ -2739,7 +2743,169 @@
         "status": "draft"
       },
       "sources": [
-        "docs/sources/smart-grids.pdf (programa de la cátedra «Redes Eléctricas Inteligentes»: fundamentación, objetivos y contenidos analíticos; contenidos mínimos, carga horaria y correlativas figuran «En desarrollo»)"
+        "docs/sources/smart-grids.pdf (programa de la cátedra «Redes Eléctricas Inteligentes»: fundamentación, objetivos y contenidos analíticos; contenidos mínimos, carga horaria y correlativas figuran «En desarrollo»)",
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950584): correlativas sin verificar contra la Ord. C.S. 1874"
+      ]
+    },
+    {
+      "id": "ingenieria-y-desarrollo",
+      "number": 43,
+      "name": {
+        "es": "Ingeniería y Desarrollo"
+      },
+      "level": 5,
+      "term": null,
+      "hoursPerWeek": null,
+      "totalHours": null,
+      "block": null,
+      "isIntegrative": false,
+      "isElective": true,
+      "prerequisites": {
+        "taken": ["integracion-electrica-1", "integracion-electrica-2"],
+        "passed": []
+      },
+      "profile": {
+        "summary": {
+          "es": ""
+        },
+        "competencies": [],
+        "reservedActivities": [],
+        "status": "draft"
+      },
+      "sources": [
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 959896): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
+      ]
+    },
+    {
+      "id": "instrumentacion",
+      "number": 44,
+      "name": {
+        "es": "Instrumentación"
+      },
+      "level": 5,
+      "term": null,
+      "hoursPerWeek": null,
+      "totalHours": null,
+      "block": null,
+      "isIntegrative": false,
+      "isElective": true,
+      "prerequisites": {
+        "taken": [
+          "control-automatico",
+          "maquinas-termicas-hidraulicas-y-de-fluido"
+        ],
+        "passed": [
+          "electrotecnia-2",
+          "termodinamica",
+          "fundamentos-para-el-analisis-de-senales"
+        ]
+      },
+      "profile": {
+        "summary": {
+          "es": ""
+        },
+        "competencies": [],
+        "reservedActivities": [],
+        "status": "draft"
+      },
+      "sources": [
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950563): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
+      ]
+    },
+    {
+      "id": "energias-renovables-1",
+      "number": 45,
+      "name": {
+        "es": "Energías Renovables I"
+      },
+      "level": 5,
+      "term": null,
+      "hoursPerWeek": null,
+      "totalHours": null,
+      "block": null,
+      "isIntegrative": false,
+      "isElective": true,
+      "prerequisites": {
+        "taken": ["instalaciones-electricas-y-luminotecnia"],
+        "passed": ["maquinas-electricas-1"]
+      },
+      "profile": {
+        "summary": {
+          "es": ""
+        },
+        "competencies": [],
+        "reservedActivities": [],
+        "status": "draft"
+      },
+      "sources": [
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950581): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
+      ]
+    },
+    {
+      "id": "proteccion-y-control-de-sistemas-electricos",
+      "number": 46,
+      "name": {
+        "es": "Protección y Control de Sistemas Eléctricos"
+      },
+      "level": 5,
+      "term": null,
+      "hoursPerWeek": null,
+      "totalHours": null,
+      "block": null,
+      "isIntegrative": false,
+      "isElective": true,
+      "prerequisites": {
+        "taken": [],
+        "passed": [
+          "tecnologias-y-ensayos-de-materiales-electricos",
+          "maquinas-electricas-1",
+          "electrotecnia-2",
+          "maquinas-electricas-2"
+        ]
+      },
+      "profile": {
+        "summary": {
+          "es": ""
+        },
+        "competencies": [],
+        "reservedActivities": [],
+        "status": "draft"
+      },
+      "sources": [
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950568): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
+      ]
+    },
+    {
+      "id": "gestion-de-la-tecnologia",
+      "number": 47,
+      "name": {
+        "es": "Gestión de la Tecnología"
+      },
+      "level": 5,
+      "term": null,
+      "hoursPerWeek": null,
+      "totalHours": null,
+      "block": null,
+      "isIntegrative": false,
+      "isElective": true,
+      "prerequisites": {
+        "taken": [
+          "instrumentos-y-mediciones-electricas",
+          "teoria-de-los-campos",
+          "tecnologias-y-ensayos-de-materiales-electricos"
+        ],
+        "passed": ["ingenieria-y-sociedad"]
+      },
+      "profile": {
+        "summary": {
+          "es": ""
+        },
+        "competencies": [],
+        "reservedActivities": [],
+        "status": "draft"
+      },
+      "sources": [
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 959875): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
       ]
     }
   ],
