@@ -2907,6 +2907,36 @@
       "sources": [
         "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 959875): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
       ]
+    },
+    {
+      "id": "calidad-aplicada-a-la-gestion-energetica-1",
+      "number": 48,
+      "name": {
+        "es": "Calidad Aplicada a la Gestión Energética en Ingeniería Eléctrica I"
+      },
+      "level": 5,
+      "term": null,
+      "hoursPerWeek": null,
+      "totalHours": null,
+      "block": null,
+      "isIntegrative": false,
+      "isElective": true,
+      "prerequisites": {
+        "taken": ["probabilidad-y-estadistica", "maquinas-electricas-1"],
+        "passed": []
+      },
+      "profile": {
+        "summary": {
+          "es": ""
+        },
+        "competencies": [],
+        "reservedActivities": [],
+        "status": "draft"
+      },
+      "sources": [
+        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — hoja de horarios 2026 (código 950583, electiva, comisión Q5051): nombre y existencia",
+        "docs/sources/frba-correlatividades-2026-10-05.txt — correlativas del Plan 95 A (nº 42: cursadas 10-22 = Probabilidad y Estadística, Máquinas Eléctricas I): sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
+      ]
     }
   ],
   "supplementaryRequirements": [

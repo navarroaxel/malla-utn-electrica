@@ -5,7 +5,7 @@ import competencies from "@/data/competencies.json";
 import reservedActivities from "@/data/reserved-activities.json";
 
 describe("loadPlan2023", () => {
-  it("loads the 41 subjects of Ord. 1874 across five levels, plus the six draft electives", () => {
+  it("loads the 41 subjects of Ord. 1874 across five levels, plus the seven draft electives", () => {
     const plan = loadPlan2023();
     const core = plan.subjects.filter((s) => !s.isElective);
     expect(core.map((s) => s.number)).toEqual(
@@ -17,7 +17,7 @@ describe("loadPlan2023", () => {
     expect(perLevel).toEqual([8, 9, 9, 9, 6]);
     expect(
       plan.subjects.filter((s) => s.isElective).map((s) => s.number),
-    ).toEqual([42, 43, 44, 45, 46, 47]);
+    ).toEqual([42, 43, 44, 45, 46, 47, 48]);
   });
 
   it("marks every seeded profile as draft", () => {
@@ -164,7 +164,7 @@ describe("Plan 2023 prerequisites", () => {
 
   it("keeps the electives as unverified drafts that only require known subjects", () => {
     const electives = plan.subjects.filter((s) => s.isElective);
-    expect(electives).toHaveLength(6);
+    expect(electives).toHaveLength(7);
     const ids = new Set(plan.subjects.map((s) => s.id));
     for (const e of electives) {
       expect(e.profile.status, e.id).toBe("draft");
@@ -179,7 +179,7 @@ describe("Plan 2023 prerequisites", () => {
       for (const id of [...taken, ...passed])
         expect(ids.has(id), id).toBe(true);
     }
-    // The five that come from the shared tracker say so.
+    // The six that come from the shared tracker say so.
     expect(
       electives
         .filter((e) =>
@@ -187,6 +187,8 @@ describe("Plan 2023 prerequisites", () => {
         )
         .map((e) => e.number),
     ).toEqual([42, 43, 44, 45, 46, 47]);
+    // Calidad I comes from the 2026 timetable and the FRBA correlativas.
+    expect(electives.at(-1)?.number).toBe(48);
   });
 
   it("records the special conditions", () => {

@@ -49,6 +49,12 @@ SUBJECT_IDS = {
     "SISTEMAS DE POTENCIA": "sistemas-de-potencia",
     "ORGANIZACION Y ADM. DE EMPRESAS": "organizacion-y-administracion-de-empresas",
     "ELECTRONICA II": "electronica-2",
+    "TALLER INTERDISCIPLINARIO": "taller-interdisciplinario",
+    "INSTRUMENTACION": "instrumentacion",
+    "ENERGIAS RENOVABLES I": "energias-renovables-1",
+    "PROTECCION Y CONTROL DE SISTEMAS ELECTRICOS": "proteccion-y-control-de-sistemas-electricos",
+    "REDES INTELIGENTES": "redes-electricas-inteligentes",
+    "CALIDAD APLICADA A LA GESTION ENERGETICA EN INGENIERIA ELECTRICA I": "calidad-aplicada-a-la-gestion-energetica-1",
 }
 # The sheet's SEDE column says CAMPUS on every row, and the department confirmed that all classes are held there.
 VENUE = "Campus"
@@ -59,6 +65,14 @@ def norm(name):
     name = unicodedata.normalize("NFD", name)
     name = "".join(c for c in name if not unicodedata.combining(c)).upper()
     return re.sub(r"\s+", " ", name).strip()
+
+
+def is_black(color):
+    """Some sheets also draw the empty cells as white filled rectangles; only black ones are classes."""
+    if color is None:
+        return True
+    values = color if isinstance(color, (list, tuple)) else [color]
+    return all(v == 0 for v in values)
 
 
 def extract(pdf_path):
@@ -82,7 +96,7 @@ def extract(pdf_path):
                     lines[round(w["top"] / 2)].append(w)
             cells = [
                 r for r in page.rects
-                if r.get("fill") and r["x0"] >= cell_left and r["x1"] <= gx1 + 1
+                if r.get("fill") and is_black(r.get("non_stroking_color")) and r["x0"] >= cell_left and r["x1"] <= gx1 + 1
                 and 7 < r["bottom"] - r["top"] < 12 and r["top"] > headers[0]
             ]
             for key in sorted(lines):
@@ -124,7 +138,7 @@ def main():
         })
     data = {
         "reference": {
-            "year": int(year), "term": term, "plan": plan, "confirmedFor": None,
+            "year": int(year), "term": term, "plan": plan, "confirmedFor": int(year),
             "venue": VENUE,
             "source": pdf_path,
         },
