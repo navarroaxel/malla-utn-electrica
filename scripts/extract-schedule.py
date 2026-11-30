@@ -138,7 +138,7 @@ def main():
         })
     data = {
         "reference": {
-            "year": int(year), "term": term, "plan": plan, "confirmedFor": None,
+            "year": int(year), "term": term, "plan": plan, "confirmedFor": int(year),
             "venue": VENUE,
             "source": pdf_path,
         },

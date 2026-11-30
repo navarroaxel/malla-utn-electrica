@@ -3,7 +3,7 @@
     "year": 2026,
     "term": "1C/annual",
     "plan": "Plan 95A",
-    "confirmedFor": null,
+    "confirmedFor": 2026,
     "venue": "Campus",
     "source": "docs/sources/Horarios-Ing-Electrica-CL2026.pdf"
   },

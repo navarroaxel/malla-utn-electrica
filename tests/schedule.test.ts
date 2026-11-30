@@ -17,11 +17,11 @@ describe("formatModules", () => {
 describe("reference schedule", () => {
   const plan = loadPlan2023();
 
-  it("is a 2026 reference that has not been confirmed for any year", () => {
+  it("is the official 2026 timetable, confirmed for 2026", () => {
     expect(plan.schedule?.reference).toMatchObject({
       year: 2026,
       plan: "Plan 95A",
-      confirmedFor: null,
+      confirmedFor: 2026,
     });
   });
 

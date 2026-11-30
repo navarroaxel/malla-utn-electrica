@@ -6,7 +6,7 @@ test("renders every subject of the plan as a focusable button", async ({
   page,
 }) => {
   await page.goto("/");
-  await expect(page.locator("button[id^='subject-']")).toHaveCount(47);
+  await expect(page.locator("button[id^='subject-']")).toHaveCount(48);
 });
 
 test("clicking a subject opens its detail and energizes its conductors", async ({
@@ -63,9 +63,9 @@ test("shows more conductors when all prerequisites are requested", async ({
 }) => {
   await page.goto("/");
   const edges = page.locator(".prereq-edge");
-  await expect(edges).toHaveCount(166);
+  await expect(edges).toHaveCount(168);
   await page.getByLabel("Mostrar todas las correlativas").check();
-  await expect(edges).toHaveCount(173);
+  await expect(edges).toHaveCount(175);
 });
 
 test("the detail panel shows the graduate profile section as a draft", async ({
@@ -159,7 +159,7 @@ test("a drafted subject can link a reserved activity", async ({ page }) => {
   ).toBeVisible();
 });
 
-test("the panel shows the reference timetable, clearly marked as unconfirmed", async ({
+test("the panel shows the official timetable and says it is confirmed", async ({
   page,
 }) => {
   await page.goto("/");
@@ -168,9 +168,7 @@ test("the panel shows the reference timetable, clearly marked as unconfirmed", a
     page.getByRole("heading", { level: 3, name: "Horarios" }),
   ).toBeVisible();
   await expect(
-    page.getByText(
-      /Referencia: horarios del ciclo 2022 \(Plan 95A\)\. Todavía no están confirmados para 2026\./,
-    ),
+    page.getByText(/Horarios confirmados para 2026\./),
   ).toBeVisible();
   await expect(page.getByText("Comisión Q4051")).toBeVisible();
   await expect(
@@ -198,7 +196,7 @@ test("several divisions are listed for first-year subjects, in English too", asy
     page.getByText("Monday: 18:15 to 20:30 (modules 0–2)"),
   ).toBeVisible();
   await expect(page.getByText("Venue: Campus")).toBeVisible();
-  await expect(page.getByText(/Not yet confirmed for 2026/)).toBeVisible();
+  await expect(page.getByText(/Timetable confirmed for 2026/)).toBeVisible();
 });
 
 test("the detail shows the official data of Ord. 1873: hours, block, competencies, scopes and syllabus", async ({
