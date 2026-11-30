@@ -30,7 +30,7 @@ describe("search", () => {
   });
 
   it("returns every subject for an empty query and nothing for a miss", () => {
-    expect(names("")).toHaveLength(47);
+    expect(names("")).toHaveLength(48);
     expect(names("zzzz")).toEqual([]);
   });
 

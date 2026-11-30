@@ -1,11 +1,11 @@
 {
   "reference": {
-    "year": 2022,
+    "year": 2026,
     "term": "1C/annual",
     "plan": "Plan 95A",
     "confirmedFor": null,
     "venue": "Campus",
-    "source": "docs/sources/Horario-Ing-Electrica-CL2022.pdf"
+    "source": "docs/sources/Horarios-Ing-Electrica-CL2026.pdf"
   },
   "entries": [
     {
@@ -171,10 +171,6 @@
         {
           "day": "thursday",
           "modules": [1, 2, 3]
-        },
-        {
-          "day": "saturday",
-          "modules": [0, 1, 2, 3]
         }
       ],
       "sheetCode": null,
@@ -437,6 +433,20 @@
       "sheetName": "FUND. P/ EL ANALISIS DE SEÑALES"
     },
     {
+      "subjectId": "taller-interdisciplinario",
+      "division": "Q3051",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [0]
+        }
+      ],
+      "sheetCode": "230531",
+      "sheetName": "TALLER INTERDISCIPLINARIO"
+    },
+    {
       "subjectId": "seguridad-riesgo-electrico-y-medio-ambiente",
       "division": "Q4051",
       "shifts": ["evening"],
@@ -466,11 +476,7 @@
         }
       ],
       "sheetCode": "950533",
-      "sheetName": "MAQUINAS ELECTRICAS II",
-      "note": {
-        "es": "Días y turnos informados por el equipo del proyecto, no salen de la hoja de 2022: ya no se cursa los sábados (hasta 2024 sí) y ahora se cursa el viernes a la noche.",
-        "en": "Days and shifts reported by the project team, not taken from the 2022 sheet: Saturday classes were dropped (they existed until 2024) and the course now meets on Friday evening."
-      }
+      "sheetName": "MAQUINAS ELECTRICAS II"
     },
     {
       "subjectId": "instalaciones-electricas-y-luminotecnia",
@@ -582,7 +588,21 @@
         }
       ],
       "sheetCode": "950541",
-      "sheetName": "SISTEMAS de POTENCIA"
+      "sheetName": "SISTEMAS DE POTENCIA"
+    },
+    {
+      "subjectId": "instrumentacion",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [3, 4, 5]
+        }
+      ],
+      "sheetCode": "950563",
+      "sheetName": "INSTRUMENTACION"
     },
     {
       "subjectId": "organizacion-y-administracion-de-empresas",
@@ -590,10 +610,6 @@
       "shifts": ["evening"],
       "modality": "annual",
       "slots": [
-        {
-          "day": "wednesday",
-          "modules": [4, 5]
-        },
         {
           "day": "thursday",
           "modules": [0, 1]
@@ -609,10 +625,6 @@
       "modality": "annual",
       "slots": [
         {
-          "day": "monday",
-          "modules": [2, 3, 4, 5]
-        },
-        {
           "day": "tuesday",
           "modules": [0, 1, 2]
         }
@@ -621,28 +633,10 @@
       "sheetName": "ELECTRÓNICA II"
     },
     {
-      "subjectId": "instrumentacion",
-      "division": "Q5051",
-      "shifts": ["evening"],
-      "modality": null,
-      "slots": [
-        {
-          "day": "wednesday",
-          "modules": [3, 4, 5]
-        }
-      ],
-      "sheetCode": "950563",
-      "sheetName": "Instrumentación",
-      "note": {
-        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
-        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
-      }
-    },
-    {
       "subjectId": "energias-renovables-1",
       "division": "Q5051",
       "shifts": ["evening"],
-      "modality": null,
+      "modality": "semester",
       "slots": [
         {
           "day": "monday",
@@ -650,17 +644,13 @@
         }
       ],
       "sheetCode": "950581",
-      "sheetName": "Energías Renovables I",
-      "note": {
-        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
-        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
-      }
+      "sheetName": "ENERGÍAS RENOVABLES I"
     },
     {
       "subjectId": "proteccion-y-control-de-sistemas-electricos",
       "division": "Q5051",
       "shifts": ["evening"],
-      "modality": null,
+      "modality": "annual",
       "slots": [
         {
           "day": "monday",
@@ -668,17 +658,13 @@
         }
       ],
       "sheetCode": "950568",
-      "sheetName": "Protección y Control de Sistemas Eléctricos",
-      "note": {
-        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
-        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
-      }
+      "sheetName": "PROTECCIÓN Y CONTROL DE SISTEMAS ELECTRICOS"
     },
     {
       "subjectId": "redes-electricas-inteligentes",
       "division": "Q5051",
       "shifts": ["evening"],
-      "modality": null,
+      "modality": "semester",
       "slots": [
         {
           "day": "wednesday",
@@ -686,11 +672,21 @@
         }
       ],
       "sheetCode": "950584",
-      "sheetName": "Redes Inteligentes",
-      "note": {
-        "es": "Horario 1C/anual 2026 tomado del tracker de terceros (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), no de la hoja de horarios del departamento; sin verificar.",
-        "en": "2026 1st-term/annual timetable taken from the third-party tracker (https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt), not from the department timetable sheet; unverified."
-      }
+      "sheetName": "REDES INTELIGENTES"
+    },
+    {
+      "subjectId": "calidad-aplicada-a-la-gestion-energetica-1",
+      "division": "Q5051",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [0, 1, 2]
+        }
+      ],
+      "sheetCode": "950583",
+      "sheetName": "CALIDAD APLICADA A LA GESTIÓN ENERGÉTICA EN INGENIERÍA ELÉCTRICA I"
     }
   ]
 }

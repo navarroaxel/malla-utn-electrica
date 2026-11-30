@@ -17,9 +17,9 @@ describe("formatModules", () => {
 describe("reference schedule", () => {
   const plan = loadPlan2023();
 
-  it("is a 2022 reference that has not been confirmed for any year", () => {
+  it("is a 2026 reference that has not been confirmed for any year", () => {
     expect(plan.schedule?.reference).toMatchObject({
-      year: 2022,
+      year: 2026,
       plan: "Plan 95A",
       confirmedFor: null,
     });
@@ -103,19 +103,17 @@ describe("slotRuns", () => {
     ]);
   });
 
-  it("shows Máquinas Eléctricas II on Wednesday and Friday evenings, with its provenance", () => {
+  it("shows Máquinas Eléctricas II on Wednesday and Friday evenings", () => {
     expect(runs("maquinas-electricas-2", "Q4051", "wednesday")).toEqual([
       { modules: "3–4", from: "20:45", to: "22:15" },
     ]);
     expect(runs("maquinas-electricas-2", "Q4051", "friday")).toEqual([
       { modules: "1–4", from: "19:00", to: "22:15" },
     ]);
-    expect(scheduleFor(plan, "maquinas-electricas-2")[0].note?.es).toMatch(
-      /sábados/,
-    );
+    expect(scheduleFor(plan, "maquinas-electricas-2")[0].note).toBeUndefined();
   });
 
-  it("has the evening timetable of four electives, flagged as unverified", () => {
+  it("has the evening timetable of four electives, from the official sheet", () => {
     const expected: Record<string, [string, string, string]> = {
       instrumentacion: ["wednesday", "20:45", "23:00"],
       "energias-renovables-1": ["monday", "20:45", "23:00"],
@@ -130,10 +128,10 @@ describe("slotRuns", () => {
       const [entry] = scheduleFor(plan, id);
       expect(entry.division, id).toBe("Q5051");
       expect(entry.shifts, id).toEqual(["evening"]);
-      expect(entry.note?.es, id).toMatch(/sin verificar/);
+      expect(entry.note, id).toBeUndefined();
       expect(runs(id, "Q5051", day)[0], id).toMatchObject({ from, to });
     }
-    // The other two electives have no timetable in the tracker.
+    // The sheet has no rows for the other two electives.
     expect(scheduleFor(plan, "ingenieria-y-desarrollo")).toEqual([]);
     expect(scheduleFor(plan, "gestion-de-la-tecnologia")).toEqual([]);
   });
@@ -156,10 +154,15 @@ describe("slotRuns", () => {
     expect(slotRuns(twoShifts, slot, plan.schedule?.moduleTimes)).toEqual([
       { modules: "3–4" },
     ]);
-    // Evening shift with Saturday classes.
-    expect(runs("sistemas-de-representacion", "Q1093", "saturday")).toEqual([
-      { modules: "0–3" },
-    ]);
+    // Evening shift with Saturday classes: Saturday has no evening times.
+    const evening = { shifts: ["evening"] as ("evening" | "morning")[] };
+    expect(
+      slotRuns(
+        evening,
+        { day: "saturday", modules: [0, 1, 2, 3] },
+        plan.schedule?.moduleTimes,
+      ),
+    ).toEqual([{ modules: "0–3" }]);
     expect(runs("sistemas-de-representacion", "Q1093", "thursday")).toEqual([
       { modules: "1–3", from: "19:00", to: "21:30" },
     ]);
