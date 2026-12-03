@@ -2790,35 +2790,6 @@
       ]
     },
     {
-      "id": "ingenieria-y-desarrollo",
-      "number": 43,
-      "name": {
-        "es": "Ingeniería y Desarrollo"
-      },
-      "level": 5,
-      "term": null,
-      "hoursPerWeek": null,
-      "totalHours": null,
-      "block": null,
-      "isIntegrative": false,
-      "isElective": true,
-      "prerequisites": {
-        "taken": ["integracion-electrica-1", "integracion-electrica-2"],
-        "passed": []
-      },
-      "profile": {
-        "summary": {
-          "es": ""
-        },
-        "competencies": [],
-        "reservedActivities": [],
-        "status": "draft"
-      },
-      "sources": [
-        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 959896): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
-      ]
-    },
-    {
       "id": "instrumentacion",
       "number": 44,
       "name": {
@@ -2918,39 +2889,6 @@
       "sources": [
         "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950568): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios",
         "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable, code 950568)"
-      ]
-    },
-    {
-      "id": "gestion-de-la-tecnologia",
-      "number": 47,
-      "name": {
-        "es": "Gestión de la Tecnología"
-      },
-      "level": 5,
-      "term": null,
-      "hoursPerWeek": null,
-      "totalHours": null,
-      "block": null,
-      "isIntegrative": false,
-      "isElective": true,
-      "prerequisites": {
-        "taken": [
-          "instrumentos-y-mediciones-electricas",
-          "teoria-de-los-campos",
-          "tecnologias-y-ensayos-de-materiales-electricos"
-        ],
-        "passed": ["ingenieria-y-sociedad"]
-      },
-      "profile": {
-        "summary": {
-          "es": ""
-        },
-        "competencies": [],
-        "reservedActivities": [],
-        "status": "draft"
-      },
-      "sources": [
-        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 959875): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
       ]
     },
     {

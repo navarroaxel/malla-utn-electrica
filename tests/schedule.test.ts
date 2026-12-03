@@ -131,9 +131,6 @@ describe("slotRuns", () => {
       expect(entry.note, id).toBeUndefined();
       expect(runs(id, "Q5051", day)[0], id).toMatchObject({ from, to });
     }
-    // The sheet has no rows for the other two electives.
-    expect(scheduleFor(plan, "ingenieria-y-desarrollo")).toEqual([]);
-    expect(scheduleFor(plan, "gestion-de-la-tecnologia")).toEqual([]);
   });
 
   it("uses the shift of the entry", () => {
