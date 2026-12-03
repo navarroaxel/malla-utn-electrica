@@ -163,6 +163,49 @@ export function SubjectDetail({
         </section>
       )}
 
+      <section>
+        <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
+          {dict.panel.prerequisites}
+        </Section>
+        <p className="mb-1 text-[var(--ink-soft)]">{dict.panel.taken}</p>
+        {list(subject.prerequisites.taken)}
+        <p className="mt-3 mb-1 text-[var(--ink-soft)]">{dict.panel.passed}</p>
+        {list(subject.prerequisites.passed)}
+      </section>
+
+      {subject.specialRule && (
+        <section>
+          <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
+            {dict.panel.specialRule}
+          </Section>
+          <p>{localize(subject.specialRule, locale)}</p>
+        </section>
+      )}
+
+      <section>
+        <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
+          {dict.panel.unlocks}
+        </Section>
+        {unlocks.length === 0 ? (
+          <p className="text-[var(--ink-soft)]">{dict.panel.unlocksNone}</p>
+        ) : (
+          <ul className="space-y-1">
+            {unlocks.map((e) => (
+              <li key={e.to}>
+                {link(e.to)}{" "}
+                <span className="text-[var(--ink-soft)]">
+                  (
+                  {e.type === "passed"
+                    ? dict.panel.unlocksPassed
+                    : dict.panel.unlocksTaken}
+                  )
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
       <section aria-labelledby="profile-heading">
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <Section
@@ -251,49 +294,6 @@ export function SubjectDetail({
           <p className="mt-2 text-xs text-[var(--ink-soft)]">
             {dict.profile.scopeLegend}
           </p>
-        )}
-      </section>
-
-      <section>
-        <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
-          {dict.panel.prerequisites}
-        </Section>
-        <p className="mb-1 text-[var(--ink-soft)]">{dict.panel.taken}</p>
-        {list(subject.prerequisites.taken)}
-        <p className="mt-3 mb-1 text-[var(--ink-soft)]">{dict.panel.passed}</p>
-        {list(subject.prerequisites.passed)}
-      </section>
-
-      {subject.specialRule && (
-        <section>
-          <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
-            {dict.panel.specialRule}
-          </Section>
-          <p>{localize(subject.specialRule, locale)}</p>
-        </section>
-      )}
-
-      <section>
-        <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
-          {dict.panel.unlocks}
-        </Section>
-        {unlocks.length === 0 ? (
-          <p className="text-[var(--ink-soft)]">{dict.panel.unlocksNone}</p>
-        ) : (
-          <ul className="space-y-1">
-            {unlocks.map((e) => (
-              <li key={e.to}>
-                {link(e.to)}{" "}
-                <span className="text-[var(--ink-soft)]">
-                  (
-                  {e.type === "passed"
-                    ? dict.panel.unlocksPassed
-                    : dict.panel.unlocksTaken}
-                  )
-                </span>
-              </li>
-            ))}
-          </ul>
         )}
       </section>
 
