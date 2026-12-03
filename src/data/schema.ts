@@ -41,7 +41,16 @@ export const Subject = z.object({
   name: Localized, // es = official name; en only once a translation is provided
   level: z.number().int().min(1).max(6),
   // `null` = not yet transcribed from the official plan (never guessed).
-  term: z.enum(["annual", "first", "second", "either"]).nullable(),
+  term: z
+    .enum([
+      "annual",
+      "semester",
+      "annualOrSemester",
+      "first",
+      "second",
+      "either",
+    ])
+    .nullable(),
   hoursPerWeek: z.number().positive().nullable(), // class hours (horas cátedra) per week
   totalHours: z.number().positive().nullable(), // clock hours (horas reloj) per year
   block: z

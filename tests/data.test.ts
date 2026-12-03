@@ -476,12 +476,35 @@ describe("Plan 2023 data from Ord. C.S. 1873", () => {
     expect(bySubject(27).sources.join(" ")).toMatch(/nivel 3/);
   });
 
-  it("sets the term only where the faculty timetable says so (the ordinance leaves it to regional faculties, §7)", () => {
+  it("sets the term only where the timetable or the project team says so (the ordinance leaves it to regional faculties, §7)", () => {
+    const flexible = [
+      "analisis-matematico-1",
+      "algebra-y-geometria-analitica",
+      "fisica-1",
+      "quimica-general",
+      "fisica-2",
+      "probabilidad-y-estadistica",
+      "analisis-matematico-2",
+    ];
+    const semester = [
+      "ingenieria-y-sociedad",
+      "economia",
+      "legislacion",
+      "calidad-aplicada-a-la-gestion-energetica-1",
+      "energias-renovables-1",
+      "instrumentacion",
+      "redes-electricas-inteligentes",
+    ];
+    const unknown = ["ingenieria-y-desarrollo", "gestion-de-la-tecnologia"];
     for (const s of plan.subjects) {
-      const annual =
-        s.id === "proteccion-y-control-de-sistemas-electricos" ||
-        (!s.isElective && s.id !== "ingenieria-y-sociedad");
-      expect(s.term, s.id).toBe(annual ? "annual" : null);
+      const expected = flexible.includes(s.id)
+        ? "annualOrSemester"
+        : semester.includes(s.id)
+          ? "semester"
+          : unknown.includes(s.id)
+            ? null
+            : "annual";
+      expect(s.term, s.id).toBe(expected);
     }
   });
 });

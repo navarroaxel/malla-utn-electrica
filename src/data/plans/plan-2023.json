@@ -11,7 +11,7 @@
         "es": "Análisis Matemático I"
       },
       "level": 1,
-      "term": "annual",
+      "term": "annualOrSemester",
       "hoursPerWeek": 5,
       "block": "basic-sciences",
       "isIntegrative": false,
@@ -31,7 +31,7 @@
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 1 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 120,
       "syllabus": {
@@ -63,7 +63,7 @@
         "es": "Álgebra y Geometría Analítica"
       },
       "level": 1,
-      "term": "annual",
+      "term": "annualOrSemester",
       "hoursPerWeek": 5,
       "block": "basic-sciences",
       "isIntegrative": false,
@@ -83,7 +83,7 @@
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 2 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 120,
       "syllabus": {
@@ -114,7 +114,7 @@
         "es": "Ingeniería y Sociedad"
       },
       "level": 1,
-      "term": null,
+      "term": "semester",
       "hoursPerWeek": 2,
       "block": "complementary",
       "isIntegrative": false,
@@ -133,7 +133,8 @@
       },
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
-        "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 3 (§8)"
+        "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 3 (§8)",
+        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: semester (column A/C = C of the department timetable)"
       ],
       "totalHours": 48,
       "syllabus": {
@@ -214,7 +215,7 @@
         "es": "Física I"
       },
       "level": 1,
-      "term": "annual",
+      "term": "annualOrSemester",
       "hoursPerWeek": 5,
       "block": "basic-sciences",
       "isIntegrative": false,
@@ -234,7 +235,7 @@
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 5 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 120,
       "syllabus": {
@@ -266,7 +267,7 @@
         "es": "Química General"
       },
       "level": 1,
-      "term": "annual",
+      "term": "annualOrSemester",
       "hoursPerWeek": 5,
       "block": "basic-sciences",
       "isIntegrative": false,
@@ -286,7 +287,7 @@
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 6 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 120,
       "syllabus": {
@@ -461,7 +462,7 @@
         "es": "Física II"
       },
       "level": 2,
-      "term": "annual",
+      "term": "annualOrSemester",
       "hoursPerWeek": 5,
       "block": "basic-sciences",
       "isIntegrative": false,
@@ -488,7 +489,7 @@
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/Integracion Electrica 1 - Programa.pdf (programa: objetivos y programa sintético)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 9 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 120,
       "syllabus": {
@@ -525,7 +526,7 @@
         "es": "Probabilidad y Estadística"
       },
       "level": 2,
-      "term": "annual",
+      "term": "annualOrSemester",
       "hoursPerWeek": 3,
       "block": "basic-sciences",
       "isIntegrative": false,
@@ -545,7 +546,7 @@
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 10 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 72,
       "syllabus": {
@@ -879,7 +880,7 @@
         "es": "Análisis Matemático II"
       },
       "level": 2,
-      "term": "annual",
+      "term": "annualOrSemester",
       "hoursPerWeek": 5,
       "block": "basic-sciences",
       "isIntegrative": false,
@@ -899,7 +900,7 @@
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 16 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 120,
       "syllabus": {
@@ -1652,7 +1653,7 @@
         "es": "Economía"
       },
       "level": 4,
-      "term": "annual",
+      "term": "semester",
       "hoursPerWeek": 3,
       "block": "complementary",
       "isIntegrative": false,
@@ -1672,7 +1673,7 @@
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 28 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 72,
       "syllabus": {
@@ -2149,7 +2150,7 @@
         "es": "Legislación"
       },
       "level": 4,
-      "term": "annual",
+      "term": "semester",
       "hoursPerWeek": 2,
       "block": "complementary",
       "isIntegrative": false,
@@ -2169,7 +2170,7 @@
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 35 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 48,
       "syllabus": {
@@ -2719,7 +2720,7 @@
         "es": "Redes Eléctricas Inteligentes"
       },
       "level": 5,
-      "term": null,
+      "term": "semester",
       "hoursPerWeek": null,
       "totalHours": null,
       "block": null,
@@ -2784,7 +2785,8 @@
       },
       "sources": [
         "docs/sources/smart-grids.pdf (programa de la cátedra «Redes Eléctricas Inteligentes»: fundamentación, objetivos y contenidos analíticos; contenidos mínimos, carga horaria y correlativas figuran «En desarrollo»)",
-        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950584): correlativas sin verificar contra la Ord. C.S. 1874"
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950584): correlativas sin verificar contra la Ord. C.S. 1874",
+        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: semester (column A/C = C of the department timetable)"
       ]
     },
     {
@@ -2823,7 +2825,7 @@
         "es": "Instrumentación"
       },
       "level": 5,
-      "term": null,
+      "term": "semester",
       "hoursPerWeek": null,
       "totalHours": null,
       "block": null,
@@ -2849,7 +2851,8 @@
         "status": "draft"
       },
       "sources": [
-        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950563): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950563): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios",
+        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: semester (column A/C = C of the department timetable)"
       ]
     },
     {
@@ -2859,7 +2862,7 @@
         "es": "Energías Renovables I"
       },
       "level": 5,
-      "term": null,
+      "term": "semester",
       "hoursPerWeek": null,
       "totalHours": null,
       "block": null,
@@ -2878,7 +2881,8 @@
         "status": "draft"
       },
       "sources": [
-        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950581): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950581): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios",
+        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: semester (column A/C = C of the department timetable)"
       ]
     },
     {
@@ -2956,7 +2960,7 @@
         "es": "Calidad Aplicada a la Gestión Energética en Ingeniería Eléctrica I"
       },
       "level": 5,
-      "term": null,
+      "term": "semester",
       "hoursPerWeek": null,
       "totalHours": null,
       "block": null,
@@ -2976,7 +2980,8 @@
       },
       "sources": [
         "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — hoja de horarios 2026 (código 950583, electiva, comisión Q5051): nombre y existencia",
-        "docs/sources/frba-correlatividades-2026-10-05.txt — correlativas del Plan 95 A (nº 42: cursadas 10-22 = Probabilidad y Estadística, Máquinas Eléctricas I): sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
+        "docs/sources/frba-correlatividades-2026-10-05.txt — correlativas del Plan 95 A (nº 42: cursadas 10-22 = Probabilidad y Estadística, Máquinas Eléctricas I): sin verificar contra la Ord. C.S. 1874; número y nivel provisorios",
+        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: semester (column A/C = C of the department timetable)"
       ]
     }
   ],

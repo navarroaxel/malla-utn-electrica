@@ -261,6 +261,8 @@ export const es = {
     specialRule: "Condición especial",
     terms: {
       annual: "Anual",
+      semester: "Cuatrimestral",
+      annualOrSemester: "Anual o cuatrimestral",
       first: "Primer cuatrimestre",
       second: "Segundo cuatrimestre",
       either: "Cualquier cuatrimestre",

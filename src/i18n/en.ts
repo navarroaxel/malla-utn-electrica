@@ -263,6 +263,8 @@ export const en: Dictionary = {
     specialRule: "Special condition",
     terms: {
       annual: "Annual",
+      semester: "Semester",
+      annualOrSemester: "Annual or semester",
       first: "First semester",
       second: "Second semester",
       either: "Either semester",
