@@ -476,8 +476,11 @@ describe("Plan 2023 data from Ord. C.S. 1873", () => {
     expect(bySubject(27).sources.join(" ")).toMatch(/nivel 3/);
   });
 
-  it("leaves the term empty: regional faculties decide it (§7), not the ordinance", () => {
-    expect(plan.subjects.every((s) => s.term === null)).toBe(true);
+  it("sets the term only where the faculty timetable says so (the ordinance leaves it to regional faculties, §7)", () => {
+    for (const s of plan.subjects) {
+      const annual = !s.isElective && s.id !== "ingenieria-y-sociedad";
+      expect(s.term, s.id).toBe(annual ? "annual" : null);
+    }
   });
 });
 
