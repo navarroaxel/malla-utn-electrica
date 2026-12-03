@@ -15,7 +15,7 @@ export function subjectPath(id: string): string {
 }
 
 export const AGENDA_PATH = "/agenda/";
-export const WEEK_PATH = "/semana/";
+export const WEEK_PATH = "/horarios/";
 
 /** Absolute URL of a path inside the site. */
 export function absoluteUrl(path: string): string {

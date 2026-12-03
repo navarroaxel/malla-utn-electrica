@@ -205,8 +205,8 @@ export const en: Dictionary = {
     empty: "No timetable has been loaded yet.",
   },
   week: {
-    title: "Week by level",
-    link: "Week",
+    title: "Timetable by level",
+    link: "Timetable by level",
     back: "Back to the curriculum",
     intro:
       "Each column is a weekday, with the lowest-level subjects at the top and the highest at the bottom, separated by lines. Tap a subject to switch it on: it shows on every day it meets and clashes are flagged. In levels 1 and 2 a subject has several divisions: switching one on switches the other off.",

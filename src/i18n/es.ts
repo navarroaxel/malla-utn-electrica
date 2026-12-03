@@ -204,8 +204,8 @@ export const es = {
     empty: "Todavía no hay horarios cargados.",
   },
   week: {
-    title: "Semana por año",
-    link: "Semana",
+    title: "Horarios por nivel",
+    link: "Horarios por nivel",
     back: "Volver a la malla",
     intro:
       "Cada columna es un día, con las materias del nivel más bajo arriba y las del más alto abajo, separadas por líneas. Tocá una materia para prenderla: aparece en todos los días que se cursa y se marcan los choques. En 1.º y 2.º año hay varias comisiones por materia: al prender una se apaga la otra.",
