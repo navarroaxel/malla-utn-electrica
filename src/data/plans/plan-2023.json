@@ -2888,7 +2888,7 @@
         "es": "Protección y Control de Sistemas Eléctricos"
       },
       "level": 5,
-      "term": null,
+      "term": "annual",
       "hoursPerWeek": null,
       "totalHours": null,
       "block": null,
@@ -2912,7 +2912,8 @@
         "status": "draft"
       },
       "sources": [
-        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950568): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios"
+        "https://claude.ai/artifact/SFTiqgaTnEZGc2SG47nKZt — «Seguimiento de Carrera» (tracker de terceros, código 950568): nombre y correlativas sin verificar contra la Ord. C.S. 1874; número y nivel provisorios",
+        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable, code 950568)"
       ]
     },
     {
