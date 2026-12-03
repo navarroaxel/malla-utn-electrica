@@ -490,6 +490,8 @@ describe("Plan 2023 data from Ord. C.S. 1873", () => {
       "ingenieria-y-sociedad",
       "economia",
       "legislacion",
+      "ingles-1",
+      "ingles-2",
       "calidad-aplicada-a-la-gestion-energetica-1",
       "energias-renovables-1",
       "instrumentacion",

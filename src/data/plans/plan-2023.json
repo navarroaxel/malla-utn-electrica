@@ -837,7 +837,7 @@
         "es": "Inglés I"
       },
       "level": 2,
-      "term": "annual",
+      "term": "semester",
       "hoursPerWeek": 2,
       "block": "complementary",
       "isIntegrative": false,
@@ -857,7 +857,7 @@
       "sources": [
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 15 (§8)",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 48,
       "syllabus": {
@@ -1609,7 +1609,7 @@
         "es": "Inglés II"
       },
       "level": 4,
-      "term": "annual",
+      "term": "semester",
       "hoursPerWeek": 2,
       "block": "complementary",
       "isIntegrative": false,
@@ -1630,7 +1630,7 @@
         "docs/sources/Correlativas_Plan_2023_Energía_Eléctrica.pdf (Ord. C.S. 1874, Anexo I)",
         "docs/sources/1873.pdf — Ord. C.S. 1873: plan de estudio (§7) and programa sintético nº 27 (§8)",
         "docs/sources/1873.pdf — note: its program page says nivel 3, while the study plan table (section 7, whose level totals only add up with it in level 4) and Ord. 1874 place it in level 4; the study plan table was used",
-        "docs/sources/Horarios-Ing-Electrica-CL2026.pdf — term: annual (column A/C of the department timetable and project team confirmation; subjects missing from the sheet follow the same rule)"
+        "Term from the project team (not in the department timetable)"
       ],
       "totalHours": 48,
       "syllabus": {
