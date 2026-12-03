@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadPlan2023 } from "@/data/load";
-import { sliceForSubject } from "@/lib/plan-slice";
+import { sliceForSubject, sliceForWeek } from "@/lib/plan-slice";
 import { jsonLdScript, subjectJsonLd, subjectMetadata } from "@/lib/seo";
 import { absoluteUrl, subjectPath } from "@/lib/site";
 
@@ -122,5 +122,20 @@ describe("sliceForSubject", () => {
 
   it("returns null for an unknown subject", () => {
     expect(sliceForSubject(plan, "nope")).toBeNull();
+  });
+});
+
+describe("sliceForWeek", () => {
+  const slice = sliceForWeek(plan);
+
+  it("keeps every subject and the timetable, and the competencies its side panel names", () => {
+    expect(slice.subjects).toHaveLength(plan.subjects.length);
+    expect(slice.schedule?.entries.length).toBe(plan.schedule?.entries.length);
+    expect(slice.competencies).toEqual(plan.competencies);
+    expect(slice.reservedActivities).toEqual(plan.reservedActivities);
+  });
+
+  it("leaves the syllabuses out", () => {
+    expect(slice.subjects.every((s) => s.syllabus === undefined)).toBe(true);
   });
 });

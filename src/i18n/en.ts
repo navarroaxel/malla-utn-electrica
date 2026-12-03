@@ -226,6 +226,7 @@ export const en: Dictionary = {
           : `${n} subjects switched on`,
     noTimetable: "No timetable loaded",
     toggle: (name: string) => `Show ${name} in the week`,
+    details: (name: string) => `Show the details of ${name}`,
     conflictCell: (names: string) => `Time clash: ${names}`,
     conflictsTitle: "There are time clashes",
     conflictsText: (names: string) => `These overlap: ${names}.`,

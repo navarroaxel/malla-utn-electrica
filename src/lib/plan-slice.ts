@@ -36,6 +36,19 @@ export function sliceForSubject(plan: Plan, id: string): Plan | null {
 }
 
 /**
+ * The part of the plan the weekly view needs: the agenda's slice plus the competencies and
+ * reserved activities, because its side panel shows the same detail as the map's (the syllabus
+ * stays out; the panel links to the subject's own page for it).
+ */
+export function sliceForWeek(plan: Plan): Plan {
+  return {
+    ...plan,
+    subjects: plan.subjects.map((s) => ({ ...s, syllabus: undefined })),
+    supplementaryRequirements: [],
+  };
+}
+
+/**
  * The part of the plan the agenda page needs: every subject (the prerequisites graph and the
  * student's saved progress refer to all of them) without syllabus, plus the timetable. No
  * competencies or activities.

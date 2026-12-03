@@ -225,6 +225,7 @@ export const es = {
           : `${n} materias prendidas`,
     noTimetable: "Sin horario cargado",
     toggle: (name: string) => `Mostrar ${name} en la semana`,
+    details: (name: string) => `Ver el detalle de ${name}`,
     conflictCell: (names: string) => `Choque de horario: ${names}`,
     conflictsTitle: "Hay choques de horario",
     conflictsText: (names: string) => `Se superponen: ${names}.`,
