@@ -203,6 +203,37 @@ export const es = {
     persisted: "Tu agenda queda guardada en este navegador.",
     empty: "Todavía no hay horarios cargados.",
   },
+  week: {
+    title: "Semana por año",
+    link: "Semana",
+    back: "Volver a la malla",
+    intro:
+      "Cada columna es un día, con las materias del nivel más bajo arriba y las del más alto abajo, separadas por líneas. Tocá una materia para prenderla: aparece en todos los días que se cursa y se marcan los choques. En 1.º y 2.º año hay varias comisiones por materia: al prender una se apaga la otra.",
+    grid: "Materias por día de la semana",
+    levels: "Mostrar",
+    empty: "Sin materias",
+    dayCount: (n: number) => (n === 1 ? "1 prendida" : `${n} prendidas`),
+    level: (n: number) => `${n}.º nivel`,
+    electives: "Electivas",
+    on: "Prender las visibles",
+    clear: "Apagar todo",
+    summary: (n: number) =>
+      n === 0
+        ? "No prendiste ninguna materia."
+        : n === 1
+          ? "1 materia prendida"
+          : `${n} materias prendidas`,
+    noTimetable: "Sin horario cargado",
+    toggle: (name: string) => `Mostrar ${name} en la semana`,
+    conflictCell: (names: string) => `Choque de horario: ${names}`,
+    conflictsTitle: "Hay choques de horario",
+    conflictsText: (names: string) => `Se superponen: ${names}.`,
+    unplacedTitle: "Días que no se pueden ubicar en la grilla",
+    unplacedText: (name: string, days: string) =>
+      `${name}: ${days}. La hoja de horarios no dice el turno de cada día.`,
+    synced: "sincronizadas con tu agenda de cursada",
+    toAgenda: "Armar mi agenda",
+  },
   panel: {
     title: "Detalle de la materia",
     close: "Cerrar detalle",

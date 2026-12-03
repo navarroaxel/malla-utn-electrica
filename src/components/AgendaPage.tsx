@@ -25,6 +25,7 @@ import {
   toggleDivision,
   type Shift,
 } from "@/lib/agenda";
+import { WEEK_PATH } from "@/lib/site";
 import { searchSubjects } from "@/lib/search";
 import {
   SCHEDULE_TARGET_YEAR,
@@ -140,6 +141,9 @@ export function AgendaPage({ plan }: { plan: Plan }) {
         </Link>
         <Link href="/" className={`text-sm ${linkClass}`}>
           ← {t.back}
+        </Link>
+        <Link href={WEEK_PATH} className={`text-sm ${linkClass}`}>
+          {dict.week.link}
         </Link>
         <div className="ml-auto">
           <LanguageSwitcher />
@@ -345,10 +349,15 @@ export function AgendaPage({ plan }: { plan: Plan }) {
                 {visible.map((subject) => {
                   const options = scheduleFor(plan, subject.id);
                   const picked = agenda[subject.id];
+                  const status = displayStatus(progress, subject.id);
                   return (
                     <li
                       key={subject.id}
-                      className="border border-[var(--grid)] p-3"
+                      className={`border p-3 ${
+                        status === "blocked"
+                          ? "border-dashed border-[var(--ink-soft)]/50 text-[var(--ink-soft)]"
+                          : "border-[var(--grid)]"
+                      }`}
                     >
                       <div className="flex items-center gap-2">
                         {picked && (
@@ -371,8 +380,13 @@ export function AgendaPage({ plan }: { plan: Plan }) {
                             {name(subject)}
                           </Link>
                         </h3>
+                        {status === "available" && (
+                          <span className="ml-auto shrink-0 border border-[#1f6b3a] bg-[#e6f3ea] px-1.5 py-0.5 text-xs font-semibold text-[#1f6b3a]">
+                            {dict.progress.state.available}
+                          </span>
+                        )}
                       </div>
-                      {displayStatus(progress, subject.id) === "blocked" && (
+                      {status === "blocked" && (
                         <p className="mt-1 text-xs text-[var(--ink-soft)]">
                           <strong>{dict.progress.state.blocked}</strong>
                           {" · "}

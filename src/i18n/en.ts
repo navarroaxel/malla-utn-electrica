@@ -204,6 +204,37 @@ export const en: Dictionary = {
     persisted: "Your planner is saved in this browser.",
     empty: "No timetable has been loaded yet.",
   },
+  week: {
+    title: "Week by level",
+    link: "Week",
+    back: "Back to the curriculum",
+    intro:
+      "Each column is a weekday, with the lowest-level subjects at the top and the highest at the bottom, separated by lines. Tap a subject to switch it on: it shows on every day it meets and clashes are flagged. In levels 1 and 2 a subject has several divisions: switching one on switches the other off.",
+    grid: "Subjects by weekday",
+    levels: "Show",
+    empty: "No subjects",
+    dayCount: (n: number) => `${n} on`,
+    level: (n: number) => `Level ${n}`,
+    electives: "Electives",
+    on: "Switch the visible ones on",
+    clear: "Switch everything off",
+    summary: (n: number) =>
+      n === 0
+        ? "No subject is switched on."
+        : n === 1
+          ? "1 subject switched on"
+          : `${n} subjects switched on`,
+    noTimetable: "No timetable loaded",
+    toggle: (name: string) => `Show ${name} in the week`,
+    conflictCell: (names: string) => `Time clash: ${names}`,
+    conflictsTitle: "There are time clashes",
+    conflictsText: (names: string) => `These overlap: ${names}.`,
+    unplacedTitle: "Days that cannot be placed on the grid",
+    unplacedText: (name: string, days: string) =>
+      `${name}: ${days}. The timetable sheet does not say the shift of each day.`,
+    synced: "synced with your class planner",
+    toAgenda: "Build my planner",
+  },
   panel: {
     title: "Subject details",
     close: "Close details",
