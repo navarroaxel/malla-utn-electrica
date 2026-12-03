@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { loadPlan2023 } from "@/data/load";
 import { entryKey } from "@/lib/agenda";
-import { sliceForAgenda } from "@/lib/plan-slice";
+import { sliceForTimetable } from "@/lib/plan-slice";
 import {
   clashKeys,
   dayStacks,
@@ -11,7 +11,7 @@ import {
   weekGroups,
 } from "@/lib/week";
 
-const plan = sliceForAgenda(loadPlan2023());
+const plan = sliceForTimetable(loadPlan2023());
 const groups = weekGroups(plan.subjects, plan.schedule?.entries ?? []);
 const item = (id: string) =>
   groups.flatMap((g) => g.items).find((i) => i.subject.id === id)!;

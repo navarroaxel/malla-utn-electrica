@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadPlan2023 } from "@/data/load";
-import { sliceForSubject, sliceForWeek } from "@/lib/plan-slice";
+import { sliceForSubject, sliceForTimetable } from "@/lib/plan-slice";
 import { jsonLdScript, subjectJsonLd, subjectMetadata } from "@/lib/seo";
 import { absoluteUrl, subjectPath } from "@/lib/site";
 
@@ -125,8 +125,8 @@ describe("sliceForSubject", () => {
   });
 });
 
-describe("sliceForWeek", () => {
-  const slice = sliceForWeek(plan);
+describe("sliceForTimetable", () => {
+  const slice = sliceForTimetable(plan);
 
   it("keeps every subject and the timetable, and the competencies its side panel names", () => {
     expect(slice.subjects).toHaveLength(plan.subjects.length);

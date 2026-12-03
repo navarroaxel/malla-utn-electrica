@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { WeekPage } from "@/components/WeekPage";
 import { loadPlan2023 } from "@/data/load";
 import { es } from "@/i18n/es";
-import { sliceForWeek } from "@/lib/plan-slice";
+import { sliceForTimetable } from "@/lib/plan-slice";
 import { SITE_TITLE } from "@/lib/seo";
 import { WEEK_PATH, OG_IMAGE } from "@/lib/site";
 
@@ -25,5 +25,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <WeekPage plan={sliceForWeek(loadPlan2023())} />;
+  return <WeekPage plan={sliceForTimetable(loadPlan2023())} />;
 }

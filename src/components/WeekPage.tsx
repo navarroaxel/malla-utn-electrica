@@ -4,9 +4,9 @@ import Link from "next/link";
 import { Fragment, useMemo, useState } from "react";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import {
-  SubjectDetail,
-  type DetailNavigation,
-} from "@/components/panel/SubjectDetail";
+  DetailButton,
+  SubjectSidebar,
+} from "@/components/panel/SubjectSidebar";
 import { useAgenda } from "@/components/useAgenda";
 import { useProgress } from "@/components/useProgress";
 import type { Plan, ScheduleEntry, Subject } from "@/data/schema";
@@ -23,7 +23,7 @@ import { buildGraph } from "@/lib/graph";
 import { setStatus } from "@/lib/progress/progress";
 import { buildProgressView, displayStatus } from "@/lib/progress/view";
 import { formatModules, slotRuns } from "@/lib/schedule";
-import { AGENDA_PATH, subjectPath } from "@/lib/site";
+import { AGENDA_PATH } from "@/lib/site";
 import {
   clashKeys,
   dayStacks,
@@ -76,28 +76,6 @@ export function WeekPage({ plan }: { plan: Plan }) {
   );
   // The subject whose detail is open in the side panel.
   const [detailId, setDetailId] = useState<string | null>(null);
-  const detailSubject = plan.subjects.find((s) => s.id === detailId) ?? null;
-  const navigation: DetailNavigation = {
-    subjectLink: (id, content) => (
-      <button
-        type="button"
-        onClick={() => setDetailId(id)}
-        className={`text-left ${linkClass}`}
-      >
-        {content}
-      </button>
-    ),
-    competencyLink: (id, content) => (
-      <Link
-        href={`/?lens=${encodeURIComponent(id)}`}
-        title={dict.profile.showInMap}
-        className={linkClass}
-      >
-        {content}
-      </Link>
-    ),
-  };
-
   const entries = useMemo(() => plan.schedule?.entries ?? [], [plan]);
   const groups = useMemo(
     () => weekGroups(plan.subjects, entries),
@@ -339,11 +317,9 @@ export function WeekPage({ plan }: { plan: Plan }) {
                                     </span>
                                   )}
                                 </button>
-                                <button
-                                  type="button"
-                                  aria-pressed={detailId === subject.id}
-                                  aria-label={t.details(name(subject))}
-                                  title={t.details(name(subject))}
+                                <DetailButton
+                                  label={t.details(name(subject))}
+                                  active={detailId === subject.id}
                                   onClick={() =>
                                     setDetailId(
                                       detailId === subject.id
@@ -351,14 +327,8 @@ export function WeekPage({ plan }: { plan: Plan }) {
                                         : subject.id,
                                     )
                                   }
-                                  className={`absolute top-1 right-1 flex size-6 items-center justify-center rounded-full border font-serif text-xs italic focus-visible:outline-2 focus-visible:outline-[var(--energy)] ${
-                                    detailId === subject.id
-                                      ? "border-[var(--energy)] bg-[var(--energy)] text-white"
-                                      : "border-current bg-white text-[var(--ink)] hover:bg-zinc-100"
-                                  }`}
-                                >
-                                  i
-                                </button>
+                                  className="absolute top-1 right-1"
+                                />
                               </div>
                             );
                           })}
@@ -376,30 +346,17 @@ export function WeekPage({ plan }: { plan: Plan }) {
             </p>
           )}
         </main>
-        {detailSubject && (
-          <aside
-            aria-label={dict.panel.title}
-            className="fixed inset-x-0 bottom-0 z-10 max-h-[55vh] overflow-y-auto border-t border-[var(--ink)] bg-white p-4 md:sticky md:top-0 md:max-h-screen md:w-96 md:shrink-0 md:border-t-0 md:border-l"
-          >
-            <SubjectDetail
-              plan={plan}
-              graph={graph}
-              subject={detailSubject}
-              headingLevel={2}
-              navigation={navigation}
-              onClose={() => setDetailId(null)}
-              progress={progress}
-              onSetStatus={(id, status) =>
-                setProgressState(setStatus(progressState, id, status))
-              }
-            />
-            <p className="mt-5 text-sm">
-              <Link href={subjectPath(detailSubject.id)} className={linkClass}>
-                {dict.page.openPage} →
-              </Link>
-            </p>
-          </aside>
-        )}
+        <SubjectSidebar
+          plan={plan}
+          graph={graph}
+          subjectId={detailId}
+          progress={progress}
+          onSetStatus={(id, status) =>
+            setProgressState(setStatus(progressState, id, status))
+          }
+          onSelect={setDetailId}
+          onClose={() => setDetailId(null)}
+        />
       </div>
     </div>
   );
