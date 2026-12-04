@@ -30,7 +30,7 @@ import {
   toggleDivision,
   type Shift,
 } from "@/lib/agenda";
-import { WEEK_PATH } from "@/lib/site";
+import { WEEK_PATH, YEARS_PATH } from "@/lib/site";
 import { searchSubjects } from "@/lib/search";
 import {
   SCHEDULE_TARGET_YEAR,
@@ -152,6 +152,9 @@ export function AgendaPage({ plan }: { plan: Plan }) {
         </Link>
         <Link href={WEEK_PATH} className={`text-sm ${linkClass}`}>
           {dict.week.link}
+        </Link>
+        <Link href={YEARS_PATH} className={`text-sm ${linkClass}`}>
+          {dict.years.link}
         </Link>
         <div className="ml-auto">
           <LanguageSwitcher />

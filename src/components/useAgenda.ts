@@ -14,9 +14,22 @@ const listeners = new Set<() => void>();
 /** Keeps the choice in memory when localStorage is unavailable (private windows…). */
 const memory = new Map<string, string>();
 
-/** The student's picked divisions, persisted in localStorage and shared across tabs. */
-export function useAgenda(plan: Plan): [Agenda, (next: Agenda) => void] {
-  const key = `malla.agenda.${plan.id}`;
+/** The student's planner: the division picked for each subject, saved in this browser. */
+export const useAgenda = (plan: Plan) => usePicks(plan, "malla.agenda");
+
+/**
+ * The division the student prefers for each subject in the year plan, whatever the year. It is
+ * separate from the planner, which only holds what is being taken now.
+ */
+export const useDivisionPicks = (plan: Plan) =>
+  usePicks(plan, "malla.divisions");
+
+/** Picked divisions, persisted in localStorage under `prefix` and shared across tabs. */
+function usePicks(
+  plan: Plan,
+  prefix: string,
+): [Agenda, (next: Agenda) => void] {
+  const key = `${prefix}.${plan.id}`;
   const valid = useMemo(
     () => validChoices(plan.schedule?.entries ?? []),
     [plan],

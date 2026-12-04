@@ -23,7 +23,7 @@ import { buildGraph } from "@/lib/graph";
 import { setStatus } from "@/lib/progress/progress";
 import { buildProgressView, displayStatus } from "@/lib/progress/view";
 import { formatModules, slotRuns } from "@/lib/schedule";
-import { AGENDA_PATH } from "@/lib/site";
+import { AGENDA_PATH, YEARS_PATH } from "@/lib/site";
 import {
   clashKeys,
   dayStacks,
@@ -142,6 +142,9 @@ export function WeekPage({ plan }: { plan: Plan }) {
         </Link>
         <Link href={AGENDA_PATH} className={`text-sm ${linkClass}`}>
           {t.toAgenda}
+        </Link>
+        <Link href={YEARS_PATH} className={`text-sm ${linkClass}`}>
+          {dict.years.link}
         </Link>
         <div className="ml-auto">
           <LanguageSwitcher />
