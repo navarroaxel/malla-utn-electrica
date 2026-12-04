@@ -236,6 +236,50 @@ export const en: Dictionary = {
     synced: "synced with your class planner",
     toAgenda: "Build my planner",
   },
+  years: {
+    title: "Plan by year",
+    link: "Plan by year",
+    back: "Back to the curriculum",
+    intro:
+      "Spread the subjects you still need over the next 4 years. Each row is a year and each column a weekday. Tap a subject and pick its year: the green chip tells you from which year you can already take it.",
+    unassigned: "Unassigned",
+    doneRow: "Already taken or passed",
+    poolCount: (n: number) => (n === 1 ? "1 subject" : `${n} subjects`),
+    hours: (h: number) => `${h} class h per week`,
+    reliefBadge: "≤ 30 h: no prerequisite check",
+    reliefTitle:
+      "You have 30 class hours or fewer left to finish the degree: under the Reglamento de Estudio (Ord. 908) you can enroll to take courses without the prerequisite check. Finals still require them.",
+    clashesRow: "There are time clashes this year",
+    select: (name: string) => `Pick ${name} to move it to another year`,
+    selected: (name: string) => `You picked ${name}`,
+    moveTo: "Move it to",
+    divisionLabel: "Division",
+    moveMenu: (name: string) => `Move ${name} to another year`,
+    done: "Done",
+    pickHint: "Tap a subject to pick its year.",
+    chipFrom: (year: number) => `Can be taken from ${year}`,
+    chipRelief: (year: number) =>
+      `From ${year}, with no prerequisite check (30-hour rule)`,
+    chipWaiting: (names: string) =>
+      `Depends on ${names}, which has no year yet`,
+    placeOk: "Fine here",
+    placeEarly: (names: string) => `Still missing: ${names}`,
+    placeRelief: (names: string) =>
+      `Missing ${names}, but the 30-hour rule lets you take it; the final requires it`,
+    placeClash: "Clashes with another subject that year",
+    legendPrereq: "Blue border: prerequisite of the picked subject",
+    legendUnlocks: "Dotted border: unlocked by the picked subject",
+    finish: (year: number) => `You finish taking courses in ${year}`,
+    finishLate: (year: number) =>
+      `You finish taking courses in ${year}, beyond the 4 years`,
+    finishOpen: "Some subjects have no year yet",
+    electives: (hours: number, needed: number) =>
+      `Electives: ${hours} estimated clock hours of ${needed}`,
+    electivesNote:
+      "Estimated from the timetable modules, not checked with the faculty.",
+    toAgenda: "Build my planner",
+    toTimetable: "Timetable by level",
+  },
   panel: {
     title: "Subject details",
     close: "Close details",

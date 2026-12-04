@@ -1,6 +1,12 @@
 import type { MetadataRoute } from "next";
 import { loadPlan2023 } from "@/data/load";
-import { AGENDA_PATH, WEEK_PATH, absoluteUrl, subjectPath } from "@/lib/site";
+import {
+  AGENDA_PATH,
+  WEEK_PATH,
+  YEARS_PATH,
+  absoluteUrl,
+  subjectPath,
+} from "@/lib/site";
 
 export const dynamic = "force-static";
 
@@ -14,6 +20,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: absoluteUrl(WEEK_PATH),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: absoluteUrl(YEARS_PATH),
       changeFrequency: "monthly",
       priority: 0.7,
     },

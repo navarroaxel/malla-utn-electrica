@@ -235,6 +235,50 @@ export const es = {
     synced: "sincronizadas con tu agenda de cursada",
     toAgenda: "Armar mi agenda",
   },
+  years: {
+    title: "Plan por años",
+    link: "Plan por años",
+    back: "Volver a la malla",
+    intro:
+      "Repartí las materias que te faltan en los próximos 4 años. Cada fila es un año y cada columna un día. Tocá una materia y elegí el año: la etiqueta verde indica desde qué año ya podés cursarla.",
+    unassigned: "Sin asignar",
+    doneRow: "Ya cursadas o aprobadas",
+    poolCount: (n: number) => (n === 1 ? "1 materia" : `${n} materias`),
+    hours: (h: number) => `${h} h cát. por semana`,
+    reliefBadge: "≤ 30 h: sin control de correlativas",
+    reliefTitle:
+      "Te quedan 30 horas cátedra o menos para terminar la carrera: según el Reglamento de Estudio (Ord. 908) podés inscribirte a cursar sin control de correlativas. Para rendir el final se exigen igual.",
+    clashesRow: "Hay choques de horario este año",
+    select: (name: string) => `Elegir ${name} para moverla de año`,
+    selected: (name: string) => `Elegiste ${name}`,
+    moveTo: "Moverla a",
+    divisionLabel: "Comisión",
+    moveMenu: (name: string) => `Mover ${name} a otro año`,
+    done: "Listo",
+    pickHint: "Tocá una materia para elegirle el año.",
+    chipFrom: (year: number) => `Se puede cursar desde ${year}`,
+    chipRelief: (year: number) =>
+      `Desde ${year}, sin control de correlativas (regla de 30 h)`,
+    chipWaiting: (names: string) =>
+      `Depende de ${names}, que todavía no tiene año`,
+    placeOk: "Está bien acá",
+    placeEarly: (names: string) => `Todavía te falta: ${names}`,
+    placeRelief: (names: string) =>
+      `Te falta ${names}, pero la regla de 30 h deja cursarla; el final lo exige`,
+    placeClash: "Choca con otra materia de ese año",
+    legendPrereq: "Borde azul: correlativa de la elegida",
+    legendUnlocks: "Borde punteado: se desbloquea con la elegida",
+    finish: (year: number) => `Terminás de cursar en ${year}`,
+    finishLate: (year: number) =>
+      `Terminás de cursar en ${year}, fuera de los 4 años`,
+    finishOpen: "Todavía hay materias sin año",
+    electives: (hours: number, needed: number) =>
+      `Electivas: ${hours} h reloj estimadas de ${needed}`,
+    electivesNote:
+      "Estimación por módulos del horario, sin verificar con la facultad.",
+    toAgenda: "Armar mi agenda",
+    toTimetable: "Horarios por nivel",
+  },
   panel: {
     title: "Detalle de la materia",
     close: "Cerrar detalle",
