@@ -236,11 +236,10 @@ export const es = {
     toAgenda: "Armar mi agenda",
   },
   years: {
-    title: "Plan por años",
-    link: "Plan por años",
+    title: "Planificador de cursada",
+    link: "Planificador",
     back: "Volver a la malla",
-    intro:
-      "Repartí las materias que te faltan en los próximos 4 años. Cada fila es un año y cada columna un día. Tocá una materia y elegí el año: la etiqueta verde indica desde qué año ya podés cursarla.",
+    intro: "Repartí las materias que te faltan en los próximos 4 años.",
     unassigned: "Sin asignar",
     doneRow: "Ya cursadas o aprobadas",
     poolCount: (n: number) => (n === 1 ? "1 materia" : `${n} materias`),

@@ -237,11 +237,10 @@ export const en: Dictionary = {
     toAgenda: "Build my planner",
   },
   years: {
-    title: "Plan by year",
-    link: "Plan by year",
+    title: "Course planner",
+    link: "Planner",
     back: "Back to the curriculum",
-    intro:
-      "Spread the subjects you still need over the next 4 years. Each row is a year and each column a weekday. Tap a subject and pick its year: the green chip tells you from which year you can already take it.",
+    intro: "Spread the subjects you still need over the next 4 years.",
     unassigned: "Unassigned",
     doneRow: "Already taken or passed",
     poolCount: (n: number) => (n === 1 ? "1 subject" : `${n} subjects`),
