@@ -12,13 +12,7 @@ import { useProgress } from "@/components/useProgress";
 import type { Plan, ScheduleEntry, Subject } from "@/data/schema";
 import { localize } from "@/i18n";
 import { useDocumentTitle, useI18n } from "@/i18n/provider";
-import {
-  WEEKDAYS,
-  colorFor,
-  entryKey,
-  toggleDivision,
-  type Agenda,
-} from "@/lib/agenda";
+import { WEEKDAYS, colorFor, entryKey, toggleDivision } from "@/lib/agenda";
 import { buildGraph } from "@/lib/graph";
 import { setStatus } from "@/lib/progress/progress";
 import { buildProgressView, displayStatus } from "@/lib/progress/view";
@@ -27,7 +21,7 @@ import { AGENDA_PATH, YEARS_PATH } from "@/lib/site";
 import {
   clashKeys,
   dayStacks,
-  toggleGroup,
+  addMissingPicks,
   toggleSubject,
   visibleEntries,
   weekGroups,
@@ -56,14 +50,6 @@ export function WeekPage({ plan }: { plan: Plan }) {
     () => new Set(Object.entries(agenda).map(([id, d]) => `${id}/${d}`)),
     [agenda],
   );
-  const setOnKeys = (keys: ReadonlySet<string>) => {
-    const next: Record<string, string> = {};
-    for (const key of keys) {
-      const slash = key.lastIndexOf("/");
-      next[key.slice(0, slash)] = key.slice(slash + 1);
-    }
-    setAgenda(next satisfies Agenda);
-  };
   const [hidden, setHidden] = useState<ReadonlySet<WeekGroup["key"]>>(
     new Set(),
   );
@@ -98,10 +84,15 @@ export function WeekPage({ plan }: { plan: Plan }) {
   const withoutTimetable = shownGroups.flatMap((g) =>
     g.items.filter((i) => i.entries.length === 0).map((i) => i.subject),
   );
-  // "Switch the visible ones on" picks the first division of each subject.
-  const visibleKeys = shownGroups.flatMap((g) =>
-    g.items.flatMap((i) => (i.entries[0] ? [entryKey(i.entries[0])] : [])),
+  // "Switch the visible ones on" adds the first division of each visible subject with no pick.
+  const visiblePicks = shownGroups.flatMap((g) =>
+    g.items.flatMap((i) =>
+      i.entries[0]
+        ? [{ subjectId: i.subject.id, division: i.entries[0].division }]
+        : [],
+    ),
   );
+  const canAdd = visiblePicks.some((p) => !(p.subjectId in agenda));
   const clashes = useMemo(
     () => clashKeys(visibleEntries(groups, on)),
     [groups, on],
@@ -185,7 +176,8 @@ export function WeekPage({ plan }: { plan: Plan }) {
             <button
               type="button"
               className={buttonClass}
-              onClick={() => setOnKeys(toggleGroup(on, visibleKeys))}
+              disabled={!canAdd}
+              onClick={() => setAgenda(addMissingPicks(agenda, visiblePicks))}
             >
               {t.on}
             </button>
@@ -277,11 +269,16 @@ export function WeekPage({ plan }: { plan: Plan }) {
                                 <button
                                   type="button"
                                   aria-pressed={isOn}
-                                  aria-label={
+                                  aria-label={[
                                     siblings.length > 0
                                       ? `${t.toggle(name(subject))} (${dict.agenda.divisionLabel(entry.division)})`
-                                      : t.toggle(name(subject))
-                                  }
+                                      : t.toggle(name(subject)),
+                                    dict.schedule.days[day],
+                                    slotsText(entry, slots),
+                                    ...(clash
+                                      ? [t.conflictCell(name(subject))]
+                                      : []),
+                                  ].join(". ")}
                                   onClick={() =>
                                     setAgenda(
                                       toggleDivision(
