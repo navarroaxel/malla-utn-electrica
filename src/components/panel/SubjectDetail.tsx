@@ -163,6 +163,117 @@ export function SubjectDetail({
         </section>
       )}
 
+      <section>
+        <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
+          {dict.panel.prerequisites}
+        </Section>
+        <p className="mb-1 text-[var(--ink-soft)]">{dict.panel.taken}</p>
+        {list(subject.prerequisites.taken)}
+        <p className="mt-3 mb-1 text-[var(--ink-soft)]">{dict.panel.passed}</p>
+        {list(subject.prerequisites.passed)}
+      </section>
+
+      {subject.specialRule && (
+        <section>
+          <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
+            {dict.panel.specialRule}
+          </Section>
+          <p>{localize(subject.specialRule, locale)}</p>
+        </section>
+      )}
+
+      <section>
+        <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
+          {dict.panel.unlocks}
+        </Section>
+        {unlocks.length === 0 ? (
+          <p className="text-[var(--ink-soft)]">{dict.panel.unlocksNone}</p>
+        ) : (
+          <ul className="space-y-1">
+            {unlocks.map((e) => (
+              <li key={e.to}>
+                {link(e.to)}{" "}
+                <span className="text-[var(--ink-soft)]">
+                  (
+                  {e.type === "passed"
+                    ? dict.panel.unlocksPassed
+                    : dict.panel.unlocksTaken}
+                  )
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
+      <section aria-labelledby="schedule-heading">
+        <Section
+          id="schedule-heading"
+          className="mb-2 font-mono text-xs tracking-widest uppercase"
+        >
+          {dict.schedule.title}
+        </Section>
+        {entries.length === 0 ? (
+          <p className="text-[var(--ink-soft)]">{dict.schedule.none}</p>
+        ) : (
+          <>
+            <p className="mb-2 border border-dashed border-[var(--ink)] px-2 py-1 text-xs">
+              {plan.schedule?.reference.confirmedFor
+                ? dict.schedule.confirmed(plan.schedule.reference.confirmedFor)
+                : dict.schedule.reference(
+                    plan.schedule?.reference.year ?? 0,
+                    plan.schedule?.reference.plan ?? "",
+                    SCHEDULE_TARGET_YEAR,
+                  )}
+            </p>
+            {plan.schedule?.reference.venue && (
+              <p className="mb-2">
+                {dict.schedule.venue(plan.schedule.reference.venue)}
+              </p>
+            )}
+            <ul className="space-y-2">
+              {entries.map((entry) => (
+                <li key={entry.division}>
+                  <p>
+                    <span className="font-mono text-xs">
+                      {dict.schedule.division} {entry.division}
+                    </span>
+                    {" · "}
+                    {entry.shifts
+                      .map((s) => dict.schedule.shifts[s])
+                      .join(" / ")}
+                    {entry.modality &&
+                      ` · ${dict.schedule.modality[entry.modality]}`}
+                  </p>
+                  <ul className="ml-3">
+                    {entry.slots.map((slot) => (
+                      <li key={slot.day}>
+                        {dict.schedule.days[slot.day]}:{" "}
+                        {slotRuns(entry, slot, plan.schedule?.moduleTimes)
+                          .map((run) =>
+                            run.from && run.to
+                              ? `${dict.schedule.time(run.from, run.to)} (${dict.schedule.modules(run.modules)})`
+                              : dict.schedule.modules(run.modules),
+                          )
+                          .join("; ")}
+                      </li>
+                    ))}
+                  </ul>
+                  {entry.note && (
+                    <p className="mt-1 text-xs text-[var(--ink-soft)]">
+                      {localize(entry.note, locale)}
+                    </p>
+                  )}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-2 text-xs text-[var(--ink-soft)]">
+              {dict.schedule.timesNote} {dict.schedule.moduleNote}
+            </p>
+          </>
+        )}
+      </section>
+
       <section aria-labelledby="profile-heading">
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <Section
@@ -254,49 +365,6 @@ export function SubjectDetail({
         )}
       </section>
 
-      <section>
-        <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
-          {dict.panel.prerequisites}
-        </Section>
-        <p className="mb-1 text-[var(--ink-soft)]">{dict.panel.taken}</p>
-        {list(subject.prerequisites.taken)}
-        <p className="mt-3 mb-1 text-[var(--ink-soft)]">{dict.panel.passed}</p>
-        {list(subject.prerequisites.passed)}
-      </section>
-
-      {subject.specialRule && (
-        <section>
-          <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
-            {dict.panel.specialRule}
-          </Section>
-          <p>{localize(subject.specialRule, locale)}</p>
-        </section>
-      )}
-
-      <section>
-        <Section className="mb-2 font-mono text-xs tracking-widest uppercase">
-          {dict.panel.unlocks}
-        </Section>
-        {unlocks.length === 0 ? (
-          <p className="text-[var(--ink-soft)]">{dict.panel.unlocksNone}</p>
-        ) : (
-          <ul className="space-y-1">
-            {unlocks.map((e) => (
-              <li key={e.to}>
-                {link(e.to)}{" "}
-                <span className="text-[var(--ink-soft)]">
-                  (
-                  {e.type === "passed"
-                    ? dict.panel.unlocksPassed
-                    : dict.panel.unlocksTaken}
-                  )
-                </span>
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
-
       {subject.syllabus && (
         <section className="space-y-2">
           {(
@@ -322,74 +390,6 @@ export function SubjectDetail({
           </p>
         </section>
       )}
-
-      <section aria-labelledby="schedule-heading">
-        <Section
-          id="schedule-heading"
-          className="mb-2 font-mono text-xs tracking-widest uppercase"
-        >
-          {dict.schedule.title}
-        </Section>
-        {entries.length === 0 ? (
-          <p className="text-[var(--ink-soft)]">{dict.schedule.none}</p>
-        ) : (
-          <>
-            <p className="mb-2 border border-dashed border-[var(--ink)] px-2 py-1 text-xs">
-              {plan.schedule?.reference.confirmedFor
-                ? dict.schedule.confirmed(plan.schedule.reference.confirmedFor)
-                : dict.schedule.reference(
-                    plan.schedule?.reference.year ?? 0,
-                    plan.schedule?.reference.plan ?? "",
-                    SCHEDULE_TARGET_YEAR,
-                  )}
-            </p>
-            {plan.schedule?.reference.venue && (
-              <p className="mb-2">
-                {dict.schedule.venue(plan.schedule.reference.venue)}
-              </p>
-            )}
-            <ul className="space-y-2">
-              {entries.map((entry) => (
-                <li key={entry.division}>
-                  <p>
-                    <span className="font-mono text-xs">
-                      {dict.schedule.division} {entry.division}
-                    </span>
-                    {" · "}
-                    {entry.shifts
-                      .map((s) => dict.schedule.shifts[s])
-                      .join(" / ")}
-                    {entry.modality &&
-                      ` · ${dict.schedule.modality[entry.modality]}`}
-                  </p>
-                  <ul className="ml-3">
-                    {entry.slots.map((slot) => (
-                      <li key={slot.day}>
-                        {dict.schedule.days[slot.day]}:{" "}
-                        {slotRuns(entry, slot, plan.schedule?.moduleTimes)
-                          .map((run) =>
-                            run.from && run.to
-                              ? `${dict.schedule.time(run.from, run.to)} (${dict.schedule.modules(run.modules)})`
-                              : dict.schedule.modules(run.modules),
-                          )
-                          .join("; ")}
-                      </li>
-                    ))}
-                  </ul>
-                  {entry.note && (
-                    <p className="mt-1 text-xs text-[var(--ink-soft)]">
-                      {localize(entry.note, locale)}
-                    </p>
-                  )}
-                </li>
-              ))}
-            </ul>
-            <p className="mt-2 text-xs text-[var(--ink-soft)]">
-              {dict.schedule.timesNote} {dict.schedule.moduleNote}
-            </p>
-          </>
-        )}
-      </section>
     </div>
   );
 }

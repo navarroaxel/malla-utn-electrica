@@ -98,7 +98,10 @@ test("hides passed subjects, marks blocked ones and still lets you pick them", a
     has: heading(/Máquinas Eléctricas I$/),
   });
   await expect(card.getByText("Bloqueada")).toBeVisible();
-  await card.getByRole("button").first().click();
+  await card
+    .getByRole("button", { name: /Elegir la comisión/ })
+    .first()
+    .click();
   await expect(page.getByText("1 materia en tu agenda")).toBeVisible();
 });
 
@@ -137,4 +140,28 @@ test("picks made in another tab show up and are not overwritten", async ({
   await expect(other.getByText("2 materias en tu agenda")).toBeVisible();
 
   await expect(page.getByText("2 materias en tu agenda")).toBeVisible();
+});
+
+test("the info button opens the subject's detail without choosing a division", async ({
+  page,
+}) => {
+  await page.goto("/agenda/");
+  await page.waitForLoadState("networkidle");
+  await page
+    .getByRole("button", {
+      name: "Ver el detalle de Electrotecnia I",
+      exact: true,
+    })
+    .click();
+  const panel = page.getByRole("complementary", {
+    name: "Detalle de la materia",
+  });
+  await expect(
+    panel.getByRole("heading", { name: "Electrotecnia I" }),
+  ).toBeVisible();
+  await expect(
+    page.getByText("Todavía no elegiste ninguna materia."),
+  ).toBeVisible();
+  await panel.getByRole("button", { name: "Cerrar detalle" }).click();
+  await expect(panel).toHaveCount(0);
 });

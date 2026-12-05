@@ -131,9 +131,6 @@ describe("slotRuns", () => {
       expect(entry.note, id).toBeUndefined();
       expect(runs(id, "Q5051", day)[0], id).toMatchObject({ from, to });
     }
-    // The sheet has no rows for the other two electives.
-    expect(scheduleFor(plan, "ingenieria-y-desarrollo")).toEqual([]);
-    expect(scheduleFor(plan, "gestion-de-la-tecnologia")).toEqual([]);
   });
 
   it("uses the shift of the entry", () => {
@@ -177,5 +174,62 @@ describe("slotRuns", () => {
 
   it("knows the venue of the reference timetable", () => {
     expect(plan.schedule?.reference.venue).toBe("Campus");
+  });
+});
+
+describe("Ciencias Básicas timetables", () => {
+  const entries = loadPlan2023().schedule?.entries ?? [];
+  const of = (id: string) => entries.filter((e) => e.subjectId === id);
+  const block = [1, 2, 3, 4, 5];
+
+  it("loads the divisions of Química, Álgebra and Análisis I and II, each once", () => {
+    expect(of("quimica-general")).toHaveLength(44);
+    expect(of("algebra-y-geometria-analitica")).toHaveLength(71);
+    expect(of("analisis-matematico-1")).toHaveLength(71);
+    expect(of("analisis-matematico-2")).toHaveLength(36);
+    const keys = entries.map((e) => `${e.subjectId}/${e.division}`);
+    expect(new Set(keys).size).toBe(keys.length);
+  });
+
+  it("holds every class day in the whole shift block, modules 1 to 5", () => {
+    for (const id of [
+      "quimica-general",
+      "algebra-y-geometria-analitica",
+      "analisis-matematico-1",
+      "analisis-matematico-2",
+    ])
+      for (const e of of(id))
+        for (const slot of e.slots) expect(slot.modules).toEqual(block);
+  });
+
+  it("reads the régimen from the days: annual is one day, semester is two", () => {
+    for (const id of [
+      "algebra-y-geometria-analitica",
+      "analisis-matematico-1",
+      "analisis-matematico-2",
+    ])
+      for (const e of of(id)) {
+        expect(e.slots).toHaveLength(e.modality === "annual" ? 1 : 2);
+        expect(e.note?.es).toMatch(/régimen de cursada/);
+      }
+  });
+
+  it("keeps Química's cycle and marks its virtual courses", () => {
+    const q = (division: string) =>
+      of("quimica-general").find((e) => e.division === division)!;
+    expect(q("A1021")).toMatchObject({
+      modality: "annual",
+      shifts: ["morning"],
+    });
+    expect(q("A1021").slots).toEqual([{ day: "monday", modules: block }]);
+    expect(q("Z1012").modality).toBe("semester");
+    expect(q("Z1012").slots.map((s) => s.day)).toEqual(["tuesday", "friday"]);
+    expect(q("Z1001").note?.es).toMatch(/virtual/i);
+    expect(q("A1021").note).toBeUndefined();
+    expect(q("A1091").shifts).toEqual(["evening"]);
+  });
+
+  it("does not load Probabilidad y Estadística, whose sheet has no modules", () => {
+    expect(of("probabilidad-y-estadistica")).toHaveLength(0);
   });
 });

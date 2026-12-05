@@ -203,6 +203,81 @@ export const es = {
     persisted: "Tu agenda queda guardada en este navegador.",
     empty: "Todavía no hay horarios cargados.",
   },
+  week: {
+    title: "Horarios por nivel",
+    link: "Horarios por nivel",
+    back: "Volver a la malla",
+    intro:
+      "Cada columna es un día, con las materias del nivel más bajo arriba y las del más alto abajo, separadas por líneas. Tocá una materia para prenderla: aparece en todos los días que se cursa y se marcan los choques. En 1.º y 2.º año hay varias comisiones por materia: al prender una se apaga la otra.",
+    grid: "Materias por día de la semana",
+    levels: "Mostrar",
+    empty: "Sin materias",
+    dayCount: (n: number) => (n === 1 ? "1 prendida" : `${n} prendidas`),
+    level: (n: number) => `${n}.º nivel`,
+    electives: "Electivas",
+    on: "Prender las visibles",
+    clear: "Apagar todo",
+    summary: (n: number) =>
+      n === 0
+        ? "No prendiste ninguna materia."
+        : n === 1
+          ? "1 materia prendida"
+          : `${n} materias prendidas`,
+    noTimetable: "Sin horario cargado",
+    toggle: (name: string) => `Mostrar ${name} en la semana`,
+    details: (name: string) => `Ver el detalle de ${name}`,
+    conflictCell: (names: string) => `Choque de horario: ${names}`,
+    conflictsTitle: "Hay choques de horario",
+    conflictsText: (names: string) => `Se superponen: ${names}.`,
+    unplacedTitle: "Días que no se pueden ubicar en la grilla",
+    unplacedText: (name: string, days: string) =>
+      `${name}: ${days}. La hoja de horarios no dice el turno de cada día.`,
+    synced: "sincronizadas con tu agenda de cursada",
+    toAgenda: "Armar mi agenda",
+  },
+  years: {
+    title: "Planificador de cursada",
+    link: "Planificador",
+    back: "Volver a la malla",
+    intro: "Repartí las materias que te faltan en los próximos 4 años.",
+    unassigned: "Sin asignar",
+    doneRow: "Ya cursadas o aprobadas",
+    poolCount: (n: number) => (n === 1 ? "1 materia" : `${n} materias`),
+    hours: (h: number) => `${h} h cát. por semana`,
+    reliefBadge: "≤ 30 h: sin control de correlativas",
+    reliefTitle:
+      "Te quedan 30 horas cátedra o menos para terminar la carrera: según el Reglamento de Estudio (Ord. 908) podés inscribirte a cursar sin control de correlativas. Para rendir el final se exigen igual.",
+    clashesRow: "Hay choques de horario este año",
+    select: (name: string) => `Elegir ${name} para moverla de año`,
+    selected: (name: string) => `Elegiste ${name}`,
+    moveTo: "Moverla a",
+    divisionLabel: "Comisión",
+    moveMenu: (name: string) => `Mover ${name} a otro año`,
+    done: "Listo",
+    pickHint: "Tocá una materia para elegirle el año.",
+    chipFrom: (year: number) => `Se puede cursar desde ${year}`,
+    chipRelief: (year: number) =>
+      `Desde ${year}, sin control de correlativas (regla de 30 h)`,
+    chipWaiting: (names: string) =>
+      `Depende de ${names}, que todavía no tiene año`,
+    placeOk: "Está bien acá",
+    placeEarly: (names: string) => `Todavía te falta: ${names}`,
+    placeRelief: (names: string) =>
+      `Te falta ${names}, pero la regla de 30 h deja cursarla; el final lo exige`,
+    placeClash: "Choca con otra materia de ese año",
+    legendPrereq: "Borde azul: correlativa de la elegida",
+    legendUnlocks: "Borde punteado: se desbloquea con la elegida",
+    finish: (year: number) => `Terminás de cursar en ${year}`,
+    finishLate: (year: number) =>
+      `Terminás de cursar en ${year}, fuera de los 4 años`,
+    finishOpen: "Todavía hay materias sin año",
+    electives: (hours: number, needed: number) =>
+      `Electivas: ${hours} h reloj estimadas de ${needed}`,
+    electivesNote:
+      "Estimación por módulos del horario, sin verificar con la facultad.",
+    toAgenda: "Armar mi agenda",
+    toTimetable: "Horarios por nivel",
+  },
   panel: {
     title: "Detalle de la materia",
     close: "Cerrar detalle",
@@ -230,6 +305,8 @@ export const es = {
     specialRule: "Condición especial",
     terms: {
       annual: "Anual",
+      semester: "Cuatrimestral",
+      annualOrSemester: "Anual o cuatrimestral",
       first: "Primer cuatrimestre",
       second: "Segundo cuatrimestre",
       either: "Cualquier cuatrimestre",
