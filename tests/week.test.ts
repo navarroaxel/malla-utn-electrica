@@ -5,7 +5,7 @@ import { sliceForTimetable } from "@/lib/plan-slice";
 import {
   clashKeys,
   dayStacks,
-  toggleGroup,
+  addMissingPicks,
   toggleSubject,
   visibleEntries,
   weekGroups,
@@ -50,11 +50,17 @@ describe("toggles", () => {
     expect(toggleSubject(on, "a").size).toBe(0);
   });
 
-  it("switches a group on, then off when it is all on", () => {
-    const some = new Set(["a"]);
-    expect([...toggleGroup(some, ["a", "b"])].sort()).toEqual(["a", "b"]);
-    expect(toggleGroup(new Set(["a", "b"]), ["a", "b"]).size).toBe(0);
-    expect(toggleGroup(new Set(), []).size).toBe(0);
+  it("adds only the subjects that have no division picked", () => {
+    const picks = { a: "Q2052" };
+    const next = addMissingPicks(picks, [
+      { subjectId: "a", division: "Q2051" },
+      { subjectId: "b", division: "Q3051" },
+    ]);
+    expect(next).toEqual({ a: "Q2052", b: "Q3051" });
+    expect(picks).toEqual({ a: "Q2052" });
+    expect(
+      addMissingPicks(next, [{ subjectId: "b", division: "Q3052" }]),
+    ).toEqual(next);
   });
 
   it("only returns entries that are on", () => {

@@ -66,16 +66,17 @@ export function toggleSubject<T>(on: ReadonlySet<T>, id: T): Set<T> {
   return next;
 }
 
-/** Switches a whole group on, or off when all of it is already on. */
-export function toggleGroup(
-  on: ReadonlySet<string>,
-  ids: readonly string[],
-): Set<string> {
-  const next = new Set(on);
-  if (ids.length > 0 && ids.every((id) => on.has(id))) {
-    for (const id of ids) next.delete(id);
-  } else {
-    for (const id of ids) next.add(id);
+/**
+ * Adds the first division of each subject that has none picked yet. Picks that exist stay as
+ * they are: this never switches anything off or changes a division.
+ */
+export function addMissingPicks(
+  picks: Readonly<Record<string, string>>,
+  candidates: readonly { subjectId: string; division: string }[],
+): Record<string, string> {
+  const next = { ...picks };
+  for (const { subjectId, division } of candidates) {
+    if (!(subjectId in next)) next[subjectId] = division;
   }
   return next;
 }
