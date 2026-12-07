@@ -1,6 +1,7 @@
 import type { ScheduleEntry, Subject } from "@/data/schema";
 import type { ProgressState } from "@/lib/progress/progress";
 import { SCHEDULE_TARGET_YEAR } from "@/lib/schedule";
+import { entryKey } from "@/lib/agenda";
 import { clashKeys } from "@/lib/week";
 
 /** First year of the plan when the date is unknown (the static page): the year after the timetable's. */
@@ -61,15 +62,22 @@ export function clockHours(entry: ScheduleEntry): number {
   return modules * 0.75 * (entry.modality === "semester" ? 16 : 32);
 }
 
-/** Prerequisites (taken or passed) not done before `year`. Taken or passed already counts as done. */
+/**
+ * Prerequisites not met before `year`. A "taken" prerequisite is met by either progress state; a
+ * "passed" one needs the final, so only "passed" counts (the same rule as the availability of the
+ * map). A prerequisite planned for an earlier year counts as met: the plan assumes it is passed.
+ */
 export function missingBefore(
   subject: Subject,
   year: number,
   ctx: PlanContext,
 ): string[] {
   const { taken, passed } = subject.prerequisites;
+  const needsFinal = new Set(passed);
   return [...new Set([...taken, ...passed])].filter((id) => {
-    if (isDone(ctx, id)) return false;
+    const state = ctx.progress[id];
+    if (state === "passed" || (state === "taken" && !needsFinal.has(id)))
+      return false;
     const planned = ctx.plan[id];
     return planned === undefined || planned >= year;
   });
@@ -122,10 +130,13 @@ export function enablement(subject: Subject, ctx: PlanContext): Enablement {
     if (p.kind === "ok") return { kind: "from", year, relieved: false };
     if (p.kind === "relieved") return { kind: "from", year, relieved: true };
   }
-  const missing = missingBefore(subject, Infinity, ctx);
+  // No displayed year works: what is still missing in the last one is unplanned, or planned
+  // for that year or later, and then the subject is enabled the year after the latest of those.
+  const lastShown = ctx.years[ctx.years.length - 1];
+  const missing = missingBefore(subject, lastShown, ctx);
   const unplanned = missing.filter((id) => ctx.plan[id] === undefined);
   if (unplanned.length > 0) return { kind: "waiting", missing: unplanned };
-  const last = Math.max(...missing.map((id) => ctx.plan[id]));
+  const last = Math.max(lastShown, ...missing.map((id) => ctx.plan[id]));
   return { kind: "from", year: last + 1, relieved: false };
 }
 
@@ -159,6 +170,13 @@ export function summarizeYear(
     clashes: clashKeys(entries),
   };
 }
+
+/** Whether this division is one of those that overlap another in `clashes` (as `day:key`). */
+export const clashesOf = (
+  entry: ScheduleEntry,
+  clashes: ReadonlySet<string>,
+): boolean =>
+  entry.slots.some((slot) => clashes.has(`${slot.day}:${entryKey(entry)}`));
 
 /** Last year with a planned subject, or null while something is still unassigned. */
 export function finishYear(ctx: PlanContext): number | null {

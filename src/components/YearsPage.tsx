@@ -15,6 +15,7 @@ import {
   assignYear,
   clockHours,
   enablement,
+  clashesOf,
   finishYear,
   placementIn,
   planYears,
@@ -80,10 +81,17 @@ export function YearsPage({ plan }: { plan: Plan }) {
 
   // The planner is the first year: what it holds is planned for that year.
   const effective = useMemo<YearPlan>(() => {
-    const next: Record<string, number> = { ...stored };
+    // A subject with a timetable is in the first year only through the planner, so that removing
+    // it from the agenda also takes it out of the year; the others are placed by hand.
+    const next: Record<string, number> = Object.fromEntries(
+      Object.entries(stored).filter(
+        ([id, year]) =>
+          year !== firstYear || !(entriesOf(id).length > 0 && !(id in agenda)),
+      ),
+    );
     for (const id of Object.keys(agenda)) next[id] = firstYear;
     return next;
-  }, [stored, agenda, firstYear]);
+  }, [stored, agenda, firstYear, entriesOf]);
   const hours = useMemo(
     () =>
       new Map(plan.subjects.map((s) => [s.id, weeklyHours(s, entryOf(s.id))])),
@@ -104,6 +112,9 @@ export function YearsPage({ plan }: { plan: Plan }) {
       Object.entries(agenda).filter(([other]) => other !== id),
     );
     const chosen = entryOf(id);
+    // Keep the division in use, so leaving the planner does not reset it to the first one.
+    if (chosen && picks[id] !== chosen.division)
+      setPicks({ ...picks, [id]: chosen.division });
     if (year === firstYear && chosen) {
       setAgenda({ ...rest, [id]: chosen.division });
     } else if (id in agenda) {
@@ -192,7 +203,7 @@ export function YearsPage({ plan }: { plan: Plan }) {
   const electiveHours = Math.round(
     plan.subjects
       .filter(
-        (s) => s.isElective && !isDone(s.id) && effective[s.id] !== undefined,
+        (s) => s.isElective && (isDone(s.id) || effective[s.id] !== undefined),
       )
       .reduce((n, s) => {
         const e = entryOf(s.id);
@@ -218,7 +229,11 @@ export function YearsPage({ plan }: { plan: Plan }) {
   const moveOptions = (subject: Subject) => {
     const entry = entryOf(subject.id);
     return [null, ...years].map((year) => {
-      const p = year === null ? null : placementIn(subject, year, ctx);
+      const proposed = {
+        ...ctx,
+        plan: assignYear(effective, subject.id, year),
+      };
+      const p = year === null ? null : placementIn(subject, year, proposed);
       const tone =
         p === null
           ? "border-[var(--ink)]"
@@ -237,11 +252,13 @@ export function YearsPage({ plan }: { plan: Plan }) {
               : t.placeEarly(names(p.missing));
       const clash =
         year !== null &&
-        summarizeYear(
-          year,
-          { ...ctx, plan: assignYear(effective, subject.id, year) },
-          (id) => (id === subject.id ? entry : entryOf(id)),
-        ).clashes.size > 0;
+        entry !== undefined &&
+        clashesOf(
+          entry,
+          summarizeYear(year, proposed, (id) =>
+            id === subject.id ? entry : entryOf(id),
+          ).clashes,
+        );
       return {
         year,
         tone,
@@ -264,9 +281,12 @@ export function YearsPage({ plan }: { plan: Plan }) {
       current: entry.division === current?.division,
       clash:
         planned !== undefined &&
-        summarizeYear(planned, ctx, (id) =>
-          id === subject.id ? entry : entryOf(id),
-        ).clashes.size > 0,
+        clashesOf(
+          entry,
+          summarizeYear(planned, ctx, (id) =>
+            id === subject.id ? entry : entryOf(id),
+          ).clashes,
+        ),
     }));
   };
 
@@ -288,6 +308,10 @@ export function YearsPage({ plan }: { plan: Plan }) {
     if (!menu) return;
     menuRef.current?.querySelector<HTMLElement>("[role^=menuitem]")?.focus();
     const close = () => setMenu(null);
+    // Scrolling inside the menu itself (a long list of divisions) must not close it.
+    const onScroll = (e: Event) => {
+      if (!menuRef.current?.contains(e.target as Node)) close();
+    };
     const outside = (e: MouseEvent) => {
       const target = e.target as Node;
       if (
@@ -297,11 +321,11 @@ export function YearsPage({ plan }: { plan: Plan }) {
         close();
     };
     document.addEventListener("mousedown", outside);
-    window.addEventListener("scroll", close, true);
+    window.addEventListener("scroll", onScroll, true);
     window.addEventListener("resize", close);
     return () => {
       document.removeEventListener("mousedown", outside);
-      window.removeEventListener("scroll", close, true);
+      window.removeEventListener("scroll", onScroll, true);
       window.removeEventListener("resize", close);
     };
   }, [menu]);
@@ -454,7 +478,12 @@ export function YearsPage({ plan }: { plan: Plan }) {
               ? t.finishOpen
               : finish > years[years.length - 1]
                 ? t.finishLate(finish)
-                : t.finish(finish)}
+                : electiveHours < ELECTIVE_CLOCK_HOURS
+                  ? t.finishElectives(
+                      finish,
+                      ELECTIVE_CLOCK_HOURS - electiveHours,
+                    )
+                  : t.finish(finish)}
           </strong>
           <span title={t.electivesNote}>
             {t.electives(electiveHours, ELECTIVE_CLOCK_HOURS)}

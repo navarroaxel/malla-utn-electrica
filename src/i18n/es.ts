@@ -270,6 +270,8 @@ export const es = {
     finish: (year: number) => `Terminás de cursar en ${year}`,
     finishLate: (year: number) =>
       `Terminás de cursar en ${year}, fuera de los 4 años`,
+    finishElectives: (year: number, missing: number) =>
+      `Cursás todo lo asignado en ${year}, pero te faltan ${missing} h de electivas`,
     finishOpen: "Todavía hay materias sin año",
     electives: (hours: number, needed: number) =>
       `Electivas: ${hours} h reloj estimadas de ${needed}`,

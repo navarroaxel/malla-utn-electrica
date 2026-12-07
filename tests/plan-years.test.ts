@@ -5,10 +5,12 @@ import {
   planFirstYear,
   RELIEF_HOURS,
   assignYear,
+  clashesOf,
   clockHours,
   enablement,
   finishYear,
   isRelieved,
+  missingBefore,
   parseYearPlan,
   placementIn,
   planYears,
@@ -124,6 +126,33 @@ describe("placementIn / enablement", () => {
     });
   });
 
+  it("is enabled the year after the last displayed one when its prerequisites fill it", () => {
+    const late = ctx(
+      {
+        "electrotecnia-2": y4,
+        "electronica-1": y4,
+        "taller-interdisciplinario": y4,
+      },
+      passed,
+    );
+    expect(enablement(subject("electronica-2"), late)).toEqual({
+      kind: "from",
+      year: y4 + 1,
+      relieved: false,
+    });
+  });
+
+  it("lets a taken subject meet a taken prerequisite but not a passed one", () => {
+    const progress: ProgressState = { ...passed, "electrotecnia-1": "taken" };
+    // Electrónica I needs Electrotecnia I taken; Máquinas II needs it passed.
+    expect(
+      missingBefore(subject("electronica-1"), y1, ctx({}, progress)),
+    ).toEqual([]);
+    expect(
+      missingBefore(subject("maquinas-electricas-2"), y1, ctx({}, progress)),
+    ).toContain("electrotecnia-1");
+  });
+
   it("is enabled from the first year when nothing is missing", () => {
     expect(enablement(subject("electronica-1"), ctx({}, passed))).toEqual({
       kind: "from",
@@ -171,6 +200,17 @@ describe("30-hour rule", () => {
     expect("missing" in p && p.missing).toEqual([
       "instalaciones-electricas-y-luminotecnia",
     ]);
+  });
+});
+
+describe("clashesOf", () => {
+  it("only flags a division that is itself in the clash set", () => {
+    const entry = entryOf("maquinas-electricas-1")!;
+    const day = entry.slots[0].day;
+    const key = `${entry.subjectId}/${entry.division}`;
+    expect(clashesOf(entry, new Set([`${day}:${key}`]))).toBe(true);
+    expect(clashesOf(entry, new Set([`${day}:other/Q1`]))).toBe(false);
+    expect(clashesOf(entry, new Set())).toBe(false);
   });
 });
 

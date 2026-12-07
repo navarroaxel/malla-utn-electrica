@@ -271,6 +271,8 @@ export const en: Dictionary = {
     finish: (year: number) => `You finish taking courses in ${year}`,
     finishLate: (year: number) =>
       `You finish taking courses in ${year}, beyond the 4 years`,
+    finishElectives: (year: number, missing: number) =>
+      `You finish everything assigned in ${year}, but ${missing} h of electives are still missing`,
     finishOpen: "Some subjects have no year yet",
     electives: (hours: number, needed: number) =>
       `Electives: ${hours} estimated clock hours of ${needed}`,
