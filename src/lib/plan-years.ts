@@ -3,8 +3,8 @@ import type { ProgressState } from "@/lib/progress/progress";
 import { SCHEDULE_TARGET_YEAR } from "@/lib/schedule";
 import { clashKeys } from "@/lib/week";
 
-/** The plan starts the year after the one the timetable sheet is confirmed for. */
-export const PLAN_FIRST_YEAR = SCHEDULE_TARGET_YEAR + 1;
+/** First year of the plan when the date is unknown (the static page): the year after the timetable's. */
+export const FALLBACK_FIRST_YEAR = SCHEDULE_TARGET_YEAR + 1;
 export const PLAN_YEARS = 4;
 /**
  * Reglamento de Estudio (Ord. C.S. 908), as the department's student FAQ states it: a student
@@ -19,8 +19,15 @@ export const ELECTIVE_CLOCK_HOURS = 240;
 /** Year each subject is planned for, by subject id. A subject missing from it is unassigned. */
 export type YearPlan = Readonly<Record<string, number>>;
 
+/**
+ * The plan starts in the current year, or in the next one from October on: the second semester
+ * ends in November, so by then what is left to plan is the next year.
+ */
+export const planFirstYear = (now: Date = new Date()): number =>
+  now.getFullYear() + (now.getMonth() >= 9 ? 1 : 0);
+
 export const planYears = (
-  first = PLAN_FIRST_YEAR,
+  first = planFirstYear(),
   count = PLAN_YEARS,
 ): number[] => Array.from({ length: count }, (_, i) => first + i);
 

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadPlan2023 } from "@/data/load";
 import { sliceForTimetable } from "@/lib/plan-slice";
 import {
-  PLAN_FIRST_YEAR,
+  planFirstYear,
   RELIEF_HOURS,
   assignYear,
   clockHours,
@@ -24,7 +24,7 @@ const plan = sliceForTimetable(loadPlan2023());
 const subjects = new Map(plan.subjects.map((s) => [s.id, s]));
 const entries = plan.schedule?.entries ?? [];
 const entryOf = (id: string) => entries.find((e) => e.subjectId === id);
-const years = planYears();
+const years = planYears(2027);
 const [y1, y2, y3, y4] = years;
 
 function ctx(planned: YearPlan, progress: ProgressState = {}): PlanContext {
@@ -41,13 +41,15 @@ const passed: ProgressState = Object.fromEntries(
 );
 
 describe("years", () => {
-  it("starts the year after the timetable and spans four years", () => {
-    expect(years).toEqual([
-      PLAN_FIRST_YEAR,
-      PLAN_FIRST_YEAR + 1,
-      PLAN_FIRST_YEAR + 2,
-      PLAN_FIRST_YEAR + 3,
-    ]);
+  it("spans four years from the first one", () => {
+    expect(planYears(2027)).toEqual([2027, 2028, 2029, 2030]);
+  });
+
+  it("starts in the current year, and in the next one from October", () => {
+    expect(planFirstYear(new Date(2026, 0, 15))).toBe(2026);
+    expect(planFirstYear(new Date(2026, 8, 30))).toBe(2026);
+    expect(planFirstYear(new Date(2026, 9, 1))).toBe(2027);
+    expect(planFirstYear(new Date(2026, 11, 31))).toBe(2027);
   });
 });
 
