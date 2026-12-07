@@ -8,15 +8,25 @@ export interface Resource {
   url: string;
 }
 
+/** In the order of the plan (by subject number). */
 export const RESOURCES: readonly Resource[] = [
   {
-    subjectId: "teoria-de-los-campos",
-    title: "Campo Eléctrico — Método de Relax",
+    subjectId: "integracion-electrica-1",
+    title: "Proyecto Instalación Eléctrica · Edificio Residencial",
     description: {
-      es: "Simulador interactivo del campo electrostático por el método relax (SOR).",
-      en: "Interactive simulator of the electrostatic field using the relaxation method (SOR).",
+      es: "Proyecto de instalación eléctrica de un edificio residencial: unifilares, tableros, cálculos y memoria técnica.",
+      en: "Electrical installation project for a residential building: single-line diagrams, switchboards, calculations and technical report.",
     },
-    url: "https://relax-method-viz.vercel.app",
+    url: "https://navarroaxel.github.io/edificio-ie1/",
+  },
+  {
+    subjectId: "electrotecnia-1",
+    title: "Resonara — Kirchhoff CC",
+    description: {
+      es: "Simulador interactivo de circuitos resistivos con KVL, KCL y análisis de mallas.",
+      en: "Interactive simulator of resistive circuits with KVL, KCL and mesh analysis.",
+    },
+    url: "https://resonara-phi.vercel.app/",
   },
   {
     subjectId: "estabilidad",
@@ -28,13 +38,22 @@ export const RESOURCES: readonly Resource[] = [
     url: "https://sagitta-nqm.vercel.app/",
   },
   {
-    subjectId: "electrotecnia-1",
-    title: "Resonara — Kirchhoff CC",
+    subjectId: "mecanica-tecnica",
+    title: "Kinelab",
     description: {
-      es: "Simulador interactivo de circuitos resistivos con KVL, KCL y análisis de mallas.",
-      en: "Interactive simulator of resistive circuits with KVL, KCL and mesh analysis.",
+      es: "Simuladores de física en el navegador: coordenadas polares, un anillo vertical, un mecanismo de retorno rápido, mecánica orbital de Kepler y diez ejercicios de cinemática de la partícula.",
+      en: "Browser-based physics simulators: polar coordinates, a vertical ring, a quick-return mechanism, Kepler orbital mechanics and ten particle kinematics exercises.",
     },
-    url: "https://resonara-phi.vercel.app/",
+    url: "https://kinelab-theta.vercel.app/",
+  },
+  {
+    subjectId: "teoria-de-los-campos",
+    title: "Campo Eléctrico — Método de Relax",
+    description: {
+      es: "Simulador interactivo del campo electrostático por el método relax (SOR).",
+      en: "Interactive simulator of the electrostatic field using the relaxation method (SOR).",
+    },
+    url: "https://relax-method-viz.vercel.app",
   },
   {
     subjectId: "maquinas-electricas-1",
