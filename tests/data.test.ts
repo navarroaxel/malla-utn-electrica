@@ -5,7 +5,7 @@ import competencies from "@/data/competencies.json";
 import reservedActivities from "@/data/reserved-activities.json";
 
 describe("loadPlan2023", () => {
-  it("loads the 41 subjects of Ord. 1874 across five levels, plus the seven draft electives", () => {
+  it("loads the 41 subjects of Ord. 1874 across five levels, plus the five draft electives", () => {
     const plan = loadPlan2023();
     const core = plan.subjects.filter((s) => !s.isElective);
     expect(core.map((s) => s.number)).toEqual(
@@ -17,7 +17,7 @@ describe("loadPlan2023", () => {
     expect(perLevel).toEqual([8, 9, 9, 9, 6]);
     expect(
       plan.subjects.filter((s) => s.isElective).map((s) => s.number),
-    ).toEqual([42, 43, 44, 45, 46, 47, 48]);
+    ).toEqual([42, 44, 45, 46, 48]);
   });
 
   it("marks every seeded profile as draft", () => {
@@ -164,7 +164,7 @@ describe("Plan 2023 prerequisites", () => {
 
   it("keeps the electives as unverified drafts that only require known subjects", () => {
     const electives = plan.subjects.filter((s) => s.isElective);
-    expect(electives).toHaveLength(7);
+    expect(electives).toHaveLength(5);
     const ids = new Set(plan.subjects.map((s) => s.id));
     for (const e of electives) {
       expect(e.profile.status, e.id).toBe("draft");
@@ -179,14 +179,14 @@ describe("Plan 2023 prerequisites", () => {
       for (const id of [...taken, ...passed])
         expect(ids.has(id), id).toBe(true);
     }
-    // The six that come from the shared tracker say so.
+    // The four that come from the shared tracker say so.
     expect(
       electives
         .filter((e) =>
           e.sources.some((x) => x.includes("SFTiqgaTnEZGc2SG47nKZt")),
         )
         .map((e) => e.number),
-    ).toEqual([42, 43, 44, 45, 46, 47]);
+    ).toEqual([42, 44, 45, 46]);
     // Calidad I comes from the 2026 timetable and the FRBA correlativas.
     expect(electives.at(-1)?.number).toBe(48);
   });
@@ -476,8 +476,35 @@ describe("Plan 2023 data from Ord. C.S. 1873", () => {
     expect(bySubject(27).sources.join(" ")).toMatch(/nivel 3/);
   });
 
-  it("leaves the term empty: regional faculties decide it (§7), not the ordinance", () => {
-    expect(plan.subjects.every((s) => s.term === null)).toBe(true);
+  it("sets the term only where the timetable or the project team says so (the ordinance leaves it to regional faculties, §7)", () => {
+    const flexible = [
+      "analisis-matematico-1",
+      "algebra-y-geometria-analitica",
+      "fisica-1",
+      "quimica-general",
+      "fisica-2",
+      "probabilidad-y-estadistica",
+      "analisis-matematico-2",
+    ];
+    const semester = [
+      "ingenieria-y-sociedad",
+      "economia",
+      "legislacion",
+      "ingles-1",
+      "ingles-2",
+      "calidad-aplicada-a-la-gestion-energetica-1",
+      "energias-renovables-1",
+      "instrumentacion",
+      "redes-electricas-inteligentes",
+    ];
+    for (const s of plan.subjects) {
+      const expected = flexible.includes(s.id)
+        ? "annualOrSemester"
+        : semester.includes(s.id)
+          ? "semester"
+          : "annual";
+      expect(s.term, s.id).toBe(expected);
+    }
   });
 });
 

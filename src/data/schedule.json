@@ -687,6 +687,3856 @@
       ],
       "sheetCode": "950583",
       "sheetName": "CALIDAD APLICADA A LA GESTIÓN ENERGÉTICA EN INGENIERÍA ELÉCTRICA I"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1021",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1023",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1024",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1025",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1026",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1042",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1043",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1044",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1045",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1046",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1091",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1092",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1093",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1094",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1095",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1121",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1123",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1124",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1125",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1126",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1143",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1144",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1146",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1194",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1195",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1221",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1224",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1225",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1243",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1244",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "A1324",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1001",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL",
+      "note": {
+        "es": "Curso virtual."
+      }
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1002",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL",
+      "note": {
+        "es": "Curso virtual."
+      }
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1003",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL",
+      "note": {
+        "es": "Curso virtual."
+      }
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1012",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1031",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL",
+      "note": {
+        "es": "Curso virtual."
+      }
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1032",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1033",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1051",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1052",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL"
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1053",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL",
+      "note": {
+        "es": "Curso virtual."
+      }
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1061",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL",
+      "note": {
+        "es": "Curso virtual."
+      }
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1062",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL",
+      "note": {
+        "es": "Curso virtual."
+      }
+    },
+    {
+      "subjectId": "quimica-general",
+      "division": "Z1101",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": "95-1407",
+      "sheetName": "QUÍMICA GENERAL",
+      "note": {
+        "es": "Curso virtual."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1021",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1022",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1023",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1024",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1025",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1026",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1041",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1042",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1043",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1044",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1045",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1046",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1091",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1092",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1093",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1094",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1095",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1121",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1123",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1124",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1125",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1126",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1142",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1143",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1145",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1146",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1191",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1192",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1193",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1194",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1223",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1224",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1225",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1226",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1242",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1245",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1246",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1292",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1323",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1324",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "A1326",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "V1021",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "V1022",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "V1041",
+      "shifts": ["afternoon"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "V1091",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1001",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1002",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1004",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1005",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1012",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1013",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1014",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1018",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1031",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1032",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1041",
+      "shifts": ["afternoon"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1042",
+      "shifts": ["afternoon"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1051",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1052",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1053",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1054",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1055",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1056",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1057",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1059",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1062",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1064",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1066",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1101",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1102",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "algebra-y-geometria-analitica",
+      "division": "Z1105",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ÁLGEBRA Y GEOMETRÍA ANALÍTICA",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1021",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1022",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1023",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1024",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1025",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1026",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1041",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1042",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1043",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1044",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1045",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1046",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1091",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1092",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1093",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1094",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1095",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1121",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1122",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1123",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1125",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1126",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1141",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1143",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1144",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1145",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1146",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1191",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1192",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1193",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1195",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1221",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1222",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1223",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1226",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1241",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1246",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1321",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1322",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1326",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "A1426",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "V1021",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "V1022",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "V1041",
+      "shifts": ["afternoon"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "V1091",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1001",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1002",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1003",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1004",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1011",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1012",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1014",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1016",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1031",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1032",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1033",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1034",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1041",
+      "shifts": ["afternoon"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1042",
+      "shifts": ["afternoon"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1052",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1053",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1054",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1055",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1056",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1057",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1061",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1062",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1063",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1064",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1103",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-1",
+      "division": "Z1131",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO I",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2001",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2002",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2003",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2004",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2005",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2011",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2012",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2013",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2014",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2015",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2031",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2032",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2033",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2034",
+      "shifts": ["afternoon"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2041",
+      "shifts": ["afternoon"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2043",
+      "shifts": ["afternoon"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2044",
+      "shifts": ["afternoon"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2051",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2052",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2053",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2054",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2055",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2056",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2057",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2058",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2061",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2062",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2064",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2065",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "saturday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2068",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2069",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2101",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2104",
+      "shifts": ["morning"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2112",
+      "shifts": ["morning"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "tuesday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "friday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2153",
+      "shifts": ["evening"],
+      "modality": "annual",
+      "slots": [
+        {
+          "day": "wednesday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
+    },
+    {
+      "subjectId": "analisis-matematico-2",
+      "division": "Z2162",
+      "shifts": ["evening"],
+      "modality": "semester",
+      "slots": [
+        {
+          "day": "monday",
+          "modules": [1, 2, 3, 4, 5]
+        },
+        {
+          "day": "thursday",
+          "modules": [1, 2, 3, 4, 5]
+        }
+      ],
+      "sheetCode": null,
+      "sheetName": "ANÁLISIS MATEMÁTICO II",
+      "note": {
+        "es": "La hoja solo indica turno y día. Los módulos 1 a 5 del turno y la modalidad salen del régimen de cursada informado por el equipo del proyecto (anual: 5 hs semanales en un módulo; cuatrimestral: 10 hs semanales en dos módulos)."
+      }
     }
   ]
 }

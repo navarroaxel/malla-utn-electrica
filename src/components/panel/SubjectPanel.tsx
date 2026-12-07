@@ -1,5 +1,6 @@
 "use client";
 
+import { linkClass as sharedLinkClass } from "@/components/styles";
 import Link from "next/link";
 import type { Plan, Subject } from "@/data/schema";
 import { useState } from "react";
@@ -31,8 +32,7 @@ interface Props {
   onSetStatus: (id: string, status: Status) => void;
 }
 
-const linkClass =
-  "text-left underline decoration-dotted underline-offset-2 hover:decoration-solid focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
+const linkClass = `text-left ${sharedLinkClass}`;
 
 /** The map's side panel (bottom sheet on small screens). */
 export function SubjectPanel({

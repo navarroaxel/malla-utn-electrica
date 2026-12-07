@@ -15,7 +15,7 @@ import {
   toggleDivision,
   validChoices,
 } from "@/lib/agenda";
-import { sliceForAgenda } from "@/lib/plan-slice";
+import { sliceForTimetable } from "@/lib/plan-slice";
 
 function entry(
   subjectId: string,
@@ -129,7 +129,7 @@ describe("real schedule", () => {
   });
 
   it("slices the plan keeping every subject (for the graph and the progress)", () => {
-    const slice = sliceForAgenda(plan);
+    const slice = sliceForTimetable(plan);
     expect(slice.subjects.map((s) => s.id)).toEqual(
       plan.subjects.map((s) => s.id),
     );

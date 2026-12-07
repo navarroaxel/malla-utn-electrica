@@ -3,9 +3,13 @@ import type { Dictionary } from "./es";
 export const en: Dictionary = {
   app: {
     name: "malla-utn-electrica",
-    title: "Curriculum map · Electrical Energy Engineering",
+    title: "Degree Plan · Electrical Energy Engineering",
     description:
       "Interactive prerequisite map and graduate profile for the Electrical Energy Engineering degree at UTN FRBA.",
+  },
+  nav: {
+    label: "Main navigation",
+    map: "Map",
   },
   toolbar: {
     search: "Search",
@@ -84,7 +88,7 @@ export const en: Dictionary = {
     back: "Go to the map",
   },
   canvas: {
-    ariaLabel: "Curriculum map: subjects and prerequisites",
+    ariaLabel: "Degree plan: subjects and prerequisites",
     hint: "Click or press Enter on a subject to see its details. Keyboard: ← prerequisite, → subject it unlocks, ↑ ↓ same column, Esc to leave.",
     level: (roman: string) => `Level ${roman}`,
     showAll: "Show all prerequisites",
@@ -170,7 +174,6 @@ export const en: Dictionary = {
   agenda: {
     title: "Class planner",
     link: "Planner",
-    back: "Back to the curriculum",
     intro:
       "Pick a division per subject and see how your week looks. Time clashes are flagged automatically.",
     showPassed: "Also show passed subjects",
@@ -185,7 +188,6 @@ export const en: Dictionary = {
       `Pick division ${division} of ${name}`,
     divisionLabel: (division: string) => `Division ${division}`,
     chosen: "Picked",
-    remove: "Remove",
     clear: "Clear planner",
     summary: (n: number) =>
       n === 0
@@ -197,12 +199,83 @@ export const en: Dictionary = {
     conflictsTitle: "There are time clashes",
     conflictsText: (names: string) => `These overlap: ${names}.`,
     overlaps: (names: string) => `Overlaps with ${names}`,
-    noOverlap: "No clashes",
     unplacedTitle: "Days that cannot be placed on the grid",
     unplacedText: (name: string, days: string) =>
       `${name}: ${days}. The timetable sheet does not say the shift of each day.`,
     persisted: "Your planner is saved in this browser.",
     empty: "No timetable has been loaded yet.",
+  },
+  week: {
+    title: "Timetable by level",
+    link: "Timetable by level",
+    intro:
+      "Tap a subject to switch it on: it shows on every day it meets and clashes are flagged. In levels 1 and 2 a subject has several divisions: switching one on switches the other off.",
+    grid: "Subjects by weekday",
+    levels: "Show",
+    empty: "No subjects",
+    dayCount: (n: number) => `${n} on`,
+    level: (n: number) => `Level ${n}`,
+    electives: "Electives",
+    on: "Switch the visible ones on",
+    clear: "Switch everything off",
+    summary: (n: number) =>
+      n === 0
+        ? "No subject is switched on."
+        : n === 1
+          ? "1 subject switched on"
+          : `${n} subjects switched on`,
+    noTimetable: "No timetable loaded",
+    toggle: (name: string) => `Show ${name} in the week`,
+    details: (name: string) => `Show the details of ${name}`,
+    conflictCell: (names: string) => `Time clash: ${names}`,
+    conflictsTitle: "There are time clashes",
+    conflictsText: (names: string) => `These overlap: ${names}.`,
+    unplacedTitle: "Days that cannot be placed on the grid",
+    unplacedText: (name: string, days: string) =>
+      `${name}: ${days}. The timetable sheet does not say the shift of each day.`,
+    synced: "synced with your class planner",
+  },
+  years: {
+    title: "Course planner",
+    link: "Planner",
+    intro: "Spread the subjects you still need over the next 4 years.",
+    unassigned: "Unassigned",
+    doneRow: "Already taken or passed",
+    poolCount: (n: number) => (n === 1 ? "1 subject" : `${n} subjects`),
+    hours: (h: number) => `${h} class h per week`,
+    reliefBadge: "≤ 30 h: no prerequisite check",
+    reliefTitle:
+      "You have 30 class hours or fewer left to finish the degree: under the Reglamento de Estudio (Ord. 908) you can enroll to take courses without the prerequisite check. Finals still require them.",
+    clashesRow: "There are time clashes this year",
+    select: (name: string) => `Pick ${name} to move it to another year`,
+    selected: (name: string) => `You picked ${name}`,
+    moveTo: "Move it to",
+    divisionLabel: "Division",
+    moveMenu: (name: string) => `Move ${name} to another year`,
+    done: "Done",
+    pickHint: "Tap a subject to pick its year.",
+    chipFrom: (year: number) => `Can be taken from ${year}`,
+    chipRelief: (year: number) =>
+      `From ${year}, with no prerequisite check (30-hour rule)`,
+    chipWaiting: (names: string) =>
+      `Depends on ${names}, which has no year yet`,
+    placeOk: "Fine here",
+    placeEarly: (names: string) => `Still missing: ${names}`,
+    placeRelief: (names: string) =>
+      `Missing ${names}, but the 30-hour rule lets you take it; the final requires it`,
+    placeClash: "Clashes with another subject that year",
+    legendPrereq: "Blue border: prerequisite of the picked subject",
+    legendUnlocks: "Dotted border: unlocked by the picked subject",
+    finish: (year: number) => `You finish taking courses in ${year}`,
+    finishLate: (year: number) =>
+      `You finish taking courses in ${year}, beyond the 4 years`,
+    finishElectives: (year: number, missing: number) =>
+      `You finish everything assigned in ${year}, but ${missing} h of electives are still missing`,
+    finishOpen: "Some subjects have no year yet",
+    electives: (hours: number, needed: number) =>
+      `Electives: ${hours} estimated clock hours of ${needed}`,
+    electivesNote:
+      "Estimated from the timetable modules, not checked with the faculty.",
   },
   panel: {
     title: "Subject details",
@@ -232,6 +305,8 @@ export const en: Dictionary = {
     specialRule: "Special condition",
     terms: {
       annual: "Annual",
+      semester: "Semester",
+      annualOrSemester: "Annual or semester",
       first: "First semester",
       second: "Second semester",
       either: "Either semester",
