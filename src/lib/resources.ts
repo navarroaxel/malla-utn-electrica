@@ -21,7 +21,7 @@ export const RESOURCES: readonly Resource[] = [
   },
   {
     subjectId: "electrotecnia-1",
-    title: "Resonara — Kirchhoff CC",
+    title: "Resonara",
     description: {
       es: "Simulador interactivo de circuitos resistivos con KVL, KCL y análisis de mallas.",
       en: "Interactive simulator of resistive circuits with KVL, KCL and mesh analysis.",
