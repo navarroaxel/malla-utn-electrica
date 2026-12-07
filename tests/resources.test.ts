@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadPlan2023 } from "@/data/load";
-import { RESOURCES } from "@/lib/resources";
+import { RESOURCES, resourcesByLevel } from "@/lib/resources";
 
 describe("RESOURCES", () => {
   const ids = new Set(loadPlan2023().subjects.map((s) => s.id));
@@ -17,5 +17,22 @@ describe("RESOURCES", () => {
       expect(r.description.es).not.toBe("");
       expect(r.description.en).toBeTruthy();
     }
+  });
+});
+
+describe("resourcesByLevel", () => {
+  const level = new Map(loadPlan2023().subjects.map((s) => [s.id, s.level]));
+
+  it("groups by the level of the subject, lowest first", () => {
+    const groups = resourcesByLevel(RESOURCES, (id) => level.get(id));
+    const levels = groups.map((g) => g.level);
+    expect(levels).toEqual([...levels].sort((a, b) => a - b));
+    expect(groups.flatMap((g) => g.resources)).toHaveLength(RESOURCES.length);
+    for (const g of groups)
+      for (const r of g.resources) expect(level.get(r.subjectId)).toBe(g.level);
+  });
+
+  it("leaves out resources whose subject is unknown", () => {
+    expect(resourcesByLevel(RESOURCES, () => undefined)).toEqual([]);
   });
 });

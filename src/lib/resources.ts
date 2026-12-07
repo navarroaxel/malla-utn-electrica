@@ -65,3 +65,19 @@ export const RESOURCES: readonly Resource[] = [
     url: "https://leblanclab.vercel.app/",
   },
 ];
+
+/** The resources grouped by the level of their subject, lowest level first; empty levels are left out. */
+export function resourcesByLevel(
+  resources: readonly Resource[],
+  levelOf: (subjectId: string) => number | undefined,
+): { level: number; resources: Resource[] }[] {
+  const groups = new Map<number, Resource[]>();
+  for (const r of resources) {
+    const level = levelOf(r.subjectId);
+    if (level === undefined) continue;
+    groups.set(level, [...(groups.get(level) ?? []), r]);
+  }
+  return [...groups]
+    .sort(([a], [b]) => a - b)
+    .map(([level, list]) => ({ level, resources: list }));
+}

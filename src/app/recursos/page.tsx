@@ -28,6 +28,6 @@ export default function Page() {
   const ids = new Set(RESOURCES.map((r) => r.subjectId));
   const subjects = loadPlan2023()
     .subjects.filter((s) => ids.has(s.id))
-    .map(({ id, number, name }) => ({ id, number, name }));
+    .map(({ id, number, name, level }) => ({ id, number, name, level }));
   return <ResourcesPage resources={RESOURCES} subjects={subjects} />;
 }
