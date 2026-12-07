@@ -12,7 +12,7 @@ export interface Resource {
 export const RESOURCES: readonly Resource[] = [
   {
     subjectId: "integracion-electrica-1",
-    title: "Proyecto Instalación Eléctrica · Edificio Residencial",
+    title: "Proyecto de Instalación Eléctrica",
     description: {
       es: "Proyecto de instalación eléctrica de un edificio residencial: unifilares, tableros, cálculos y memoria técnica.",
       en: "Electrical installation project for a residential building: single-line diagrams, switchboards, calculations and technical report.",
