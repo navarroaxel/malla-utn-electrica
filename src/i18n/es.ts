@@ -1,9 +1,13 @@
 export const es = {
   app: {
     name: "malla-utn-electrica",
-    title: "Malla curricular · Ingeniería en Energía Eléctrica",
+    title: "Plan de Carrera · Ingeniería en Energía Eléctrica",
     description:
       "Mapa interactivo de correlatividades y perfil del graduado de la carrera de Ingeniería en Energía Eléctrica, UTN FRBA.",
+  },
+  nav: {
+    label: "Navegación principal",
+    map: "Malla",
   },
   toolbar: {
     search: "Buscar",
@@ -82,7 +86,7 @@ export const es = {
     back: "Ir a la malla",
   },
   canvas: {
-    ariaLabel: "Malla curricular: materias y correlatividades",
+    ariaLabel: "Plan de Carrera: materias y correlatividades",
     hint: "Hacé clic o Enter en una materia para ver su detalle. Con el teclado: ← correlativa, → materia que habilita, ↑ ↓ misma columna, Esc para salir.",
     level: (roman: string) => `Nivel ${roman}`,
     showAll: "Mostrar todas las correlativas",
@@ -169,7 +173,6 @@ export const es = {
   agenda: {
     title: "Agenda de cursada",
     link: "Agenda",
-    back: "Volver a la malla",
     intro:
       "Elegí una comisión por materia y mirá cómo queda tu semana. Los choques de horario se marcan solos.",
     showPassed: "Mostrar también las aprobadas",
@@ -206,9 +209,8 @@ export const es = {
   week: {
     title: "Horarios por nivel",
     link: "Horarios por nivel",
-    back: "Volver a la malla",
     intro:
-      "Cada columna es un día, con las materias del nivel más bajo arriba y las del más alto abajo, separadas por líneas. Tocá una materia para prenderla: aparece en todos los días que se cursa y se marcan los choques. En 1.º y 2.º año hay varias comisiones por materia: al prender una se apaga la otra.",
+      "Tocá una materia para prenderla: aparece en todos los días que se cursa y se marcan los choques. En 1.º y 2.º año hay varias comisiones por materia: al prender una se apaga la otra.",
     grid: "Materias por día de la semana",
     levels: "Mostrar",
     empty: "Sin materias",
@@ -233,12 +235,10 @@ export const es = {
     unplacedText: (name: string, days: string) =>
       `${name}: ${days}. La hoja de horarios no dice el turno de cada día.`,
     synced: "sincronizadas con tu agenda de cursada",
-    toAgenda: "Armar mi agenda",
   },
   years: {
     title: "Planificador de cursada",
     link: "Planificador",
-    back: "Volver a la malla",
     intro: "Repartí las materias que te faltan en los próximos 4 años.",
     unassigned: "Sin asignar",
     doneRow: "Ya cursadas o aprobadas",
@@ -275,7 +275,6 @@ export const es = {
       `Electivas: ${hours} h reloj estimadas de ${needed}`,
     electivesNote:
       "Estimación por módulos del horario, sin verificar con la facultad.",
-    toAgenda: "Armar mi agenda",
     toTimetable: "Horarios por nivel",
   },
   panel: {

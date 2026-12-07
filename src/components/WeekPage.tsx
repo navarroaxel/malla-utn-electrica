@@ -1,8 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { Fragment, useMemo, useState } from "react";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { SiteNav } from "@/components/SiteNav";
 import {
   DetailButton,
   SubjectSidebar,
@@ -17,7 +16,6 @@ import { buildGraph } from "@/lib/graph";
 import { setStatus } from "@/lib/progress/progress";
 import { buildProgressView, displayStatus } from "@/lib/progress/view";
 import { formatModules, slotRuns } from "@/lib/schedule";
-import { AGENDA_PATH, YEARS_PATH } from "@/lib/site";
 import {
   clashKeys,
   dayStacks,
@@ -29,8 +27,6 @@ import {
   type WeekItem,
 } from "@/lib/week";
 
-const linkClass =
-  "underline decoration-dotted underline-offset-2 hover:decoration-solid focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
 const buttonClass =
   "border border-[var(--ink)] px-3 py-1 text-sm hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
 
@@ -124,23 +120,7 @@ export function WeekPage({ plan }: { plan: Plan }) {
 
   return (
     <div className="flex min-h-screen flex-col">
-      <header className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[var(--ink)] px-4 py-2">
-        <Link href="/" className="text-base font-semibold tracking-tight">
-          {dict.app.title}
-        </Link>
-        <Link href="/" className={`text-sm ${linkClass}`}>
-          ← {t.back}
-        </Link>
-        <Link href={AGENDA_PATH} className={`text-sm ${linkClass}`}>
-          {t.toAgenda}
-        </Link>
-        <Link href={YEARS_PATH} className={`text-sm ${linkClass}`}>
-          {dict.years.link}
-        </Link>
-        <div className="ml-auto">
-          <LanguageSwitcher />
-        </div>
-      </header>
+      <SiteNav current="week" />
       <div className="flex flex-1 items-start">
         <main className="mx-auto w-full max-w-[90rem] min-w-0 flex-1 px-4 py-6">
           <h1 className="text-2xl font-semibold tracking-tight">{t.title}</h1>

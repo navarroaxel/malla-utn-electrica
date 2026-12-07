@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo } from "react";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { SiteNav } from "@/components/SiteNav";
 import {
   SubjectDetail,
   type DetailNavigation,
@@ -49,18 +49,14 @@ export function SubjectPage({
 
   return (
     <>
-      <header className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[var(--ink)] px-4 py-2">
-        <Link href="/" className="text-base font-semibold tracking-tight">
-          {dict.app.title}
-        </Link>
-        <Link href={`/?s=${subject.id}`} className={`text-sm ${linkClass}`}>
+      <SiteNav current={null} />
+      <main className="mx-auto w-full max-w-3xl px-4 py-8">
+        <Link
+          href={`/?s=${subject.id}`}
+          className={`mb-4 inline-block text-sm ${linkClass}`}
+        >
           ← {dict.page.back}
         </Link>
-        <div className="ml-auto">
-          <LanguageSwitcher />
-        </div>
-      </header>
-      <main className="mx-auto w-full max-w-3xl px-4 py-8">
         <SubjectDetail
           plan={plan}
           graph={graph}

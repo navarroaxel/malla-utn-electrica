@@ -1,18 +1,16 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { SiteNav } from "@/components/SiteNav";
 import { useAgenda, useDivisionPicks } from "@/components/useAgenda";
 import { useProgress } from "@/components/useProgress";
-import { useYearPlan } from "@/components/useYearPlan";
+import { useFirstYear, useYearPlan } from "@/components/useYearPlan";
 import type { Plan, ScheduleEntry, Subject } from "@/data/schema";
 import { localize } from "@/i18n";
 import { useDocumentTitle, useI18n } from "@/i18n/provider";
 import { WEEKDAYS, colorFor } from "@/lib/agenda";
 import {
   ELECTIVE_CLOCK_HOURS,
-  PLAN_FIRST_YEAR,
   PLAN_YEARS,
   assignYear,
   clockHours,
@@ -26,11 +24,7 @@ import {
   type YearPlan,
 } from "@/lib/plan-years";
 import { formatModules, slotRuns } from "@/lib/schedule";
-import { AGENDA_PATH, WEEK_PATH } from "@/lib/site";
 import { dayStacks, weekGroups, type WeekGroup } from "@/lib/week";
-
-const linkClass =
-  "underline decoration-dotted underline-offset-2 hover:decoration-solid focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
 
 const GROUP_ORDER: readonly WeekGroup["key"][] = [1, 2, 3, 4, 5, "elective"];
 const groupColor = (key: WeekGroup["key"]) =>
@@ -56,7 +50,8 @@ export function YearsPage({ plan }: { plan: Plan }) {
   const [showDone, setShowDone] = useState(false);
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
-  const years = useMemo(() => planYears(PLAN_FIRST_YEAR, PLAN_YEARS), []);
+  const firstYear = useFirstYear();
+  const years = useMemo(() => planYears(firstYear, PLAN_YEARS), [firstYear]);
   const entries = useMemo(() => plan.schedule?.entries ?? [], [plan]);
   const byId = useMemo(
     () => new Map(plan.subjects.map((s) => [s.id, s])),
@@ -86,9 +81,9 @@ export function YearsPage({ plan }: { plan: Plan }) {
   // The planner is the first year: what it holds is planned for that year.
   const effective = useMemo<YearPlan>(() => {
     const next: Record<string, number> = { ...stored };
-    for (const id of Object.keys(agenda)) next[id] = PLAN_FIRST_YEAR;
+    for (const id of Object.keys(agenda)) next[id] = firstYear;
     return next;
-  }, [stored, agenda]);
+  }, [stored, agenda, firstYear]);
   const hours = useMemo(
     () =>
       new Map(plan.subjects.map((s) => [s.id, weeklyHours(s, entryOf(s.id))])),
@@ -109,7 +104,7 @@ export function YearsPage({ plan }: { plan: Plan }) {
       Object.entries(agenda).filter(([other]) => other !== id),
     );
     const chosen = entryOf(id);
-    if (year === PLAN_FIRST_YEAR && chosen) {
+    if (year === firstYear && chosen) {
       setAgenda({ ...rest, [id]: chosen.division });
     } else if (id in agenda) {
       setAgenda(rest);
@@ -445,23 +440,7 @@ export function YearsPage({ plan }: { plan: Plan }) {
 
   return (
     <>
-      <header className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[var(--ink)] px-4 py-2">
-        <Link href="/" className="text-base font-semibold tracking-tight">
-          {dict.app.title}
-        </Link>
-        <Link href="/" className={`text-sm ${linkClass}`}>
-          ← {t.back}
-        </Link>
-        <Link href={WEEK_PATH} className={`text-sm ${linkClass}`}>
-          {t.toTimetable}
-        </Link>
-        <Link href={AGENDA_PATH} className={`text-sm ${linkClass}`}>
-          {t.toAgenda}
-        </Link>
-        <div className="ml-auto">
-          <LanguageSwitcher />
-        </div>
-      </header>
+      <SiteNav current="years" />
       <main className="mx-auto w-full max-w-[90rem] px-4 py-6">
         <h1 className="text-2xl font-semibold tracking-tight">{t.title}</h1>
         <p className="mt-1 max-w-3xl text-[var(--ink-soft)]">{t.intro}</p>

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useAgenda } from "@/components/useAgenda";
 import { useProgress } from "@/components/useProgress";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { SiteNav } from "@/components/SiteNav";
 import {
   DetailButton,
   SubjectSidebar,
@@ -30,7 +30,6 @@ import {
   toggleDivision,
   type Shift,
 } from "@/lib/agenda";
-import { WEEK_PATH, YEARS_PATH } from "@/lib/site";
 import { searchSubjects } from "@/lib/search";
 import {
   SCHEDULE_TARGET_YEAR,
@@ -143,23 +142,7 @@ export function AgendaPage({ plan }: { plan: Plan }) {
 
   return (
     <div className="flex min-h-screen flex-col">
-      <header className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[var(--ink)] px-4 py-2">
-        <Link href="/" className="text-base font-semibold tracking-tight">
-          {dict.app.title}
-        </Link>
-        <Link href="/" className={`text-sm ${linkClass}`}>
-          ← {t.back}
-        </Link>
-        <Link href={WEEK_PATH} className={`text-sm ${linkClass}`}>
-          {dict.week.link}
-        </Link>
-        <Link href={YEARS_PATH} className={`text-sm ${linkClass}`}>
-          {dict.years.link}
-        </Link>
-        <div className="ml-auto">
-          <LanguageSwitcher />
-        </div>
-      </header>
+      <SiteNav current="agenda" />
       <div className="flex flex-1 items-start">
         <main className="mx-auto w-full max-w-6xl min-w-0 flex-1 px-4 py-6">
           <h1 className="text-2xl font-semibold tracking-tight">{t.title}</h1>

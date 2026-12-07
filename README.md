@@ -72,7 +72,7 @@ level (V) are placeholders, and hours and prerequisites are empty until the depa
 <iframe
   id="malla"
   src="https://YOUR-HOST/?embed=1"
-  title="Malla curricular"
+  title="Plan de Carrera"
   style="width:100%; height:720px; border:0"
   loading="lazy"
 ></iframe>

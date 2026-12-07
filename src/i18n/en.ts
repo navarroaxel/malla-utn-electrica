@@ -3,9 +3,13 @@ import type { Dictionary } from "./es";
 export const en: Dictionary = {
   app: {
     name: "malla-utn-electrica",
-    title: "Curriculum map · Electrical Energy Engineering",
+    title: "Degree Plan · Electrical Energy Engineering",
     description:
       "Interactive prerequisite map and graduate profile for the Electrical Energy Engineering degree at UTN FRBA.",
+  },
+  nav: {
+    label: "Main navigation",
+    map: "Map",
   },
   toolbar: {
     search: "Search",
@@ -84,7 +88,7 @@ export const en: Dictionary = {
     back: "Go to the map",
   },
   canvas: {
-    ariaLabel: "Curriculum map: subjects and prerequisites",
+    ariaLabel: "Degree plan: subjects and prerequisites",
     hint: "Click or press Enter on a subject to see its details. Keyboard: ← prerequisite, → subject it unlocks, ↑ ↓ same column, Esc to leave.",
     level: (roman: string) => `Level ${roman}`,
     showAll: "Show all prerequisites",
@@ -170,7 +174,6 @@ export const en: Dictionary = {
   agenda: {
     title: "Class planner",
     link: "Planner",
-    back: "Back to the curriculum",
     intro:
       "Pick a division per subject and see how your week looks. Time clashes are flagged automatically.",
     showPassed: "Also show passed subjects",
@@ -207,9 +210,8 @@ export const en: Dictionary = {
   week: {
     title: "Timetable by level",
     link: "Timetable by level",
-    back: "Back to the curriculum",
     intro:
-      "Each column is a weekday, with the lowest-level subjects at the top and the highest at the bottom, separated by lines. Tap a subject to switch it on: it shows on every day it meets and clashes are flagged. In levels 1 and 2 a subject has several divisions: switching one on switches the other off.",
+      "Tap a subject to switch it on: it shows on every day it meets and clashes are flagged. In levels 1 and 2 a subject has several divisions: switching one on switches the other off.",
     grid: "Subjects by weekday",
     levels: "Show",
     empty: "No subjects",
@@ -234,12 +236,10 @@ export const en: Dictionary = {
     unplacedText: (name: string, days: string) =>
       `${name}: ${days}. The timetable sheet does not say the shift of each day.`,
     synced: "synced with your class planner",
-    toAgenda: "Build my planner",
   },
   years: {
     title: "Course planner",
     link: "Planner",
-    back: "Back to the curriculum",
     intro: "Spread the subjects you still need over the next 4 years.",
     unassigned: "Unassigned",
     doneRow: "Already taken or passed",
@@ -276,7 +276,6 @@ export const en: Dictionary = {
       `Electives: ${hours} estimated clock hours of ${needed}`,
     electivesNote:
       "Estimated from the timetable modules, not checked with the faculty.",
-    toAgenda: "Build my planner",
     toTimetable: "Timetable by level",
   },
   panel: {

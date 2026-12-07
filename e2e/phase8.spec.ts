@@ -163,7 +163,7 @@ test.describe("navigation and language", () => {
       page.getByRole("heading", { level: 2, name: "Prerequisites" }),
     ).toBeVisible();
     await expect(page).toHaveTitle(
-      "Control Automático · Curriculum map · Electrical Energy Engineering",
+      "Control Automático · Degree Plan · Electrical Energy Engineering",
     );
     await expect(page).toHaveURL(/\/materias\/control-automatico\/$/); // still no language in the URL
   });

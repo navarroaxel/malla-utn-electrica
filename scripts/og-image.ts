@@ -6,7 +6,7 @@
  */
 import { chromium } from "@playwright/test";
 
-const TITLE = "Malla curricular";
+const TITLE = "Plan de Carrera";
 const SUBTITLE = "Ingeniería en Energía Eléctrica · UTN FRBA · Plan 2023";
 
 async function main() {
