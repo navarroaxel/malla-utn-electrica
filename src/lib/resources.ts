@@ -23,8 +23,8 @@ export const RESOURCES: readonly Resource[] = [
     subjectId: "electrotecnia-1",
     title: "Resonara",
     description: {
-      es: "Simulador interactivo de circuitos resistivos con KVL, KCL y análisis de mallas.",
-      en: "Interactive simulator of resistive circuits with KVL, KCL and mesh analysis.",
+      es: "Apuntes, ejercicios, parciales y laboratorios",
+      en: "Notes, exercises, midterm exams and labs",
     },
     url: "https://resonara-phi.vercel.app/",
   },
