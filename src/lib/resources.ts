@@ -50,8 +50,8 @@ export const RESOURCES: readonly Resource[] = [
     subjectId: "teoria-de-los-campos",
     title: "Campo Eléctrico — Método de Relax",
     description: {
-      es: "Simulador interactivo del campo electrostático por el método relax (SOR).",
-      en: "Interactive simulator of the electrostatic field using the relaxation method (SOR).",
+      es: "Simulador interactivo del campo electrostático por el método Relax, parciales e informes de laboratorio.",
+      en: "Interactive simulator of the electrostatic field using the Relax method, midterm exams and lab reports.",
     },
     url: "https://relax-method-viz.vercel.app",
   },
