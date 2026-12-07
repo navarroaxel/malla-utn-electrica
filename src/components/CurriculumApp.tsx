@@ -1,5 +1,6 @@
 "use client";
 
+import { buttonClass } from "@/components/styles";
 import {
   useEffect,
   useMemo,
@@ -63,9 +64,6 @@ function useNarrowScreen(): boolean {
     () => false,
   );
 }
-
-const toolbarButton =
-  "border border-[var(--ink)] px-3 py-1 text-sm hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
 
 export function CurriculumApp({ plan, layout }: Props) {
   const { locale, dict } = useI18n();
@@ -182,7 +180,7 @@ export function CurriculumApp({ plan, layout }: Props) {
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-[var(--ink)] px-4 py-2">
           <button
             type="button"
-            className={toolbarButton}
+            className={buttonClass}
             title={dict.toolbar.searchTitle}
             onClick={() => setSearchOpen(true)}
           >
@@ -198,7 +196,7 @@ export function CurriculumApp({ plan, layout }: Props) {
                 type="button"
                 aria-pressed={view === v}
                 onClick={() => updateUrl({ view: v })}
-                className={`${toolbarButton} ${v === "list" ? "-ml-px" : ""} ${view === v ? "bg-[var(--ink)] text-white hover:bg-[var(--ink)]" : ""}`}
+                className={`${buttonClass} ${v === "list" ? "-ml-px" : ""} ${view === v ? "bg-[var(--ink)] text-white hover:bg-[var(--ink)]" : ""}`}
               >
                 {v === "graph" ? dict.toolbar.viewGraph : dict.toolbar.viewList}
               </button>

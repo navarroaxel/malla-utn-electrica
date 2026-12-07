@@ -17,6 +17,7 @@ import {
   enablement,
   clashesOf,
   finishYear,
+  isDone,
   placementIn,
   planYears,
   summarizeYear,
@@ -24,7 +25,7 @@ import {
   type PlanContext,
   type YearPlan,
 } from "@/lib/plan-years";
-import { formatModules, slotRuns } from "@/lib/schedule";
+import { slotsLabel } from "@/lib/schedule";
 import { dayStacks, weekGroups, type WeekGroup } from "@/lib/week";
 
 const GROUP_ORDER: readonly WeekGroup["key"][] = [1, 2, 3, 4, 5, "elective"];
@@ -103,7 +104,7 @@ export function YearsPage({ plan }: { plan: Plan }) {
   );
 
   const name = (s: Subject) => localize(s.name, locale);
-  const isDone = (id: string) => progress[id] !== undefined;
+  const done = (id: string) => isDone(progress, id);
 
   /** Plans a subject for a year, or for none when `year` is null. */
   function setYear(id: string, year: number | null) {
@@ -151,13 +152,13 @@ export function YearsPage({ plan }: { plan: Plan }) {
       key: "unassigned",
       label: t.unassigned,
       year: null as number | null,
-      member: (id: string) => !isDone(id) && effective[id] === undefined,
+      member: (id: string) => !done(id) && effective[id] === undefined,
     },
     ...years.map((year) => ({
       key: String(year),
       label: String(year),
       year: year as number | null,
-      member: (id: string) => !isDone(id) && effective[id] === year,
+      member: (id: string) => !done(id) && effective[id] === year,
     })),
     ...(showDone
       ? [
@@ -165,7 +166,7 @@ export function YearsPage({ plan }: { plan: Plan }) {
             key: "done",
             label: t.doneRow,
             year: null as number | null,
-            member: (id: string) => isDone(id),
+            member: (id: string) => done(id),
           },
         ]
       : []),
@@ -203,7 +204,7 @@ export function YearsPage({ plan }: { plan: Plan }) {
   const electiveHours = Math.round(
     plan.subjects
       .filter(
-        (s) => s.isElective && (isDone(s.id) || effective[s.id] !== undefined),
+        (s) => s.isElective && (done(s.id) || effective[s.id] !== undefined),
       )
       .reduce((n, s) => {
         const e = entryOf(s.id);
@@ -212,18 +213,7 @@ export function YearsPage({ plan }: { plan: Plan }) {
   );
   const times = plan.schedule?.moduleTimes;
   const slotsText = (entry: ScheduleEntry, slots: ScheduleEntry["slots"]) =>
-    slots
-      .map((slot) =>
-        slotRuns(entry, slot, times)
-          .map((r) =>
-            r.from && r.to
-              ? dict.schedule.time(r.from, r.to)
-              : dict.schedule.modules(r.modules),
-          )
-          .join(", "),
-      )
-      .map((text, i) => text || formatModules(slots[i].modules))
-      .join(" · ");
+    slotsLabel(entry, slots, times, dict.schedule);
 
   /** Where a subject can go, each year with how well it fits (shared by the bar and the card menu). */
   const moveOptions = (subject: Subject) => {

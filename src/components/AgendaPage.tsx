@@ -1,5 +1,7 @@
 "use client";
 
+import { buttonClass } from "@/components/styles";
+import { linkClass } from "@/components/styles";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useAgenda } from "@/components/useAgenda";
@@ -37,11 +39,6 @@ import {
   scheduleFor,
   slotRuns,
 } from "@/lib/schedule";
-
-const linkClass =
-  "underline decoration-dotted underline-offset-2 hover:decoration-solid focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
-const buttonClass =
-  "border border-[var(--ink)] px-3 py-1 text-sm hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
 
 /** Modules shown per shift: those with a clock time, or all of 0–6 when times are unknown. */
 function modulesOf(

@@ -1,5 +1,6 @@
 "use client";
 
+import { linkClass } from "@/components/styles";
 import Link from "next/link";
 import type { Plan } from "@/data/schema";
 import { useI18n } from "@/i18n/provider";
@@ -8,9 +9,6 @@ import type { Status } from "@/lib/progress/progress";
 import type { ProgressView } from "@/lib/progress/view";
 import { subjectPath } from "@/lib/site";
 import { SubjectDetail, type DetailNavigation } from "./SubjectDetail";
-
-const linkClass =
-  "underline decoration-dotted underline-offset-2 hover:decoration-solid focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
 
 /** The small "i" that opens a subject's detail from a card, next to the card's own action. */
 export function DetailButton({

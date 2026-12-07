@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { loadPlan2023 } from "@/data/load";
-import { formatModules, scheduleFor, slotRuns } from "@/lib/schedule";
+import {
+  formatModules,
+  scheduleFor,
+  slotRuns,
+  slotsLabel,
+} from "@/lib/schedule";
 import { validatePlan } from "@/lib/graph";
 
 describe("formatModules", () => {
@@ -231,5 +236,26 @@ describe("Ciencias Básicas timetables", () => {
 
   it("does not load Probabilidad y Estadística, whose sheet has no modules", () => {
     expect(of("probabilidad-y-estadistica")).toHaveLength(0);
+  });
+});
+
+describe("slotsLabel", () => {
+  const plan = loadPlan2023();
+  const labels = {
+    time: (from: string, to: string) => `${from} a ${to}`,
+    modules: (modules: string) => `módulos ${modules}`,
+  };
+  const entry = scheduleFor(plan, "maquinas-electricas-1")[0];
+
+  it("joins the times of each day with a dot", () => {
+    expect(
+      slotsLabel(entry, entry.slots, plan.schedule?.moduleTimes, labels),
+    ).toMatch(/^\d\d:\d\d a \d\d:\d\d · \d\d:\d\d a \d\d:\d\d$/);
+  });
+
+  it("falls back to the module numbers without clock times", () => {
+    expect(slotsLabel(entry, entry.slots, undefined, labels)).toMatch(
+      /^módulos .+ · módulos .+$/,
+    );
   });
 });

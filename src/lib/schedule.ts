@@ -62,3 +62,30 @@ export function slotRuns(
     return { modules: label, from: first[0], to: last[1] };
   });
 }
+
+/**
+ * "18:15 a 20:30", or the module numbers when there are no clock times, for each of `slots`,
+ * joined with " · ". `labels` formats a run (the dictionary's `time` and `modules`).
+ */
+export function slotsLabel(
+  entry: Pick<ScheduleEntry, "shifts">,
+  slots: ScheduleEntry["slots"],
+  times: ModuleTimes | undefined,
+  labels: {
+    time: (from: string, to: string) => string;
+    modules: (modules: string) => string;
+  },
+): string {
+  return slots
+    .map((slot) =>
+      slotRuns(entry, slot, times)
+        .map((r) =>
+          r.from && r.to
+            ? labels.time(r.from, r.to)
+            : labels.modules(r.modules),
+        )
+        .join(", "),
+    )
+    .map((text, i) => text || formatModules(slots[i].modules))
+    .join(" · ");
+}

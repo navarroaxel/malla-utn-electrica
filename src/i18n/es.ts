@@ -187,7 +187,6 @@ export const es = {
       `Elegir la comisión ${division} de ${name}`,
     divisionLabel: (division: string) => `Comisión ${division}`,
     chosen: "Elegida",
-    remove: "Sacar",
     clear: "Vaciar agenda",
     summary: (n: number) =>
       n === 0
@@ -199,7 +198,6 @@ export const es = {
     conflictsTitle: "Hay choques de horario",
     conflictsText: (names: string) => `Se superponen: ${names}.`,
     overlaps: (names: string) => `Se superpone con ${names}`,
-    noOverlap: "Sin choques",
     unplacedTitle: "Días que no se pueden ubicar en la grilla",
     unplacedText: (name: string, days: string) =>
       `${name}: ${days}. La hoja de horarios no indica el turno de cada día.`,
@@ -277,7 +275,6 @@ export const es = {
       `Electivas: ${hours} h reloj estimadas de ${needed}`,
     electivesNote:
       "Estimación por módulos del horario, sin verificar con la facultad.",
-    toTimetable: "Horarios por nivel",
   },
   panel: {
     title: "Detalle de la materia",

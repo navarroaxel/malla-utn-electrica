@@ -41,8 +41,9 @@ export interface PlanContext {
   hours: ReadonlyMap<string, number>;
 }
 
-/** Subjects the student has taken or passed already: they are not left to plan. */
-const isDone = (ctx: PlanContext, id: string) => ctx.progress[id] !== undefined;
+/** Whether the student has taken or passed a subject already: it is not left to plan. */
+export const isDone = (progress: ProgressState, id: string): boolean =>
+  progress[id] !== undefined;
 
 /**
  * Weekly class hours of a subject: the plan's figure, or for electives (which have none) the
@@ -87,7 +88,7 @@ export function missingBefore(
 export function remainingHours(year: number, ctx: PlanContext): number {
   let total = 0;
   for (const [id] of ctx.subjects) {
-    if (isDone(ctx, id)) continue;
+    if (isDone(ctx.progress, id)) continue;
     const planned = ctx.plan[id];
     if (planned === undefined || planned >= year)
       total += ctx.hours.get(id) ?? 0;
@@ -156,7 +157,10 @@ export function summarizeYear(
   entryOf: (id: string) => ScheduleEntry | undefined,
 ): YearSummary {
   const ids = Object.entries(ctx.plan)
-    .filter(([id, y]) => y === year && ctx.subjects.has(id) && !isDone(ctx, id))
+    .filter(
+      ([id, y]) =>
+        y === year && ctx.subjects.has(id) && !isDone(ctx.progress, id),
+    )
     .map(([id]) => id);
   const entries = ids.flatMap((id) => {
     const e = entryOf(id);
@@ -182,7 +186,7 @@ export const clashesOf = (
 export function finishYear(ctx: PlanContext): number | null {
   let last: number | null = null;
   for (const [id] of ctx.subjects) {
-    if (isDone(ctx, id)) continue;
+    if (isDone(ctx.progress, id)) continue;
     const y = ctx.plan[id];
     if (y === undefined) return null;
     last = Math.max(last ?? y, y);

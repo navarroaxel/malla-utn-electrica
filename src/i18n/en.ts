@@ -188,7 +188,6 @@ export const en: Dictionary = {
       `Pick division ${division} of ${name}`,
     divisionLabel: (division: string) => `Division ${division}`,
     chosen: "Picked",
-    remove: "Remove",
     clear: "Clear planner",
     summary: (n: number) =>
       n === 0
@@ -200,7 +199,6 @@ export const en: Dictionary = {
     conflictsTitle: "There are time clashes",
     conflictsText: (names: string) => `These overlap: ${names}.`,
     overlaps: (names: string) => `Overlaps with ${names}`,
-    noOverlap: "No clashes",
     unplacedTitle: "Days that cannot be placed on the grid",
     unplacedText: (name: string, days: string) =>
       `${name}: ${days}. The timetable sheet does not say the shift of each day.`,
@@ -278,7 +276,6 @@ export const en: Dictionary = {
       `Electives: ${hours} estimated clock hours of ${needed}`,
     electivesNote:
       "Estimated from the timetable modules, not checked with the faculty.",
-    toTimetable: "Timetable by level",
   },
   panel: {
     title: "Subject details",

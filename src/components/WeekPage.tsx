@@ -1,5 +1,6 @@
 "use client";
 
+import { buttonClass } from "@/components/styles";
 import { Fragment, useMemo, useState } from "react";
 import { SiteNav } from "@/components/SiteNav";
 import {
@@ -15,7 +16,7 @@ import { WEEKDAYS, colorFor, entryKey, toggleDivision } from "@/lib/agenda";
 import { buildGraph } from "@/lib/graph";
 import { setStatus } from "@/lib/progress/progress";
 import { buildProgressView, displayStatus } from "@/lib/progress/view";
-import { formatModules, slotRuns } from "@/lib/schedule";
+import { slotsLabel } from "@/lib/schedule";
 import {
   clashKeys,
   dayStacks,
@@ -26,9 +27,6 @@ import {
   type WeekGroup,
   type WeekItem,
 } from "@/lib/week";
-
-const buttonClass =
-  "border border-[var(--ink)] px-3 py-1 text-sm hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
 
 /** One hue per level so the stack reads as bands from top (low level) to bottom (high level). */
 const GROUP_ORDER: readonly WeekGroup["key"][] = [1, 2, 3, 4, 5, "elective"];
@@ -101,22 +99,8 @@ export function WeekPage({ plan }: { plan: Plan }) {
     .flatMap((g) => g.items)
     .filter((i) => keysOf(i).some((k) => on.has(k))).length;
 
-  const slotsText = (
-    entry: ScheduleEntry,
-    slots: ScheduleEntry["slots"],
-  ): string =>
-    slots
-      .map((slot) =>
-        slotRuns(entry, slot, times)
-          .map((r) =>
-            r.from && r.to
-              ? dict.schedule.time(r.from, r.to)
-              : dict.schedule.modules(r.modules),
-          )
-          .join(", "),
-      )
-      .map((text, i) => text || formatModules(slots[i].modules))
-      .join(" · ");
+  const slotsText = (entry: ScheduleEntry, slots: ScheduleEntry["slots"]) =>
+    slotsLabel(entry, slots, times, dict.schedule);
 
   return (
     <div className="flex min-h-screen flex-col">

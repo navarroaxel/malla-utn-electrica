@@ -1,5 +1,6 @@
 "use client";
 
+import { linkClass } from "@/components/styles";
 import Link from "next/link";
 import { useMemo } from "react";
 import { SiteNav } from "@/components/SiteNav";
@@ -12,9 +13,6 @@ import { localize } from "@/i18n";
 import { useDocumentTitle, useI18n } from "@/i18n/provider";
 import { buildGraph } from "@/lib/graph";
 import { subjectPath } from "@/lib/site";
-
-const linkClass =
-  "underline decoration-dotted underline-offset-2 hover:decoration-solid focus-visible:outline-2 focus-visible:outline-[var(--energy)]";
 
 /** A subject on a page of its own: indexable, shareable, and linked to its neighbours. */
 export function SubjectPage({
