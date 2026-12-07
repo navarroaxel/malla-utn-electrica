@@ -3,9 +3,9 @@
 import Link from "next/link";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { useI18n } from "@/i18n/provider";
-import { AGENDA_PATH, WEEK_PATH, YEARS_PATH } from "@/lib/site";
+import { AGENDA_PATH, RESOURCES_PATH, WEEK_PATH, YEARS_PATH } from "@/lib/site";
 
-export type NavPage = "map" | "agenda" | "week" | "years";
+export type NavPage = "map" | "agenda" | "week" | "years" | "resources";
 
 interface Props {
   /** The page being shown; `null` for pages that are not one of the tabs (a subject's own page). */
@@ -25,6 +25,7 @@ export function SiteNav({ current, brandAsHeading = false }: Props) {
     { page: "agenda", href: AGENDA_PATH, label: dict.agenda.link },
     { page: "week", href: WEEK_PATH, label: dict.week.link },
     { page: "years", href: YEARS_PATH, label: dict.years.link },
+    { page: "resources", href: RESOURCES_PATH, label: dict.resources.link },
   ];
   const brandClass = "text-base font-semibold tracking-tight md:text-lg";
   return (

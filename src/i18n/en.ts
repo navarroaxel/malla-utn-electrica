@@ -235,6 +235,12 @@ export const en: Dictionary = {
       `${name}: ${days}. The timetable sheet does not say the shift of each day.`,
     synced: "synced with your class planner",
   },
+  resources: {
+    title: "Resources",
+    link: "Resources",
+    intro: "Study microsites for some subjects: simulators, guides and notes.",
+    opensInNewTab: "opens in a new tab",
+  },
   years: {
     title: "Course planner",
     link: "Planner",

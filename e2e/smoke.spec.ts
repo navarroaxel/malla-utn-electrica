@@ -48,6 +48,7 @@ test.describe("navigation", () => {
       { path: "/agenda/", name: "Agenda" },
       { path: "/horarios/", name: "Horarios por nivel" },
       { path: "/plan/", name: "Planificador" },
+      { path: "/recursos/", name: "Recursos" },
     ];
     for (const { path, name } of pages) {
       await page.goto(path);

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { loadPlan2023 } from "@/data/load";
 import {
   AGENDA_PATH,
+  RESOURCES_PATH,
   WEEK_PATH,
   YEARS_PATH,
   absoluteUrl,
@@ -27,6 +28,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: absoluteUrl(YEARS_PATH),
       changeFrequency: "monthly",
       priority: 0.7,
+    },
+    {
+      url: absoluteUrl(RESOURCES_PATH),
+      changeFrequency: "monthly",
+      priority: 0.5,
     },
     ...loadPlan2023().subjects.map((s) => ({
       url: absoluteUrl(subjectPath(s.id)),

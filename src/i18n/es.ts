@@ -234,6 +234,13 @@ export const es = {
       `${name}: ${days}. La hoja de horarios no dice el turno de cada día.`,
     synced: "sincronizadas con tu agenda de cursada",
   },
+  resources: {
+    title: "Recursos",
+    link: "Recursos",
+    intro:
+      "Micrositios para estudiar algunas materias: simuladores, guías y apuntes.",
+    opensInNewTab: "se abre en otra pestaña",
+  },
   years: {
     title: "Planificador de cursada",
     link: "Planificador",
