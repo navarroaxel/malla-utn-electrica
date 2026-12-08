@@ -62,7 +62,16 @@ export const RESOURCES: readonly Resource[] = [
       es: "Simuladores y apuntes de Máquinas Eléctricas I: transformadores, ensayos y máquinas de corriente continua.",
       en: "Simulators and notes for Máquinas Eléctricas I: transformers, tests and DC machines.",
     },
-    url: "https://leblanclab.vercel.app/",
+    url: "https://maquinaselectricas.vercel.app",
+  },
+  {
+    subjectId: "electrotecnia-2",
+    title: "Electrotecnia II",
+    description: {
+      es: "Simuladores y apuntes de Electrotecnia II: transitorios, Laplace, Bode, cuadripolos y componentes simétricas.",
+      en: "Simulators and notes for Electrotecnia II: transients, Laplace, Bode, two-port networks and symmetrical components.",
+    },
+    url: "https://electrotecnia2.vercel.app",
   },
 ];
 
