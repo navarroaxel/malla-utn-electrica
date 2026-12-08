@@ -21,12 +21,12 @@ export const RESOURCES: readonly Resource[] = [
   },
   {
     subjectId: "electrotecnia-1",
-    title: "Resonara",
+    title: "Electrotecnia I",
     description: {
       es: "Apuntes, ejercicios, parciales y laboratorios",
       en: "Notes, exercises, midterm exams and labs",
     },
-    url: "https://resonara-phi.vercel.app/",
+    url: "https://electrotecnia.vercel.app",
   },
   {
     subjectId: "estabilidad",
