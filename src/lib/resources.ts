@@ -57,7 +57,7 @@ export const RESOURCES: readonly Resource[] = [
   },
   {
     subjectId: "maquinas-electricas-1",
-    title: "LeBlanc Lab",
+    title: "Máquinas Eléctricas I",
     description: {
       es: "Simuladores y apuntes de Máquinas Eléctricas I: transformadores, ensayos y máquinas de corriente continua.",
       en: "Simulators and notes for Máquinas Eléctricas I: transformers, tests and DC machines.",
