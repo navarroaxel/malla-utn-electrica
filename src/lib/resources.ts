@@ -21,12 +21,12 @@ export const RESOURCES: readonly Resource[] = [
   },
   {
     subjectId: "electrotecnia-1",
-    title: "Resonara",
+    title: "Electrotecnia I",
     description: {
       es: "Apuntes, ejercicios, parciales y laboratorios",
       en: "Notes, exercises, midterm exams and labs",
     },
-    url: "https://resonara-phi.vercel.app/",
+    url: "https://electrotecnia.vercel.app",
   },
   {
     subjectId: "estabilidad",
@@ -57,12 +57,21 @@ export const RESOURCES: readonly Resource[] = [
   },
   {
     subjectId: "maquinas-electricas-1",
-    title: "LeBlanc Lab",
+    title: "Máquinas Eléctricas I",
     description: {
       es: "Simuladores y apuntes de Máquinas Eléctricas I: transformadores, ensayos y máquinas de corriente continua.",
       en: "Simulators and notes for Máquinas Eléctricas I: transformers, tests and DC machines.",
     },
-    url: "https://leblanclab.vercel.app/",
+    url: "https://maquinaselectricas.vercel.app",
+  },
+  {
+    subjectId: "electrotecnia-2",
+    title: "Electrotecnia II",
+    description: {
+      es: "Simuladores y apuntes de Electrotecnia II: transitorios, Laplace, Bode, cuadripolos y componentes simétricas.",
+      en: "Simulators and notes for Electrotecnia II: transients, Laplace, Bode, two-port networks and symmetrical components.",
+    },
+    url: "https://electrotecnia2.vercel.app",
   },
 ];
 
